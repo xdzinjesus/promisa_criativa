@@ -9,7 +9,7 @@ for (const [name, size] of [['computador', { width: 1440, height: 900 }], ['celu
     await page.setViewportSize(size);
     // Mesma regra de segurança da Vercel (vercel.json) e uma vitrine fictícia vinda do painel.
     await page.route('**/', async route => { const r = await route.fetch(); await route.fulfill({ response: r, headers: { ...r.headers(), 'content-security-policy': CSP } }); });
-    await page.route('**/api/featured', route => route.fulfill({ json: { items: [{ id: 'demo-padaria', title: 'Padaria Exemplo', category: 'Alimentação', demo: true }, { id: 'kaetano', title: 'Kaetano Ink', category: 'Tatuagem', demo: false }] } }));
+    await page.route('**/api/featured', route => route.fulfill({ json: { items: [{ id: 'demo-padaria', title: 'Padaria Exemplo', category: 'Alimentação', demo: true }, { id: 'kaetano', title: 'Kaetano Ink', category: 'Tatuagem', demo: false, siteUrl: 'https://example.org/' }] } }));
     await page.route('**/_vercel/insights/script.js', route => route.fulfill({ contentType: 'application/javascript', body: '' }));
     await page.route('**/projeto/**', route => route.fulfill({ contentType: 'text/html', body: '<html><body style="margin:0;background:#9c6aff;color:#fff;font:60px sans-serif">Prévia</body></html>' }));
     await page.goto('/');
@@ -18,12 +18,16 @@ for (const [name, size] of [['computador', { width: 1440, height: 900 }], ['celu
     expect(await page.locator('script:not([src]):not([type="application/ld+json"])').count()).toBe(0);
     await expect(page.locator('a[href^="https://wa.me/5549933811600"]').first()).toHaveAttribute('href', /wa\.me\/5549933811600/);
     await expect(page.locator('footer a.admin-footer-link[href="/acesso.html"]')).toHaveText('Área administrativa');
-    // Baralho: projetos do painel na frente, sem repetir o Kaetano fixo.
-    const deck = page.locator('[data-deck]');
-    await expect(deck.locator('.deck-card--live')).toHaveCount(2);
-    await expect(deck.locator('[data-deck-card] h3', { hasText: 'Kaetano Ink' })).toHaveCount(1);
-    await expect(deck.locator('[data-deck-card]').first()).toContainText('Padaria Exemplo');
-    await expect(page.locator('[data-deck-total]')).not.toHaveText('');
+    const deck = page.locator('[data-portfolio]');
+    await expect(deck.getByRole('link')).toHaveCount(2);
+    await expect(deck.getByRole('link', {name:'Padaria Exemplo'})).toHaveAttribute('href','/projeto/demo-padaria/');
+    await expect(deck.getByRole('link', {name:'Kaetano Ink'})).toHaveAttribute('href','https://example.org/');
+    const reels = page.locator('[data-reels]');
+    await expect(reels.locator('[data-reel]')).toHaveCount(4);
+    await expect(reels.locator('[data-reels-total]')).toHaveText('04');
+    await expect(reels.locator('[data-reel][data-title*="Kaetano Ink"]')).toHaveCount(0);
+    await reels.getByRole('button', { name: 'Prévia anterior' }).click();
+    await expect(reels.locator('[data-reels-title]')).toContainText('Paleta do mês');
     await deck.scrollIntoViewIfNeeded();
     expect(errors).toEqual([]);
     expect(csp).toEqual([]);

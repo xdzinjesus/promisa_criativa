@@ -522,6 +522,7 @@
     }
     render(false);
 
+    form.addEventListener('submit', event => event.preventDefault());
     form.addEventListener('change', () => render(true));
     let nameTimer = 0;
     $('#planner-nome').addEventListener('input', () => { clearTimeout(nameTimer); nameTimer = setTimeout(() => render(false), 120); });
@@ -637,91 +638,14 @@
     });
   })();
 
-  /* ---------- Baralho de projetos ---------- */
-  function deckInit() {
-    const deck = $('[data-deck]');
-    if (!deck) return;
-    const cards = $$('[data-deck-card]', deck);
-    const idx = $('[data-deck-index]');
-    $('[data-deck-total]').textContent = pad2(cards.length);
-    let order = cards.map((_, i) => i);
-    let busy = false;
-    const posVars = pos => ({ x: pos * 16, y: pos * 9, rotate: pos === 0 ? -2 : pos * 4, scale: 1 - pos * 0.05, opacity: pos > 3 ? 0 : 1 });
-    const apply = (c, v, animate) => {
-      if (ok && animate && !reduce) G.to(c, { ...v, duration: 0.6, ease: 'power3.out', overwrite: 'auto' });
-      else if (ok) G.set(c, v);
-      else { c.style.transform = `translate(${v.x}px,${v.y}px) rotate(${v.rotate}deg) scale(${v.scale})`; c.style.opacity = v.opacity; }
-    };
-    function layout(animate = true) {
-      order.forEach((ci, pos) => {
-        const c = cards[ci];
-        c.style.zIndex = String(cards.length - pos);
-        apply(c, posVars(pos), animate);
-        const top = pos === 0;
-        c.setAttribute('aria-hidden', String(!top));
-        c.inert = !top;
-      });
-      idx.textContent = pad2(order[0] + 1);
-    }
-    function next(dir = 1) {
-      if (busy) return;
-      const c = cards[order[0]];
-      const finish = () => {
-        order.push(order.shift());
-        if (ok) G.set(c, { ...posVars(cards.length - 1), opacity: 0 });
-        layout(true);
-        busy = false;
-      };
-      if (ok && !reduce) {
-        busy = true;
-        G.to(c, { x: dir * Math.min(window.innerWidth * 0.7, 560), rotate: dir * 24, opacity: 0, duration: 0.42, ease: 'power2.in', onComplete: finish });
-      } else finish();
-    }
-    function prev() {
-      if (busy) return;
-      order.unshift(order.pop());
-      const c = cards[order[0]];
-      if (ok && !reduce) G.set(c, { x: -Math.min(window.innerWidth * 0.7, 560), rotate: -24, opacity: 0 });
-      layout(true);
-    }
-    layout(false);
-    $('[data-deck-next]').addEventListener('click', () => next(1));
-    $('[data-deck-prev]').addEventListener('click', prev);
-    deck.addEventListener('keydown', e => {
-      if (e.key === 'ArrowRight') { e.preventDefault(); next(1); }
-      if (e.key === 'ArrowLeft') { e.preventDefault(); prev(); }
-    });
-    // Arrastar
-    let drag = null;
-    deck.addEventListener('pointerdown', e => {
-      const c = cards[order[0]];
-      if (busy || !c.contains(e.target) || e.target.closest('a, button')) return;
-      drag = { c, x0: e.clientX, dx: 0, t: performance.now(), id: e.pointerId };
-      try { c.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
-    });
-    deck.addEventListener('pointermove', e => {
-      if (!drag || e.pointerId !== drag.id) return;
-      drag.dx = e.clientX - drag.x0;
-      if (ok) G.set(drag.c, { x: drag.dx, rotate: -2 + drag.dx * 0.06 });
-    });
-    const end = e => {
-      if (!drag || (e && e.pointerId !== drag.id)) return;
-      const { c, dx, t } = drag; drag = null;
-      const v = dx / Math.max(performance.now() - t, 1);
-      if (Math.abs(dx) > 110 || (Math.abs(v) > 0.65 && Math.abs(dx) > 30)) next(Math.sign(dx) || 1);
-      else if (ok) G.to(c, { x: 0, rotate: -2, duration: 0.8, ease: 'elastic.out(1, .5)' });
-    };
-    deck.addEventListener('pointerup', end);
-    deck.addEventListener('pointercancel', end);
-  }
-
-  /* ---------- Projetos em destaque (marcados com a estrela no painel da Promisa) ----------
-     Entram na frente do baralho como prévia ao vivo de /projeto/<id>/. Sem resposta em 2,5 s,
-     o baralho começa só com os projetos fixos. */
+  /* ---------- Portfólio digital ---------- */
   function featuredCard(item) {
-    const art = document.createElement('article');
-    art.className = 'deck-card deck-card--live'; art.setAttribute('data-deck-card', '');
-    const fig = document.createElement('figure'); fig.className = 'deck-card__shot';
+    const art = document.createElement('a');
+    art.className = 'portfolio-tile';
+    art.target = '_blank';
+    art.rel = 'noopener noreferrer';
+    art.href = /^https?:\/\//i.test(item.siteUrl || '') ? item.siteUrl : '/projeto/' + encodeURIComponent(item.id) + '/';
+    const fig = document.createElement('figure'); fig.style.margin = '0';
     const box = document.createElement('div'); box.className = 'deck-live';
     const frame = document.createElement('iframe');
     frame.src = '/projeto/' + encodeURIComponent(item.id) + '/';
@@ -729,32 +653,80 @@
     frame.setAttribute('sandbox', 'allow-scripts'); frame.setAttribute('loading', 'lazy'); frame.setAttribute('tabindex', '-1');
     frame.setAttribute('scrolling', 'no'); frame.setAttribute('referrerpolicy', 'no-referrer'); frame.setAttribute('aria-hidden', 'true');
     box.append(frame); fig.append(box);
-    const body = document.createElement('div'); body.className = 'deck-card__body';
-    const chip = document.createElement('span'); chip.className = item.demo ? 'chip' : 'chip chip--purple'; chip.textContent = item.demo ? 'Site demonstrativo' : 'Projeto real';
+    const body = document.createElement('div'); body.className = 'portfolio-caption';
     const h = document.createElement('h3'); h.textContent = item.title;
-    body.append(chip, h);
-    if (item.category) { const para = document.createElement('p'); para.textContent = item.category; body.append(para); }
+    body.append(h);
+    art.title = item.category || item.title;
     art.append(fig, body);
     return art;
   }
   function fitLive(box) { const f = box.firstElementChild; if (f) f.style.setProperty('--s', (box.clientWidth / 1440).toFixed(4)); }
+  function applyHomepage(content) {
+    const value = key => {
+      const [section, name] = key.split('.');
+      return content?.[section]?.[name];
+    };
+    $$('[data-home-text]').forEach(node => {
+      const text = value(node.dataset.homeText);
+      if (typeof text !== 'string' || text === node.textContent.trim()) return;
+      node.textContent = node.dataset.homeText === 'path.titleEnd' && /^[\p{L}\p{N}]/u.test(text) ? ' ' + text : text;
+    });
+    $$('[data-home-link]').forEach(link => {
+      const href = value(link.dataset.homeLink);
+      if (typeof href === 'string' && /^(?:#[\w-]+|\/(?![\/\\])[^\\\s]*|https?:\/\/[^\/\\\s]+[^\\\s]*)$/i.test(href)) link.setAttribute('href', href);
+    });
+  }
+
+  if (ok && !reduce) {
+    $$('.portfolio-wing').forEach((wing, side) => {
+      G.fromTo(wing.querySelectorAll('svg'), { y: 22, rotation: side ? 12 : -12 }, {
+        y: -28, rotation: side ? -10 : 10, stagger: .25, ease: 'none',
+        scrollTrigger: { trigger: '#projetos', start: 'top bottom', end: 'bottom top', scrub: 1 }
+      });
+    });
+  }
+
+  function enableViewer(items, cards) {
+    const viewer = $('.portfolio-viewer');
+    const expand = $('.portfolio-expand');
+    const frame = $('iframe', viewer);
+    let current = 0;
+    function show(index) {
+      current = (index + items.length) % items.length;
+      $('h2', viewer).textContent = items[current].title;
+      $('a', viewer).href = cards[current].href;
+      frame.src = '/projeto/' + encodeURIComponent(items[current].id) + '/';
+      if (ok && !reduce) G.fromTo(frame, { opacity: .65 }, { opacity: 1, duration: .3, overwrite: true });
+    }
+    expand.hidden = false;
+    expand.onclick = () => { viewer.showModal(); show(current); };
+    $('[data-close]', viewer).onclick = () => viewer.close();
+    viewer.onclose = () => { frame.removeAttribute('src'); expand.focus(); };
+    for (const [selector, step] of [['[data-prev]', -1], ['[data-next]', 1]]) {
+      const arrow = $(selector, viewer);
+      arrow.disabled = items.length < 2;
+      arrow.onclick = () => show(current + step);
+    }
+    viewer.onkeydown = event => {
+      if (event.key === 'ArrowRight') show(current + 1);
+      if (event.key === 'ArrowLeft') show(current - 1);
+    };
+  }
+
   function loadFeatured() {
-    const deck = $('[data-deck]');
+    const deck = $('[data-portfolio]');
     if (!deck || !window.fetch) return Promise.resolve();
     const ctrl = 'AbortController' in window ? new AbortController() : null;
-    const timer = setTimeout(() => ctrl && ctrl.abort(), 2500);
+    const timer = setTimeout(() => ctrl && ctrl.abort(), 15000);
     return fetch('/api/featured', { headers: { Accept: 'application/json' }, signal: ctrl ? ctrl.signal : undefined })
       .then(r => r.ok ? r.json() : null)
       .then(data => {
+        applyHomepage(data?.homepage);
         const items = Array.isArray(data && data.items) ? data.items.filter(i => i && typeof i.id === 'string' && typeof i.title === 'string' && i.title.trim()).slice(0, 6) : [];
         if (!items.length) return;
-        const norm = t => String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
-        const names = new Set(items.map(i => norm(i.title)));
-        // Projeto fixo com o mesmo nome sai do baralho: fica só a prévia ao vivo.
-        $$('[data-deck-card]', deck).forEach(c => { const h = c.querySelector('h3'); if (h && names.has(norm(h.textContent))) deck.removeChild(c); });
-        const first = $('[data-deck-card]', deck);
         const cards = items.map(featuredCard);
-        cards.forEach(c => deck.insertBefore(c, first || null));
+        deck.replaceChildren(...cards);
+        enableViewer(items, cards);
         const boxes = cards.map(c => c.querySelector('.deck-live'));
         boxes.forEach(fitLive);
         if ('ResizeObserver' in window) { const ro = new ResizeObserver(es => es.forEach(e => fitLive(e.target))); boxes.forEach(x => ro.observe(x)); }
@@ -762,7 +734,7 @@
       .catch(() => {})
       .finally(() => clearTimeout(timer));
   }
-  loadFeatured().then(deckInit, deckInit);
+  loadFeatured();
 
   /* ---------- Carrossel de prévias (reels) ---------- */
   (function reels() {

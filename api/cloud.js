@@ -5,6 +5,7 @@ import { reserveAttempt, clearAttempts } from '../lib/auth-store.js';
 import { createVaultStore, validateKeyring } from '../lib/vault-store.js';
 import { isBlobError } from '../lib/blob-utils.js';
 import { createShareStore, siteKeyFor } from '../lib/share-store.js';
+import { readHomepage, saveHomepage } from '../lib/homepage-store.js';
 import { createFeaturedStore, cleanFeaturedItems } from '../lib/featured-store.js';
 import { createBriefingStore } from '../lib/briefing-store.js';
 import { validId } from '../src/data-validation.js';
@@ -70,6 +71,7 @@ export default async function handler(req, res) {
   if (req.method === 'POST' && !sameOrigin(req)) return json(res, 403, { error: 'Origem não permitida.' });
   const url = new URL(req.url, 'http://localhost');
   const action = req.query?.action || url.searchParams.get('action');
+  if (access && ['homepage-read', 'homepage-save'].includes(action)) return deny();
   // Uso da conta na Vercel (só leitura; não usa o armazenamento).
   if (req.method === 'GET' && action === 'vercel-usage') {
     if (access) return deny();
@@ -104,6 +106,10 @@ export default async function handler(req, res) {
   }
   // A conferência da senha não usa o armazenamento (o limite de tentativas tem reserva em memória).
   if (!configured() && !(req.method === 'POST' && action === 'vault-verify')) return json(res, 503, { error: 'Conecte um Vercel Blob privado ao projeto e configure BLOB_READ_WRITE_TOKEN para ativar o armazenamento online.', code: 'STORAGE_NOT_CONFIGURED' });
+    if (req.method === 'GET' && action === 'homepage-read') {
+      const [projects, path] = await Promise.all([readHomepage('projects'), readHomepage('path')]);
+      return json(res, 200, { projects, path });
+    }
     if (req.method === 'GET' && action === 'manifest') {
       const { manifest } = await loadManifest();
       if (!access) return json(res, 200, manifest);
@@ -173,6 +179,9 @@ export default async function handler(req, res) {
         return json(res, 200, { shares: created.map((share, i) => ({ siteId: ok[i].siteId, token: share.token, expiresAt: share.expiresAt })), skipped });
       }
       // Projetos em destaque da página inicial (de 0 a 6; o site precisa já estar salvo online).
+      if (action === 'homepage-save') {
+        return json(res, 200, { content: await saveHomepage(body?.section, body?.values) });
+      }
       if (action === 'featured-publish') {
         const items = cleanFeaturedItems(body?.items, validId);
         const { manifest } = await loadManifest();
