@@ -722,7 +722,7 @@
       .then(r => r.ok ? r.json() : null)
       .then(data => {
         applyHomepage(data?.homepage);
-        const items = Array.isArray(data && data.items) ? data.items.filter(i => i && typeof i.id === 'string' && typeof i.title === 'string' && i.title.trim()).slice(0, 6) : [];
+        const items = Array.isArray(data && data.items) ? data.items.filter(i => i && i.tv !== false && typeof i.id === 'string' && typeof i.title === 'string' && i.title.trim()).slice(0, 6) : [];
         if (!items.length) return;
         const cards = items.map(featuredCard);
         deck.replaceChildren(...cards);
