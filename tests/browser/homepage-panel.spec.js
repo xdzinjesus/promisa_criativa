@@ -39,3 +39,26 @@ test('Página inicial edita o carrossel e o Caminho 01 pelo painel', async ({ pa
   await expect(page.locator('.orbit__you')).toHaveText('Sua presença digital');
   await expect(page.locator('.portfolio-empty')).toBeVisible();
 });
+test('Menu administrativo dos portfólios publica projeto só para a equipe', async ({ page }) => {
+  await page.goto('/acesso.html');
+  await page.locator('#admin-password').fill('browser-test-only-password');
+  await page.locator('#access-submit').click();
+  await expect(page.locator('#choice-panel')).toBeVisible();
+  await page.goto('/admin?tab=clients');
+  await page.locator('#clientHtmlInput').setInputFiles({
+    name: 'portfolio.html', mimeType: 'text/html', buffer: Buffer.from('<h1>Projeto de teste</h1>')
+  });
+  await expect(page.locator('#clientSiteList')).toContainText('portfolio');
+  await page.locator('#nav button').filter({ hasText: 'Portfólios da equipe' }).first().click();
+  await expect(page.getByRole('heading', { name: 'Projetos da TV e da equipe' })).toBeVisible();
+  await page.mouse.move(700, 120);
+  await page.locator('#homepageProjects select').selectOption({ label: 'portfolio' });
+  await page.getByRole('button', { name: 'Editar destaque' }).click();
+  await page.getByLabel('Portfólio do profissional').selectOption('vitoria');
+  await expect(page.getByLabel('Mostrar na TV da página inicial')).not.toBeChecked();
+  await page.route('**/api/cloud?action=featured-publish', route => route.fulfill({ json: { published: 1, skipped: [] } }));
+  const request = page.waitForRequest('**/api/cloud?action=featured-publish');
+  await page.getByRole('button', { name: 'Salvar e publicar' }).click();
+  expect((await request).postDataJSON().items).toEqual([expect.objectContaining({ person: 'vitoria', tv: false })]);
+  await expect(page.locator('#homepageProjects select')).toContainText('Vitória');
+});
