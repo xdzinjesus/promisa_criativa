@@ -8,7 +8,7 @@ const origin = url.origin;
 await rm('public', { recursive: true, force: true });
 await mkdir('public', { recursive: true });
 // Apenas páginas públicas: private/ é servido exclusivamente pela função autenticada.
-for (const file of ['index.html', 'privacidade.html', '404.html', 'acesso.html', 'briefing.html', 'meu-site.html']) {
+for (const file of ['index.html', 'portfolio-equipe.html', 'privacidade.html', '404.html', 'acesso.html', 'briefing.html', 'meu-site.html']) {
  const html = (await readFile(file, 'utf8')).replaceAll('__SITE_URL__', origin);
  await writeFile(`public/${file}`, html);
 }
@@ -16,6 +16,7 @@ await cp('assets', 'public/assets', { recursive: true });
 await build({ entryPoints: ['src/cloud-client.js'], bundle: true, minify: true, platform: 'browser', target: ['es2022'], outfile: 'public/assets/cloud.js' });
 await build({ entryPoints: ['src/panel-security.js'], bundle: true, minify: true, platform: 'browser', target: ['es2022'], outfile: 'public/assets/security.js' });
 await build({ entryPoints: ['src/briefing-page.js'], bundle: true, minify: true, platform: 'browser', target: ['es2022'], outfile: 'public/assets/briefing.js' });
+await build({ entryPoints: ['src/homepage-panel.js'], bundle: true, minify: true, platform: 'browser', target: ['es2022'], outfile: 'public/assets/homepage-panel.js' });
 await build({ entryPoints: ['src/briefing-panel.js'], bundle: true, minify: true, platform: 'browser', target: ['es2022'], outfile: 'public/assets/briefing-panel.js' });
 await build({ entryPoints: ['src/plan-prompts-panel.js'], bundle: true, minify: true, platform: 'browser', target: ['es2022'], outfile: 'public/assets/plan-prompts.js' });
 await build({ entryPoints: ['src/vault-login.js'], bundle: true, minify: true, platform: 'browser', target: ['es2022'], outfile: 'public/assets/vault-login.js' });

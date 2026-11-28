@@ -99,6 +99,7 @@
         <li><a href="#para-quem" data-menu-link><svg class="menu__stk" aria-hidden="true"><use href="#s-smile"/></svg><span>Para quem</span></a></li>
         <li><a href="#planos" data-menu-link><svg class="menu__stk" aria-hidden="true"><use href="#s-star"/></svg><span>Planos</span></a></li>
         <li><a href="#projetos" data-menu-link><svg class="menu__stk" aria-hidden="true"><use href="#s-palette"/></svg><span>Projetos</span></a></li>
+        <li><a href="portfolio-equipe.html"><svg class="menu__stk" aria-hidden="true"><use href="#s-palette"/></svg><span>Portfólios da equipe</span></a></li>
         <li><a href="#processo" data-menu-link><svg class="menu__stk" aria-hidden="true"><use href="#s-cursor"/></svg><span>Processo</span></a></li>
       </ol>
     </nav>
@@ -147,8 +148,8 @@
         <circle class="seal__bg" cx="150" cy="150" r="146"/>
         <g class="seal__spin"><text class="seal__text"><textPath href="#seal-path" textLength="700" lengthAdjust="spacing">Promisa ✦ Design que cumpre o que promete ✦</textPath></text></g>
         <circle class="seal__core-bg" cx="150" cy="150" r="84"/>
+        <image class="seal__logo" href="assets/novo/img/promisa-selo.svg" x="91" y="88" width="118" height="124" preserveAspectRatio="xMidYMid meet"/>
       </svg>
-      <img class="seal__logo" src="assets/novo/img/promisa-simbolo.webp" alt="" width="900" height="943">
     </div>
   </div>
 
@@ -219,7 +220,6 @@
     <div class="mascot">
       <p class="mascot__motto display" data-split>Design primeiro. <span class="hl">Enrolação nunca.</span></p>
       <div class="mascot__fig" data-mascot aria-hidden="true">
-        <svg class="mascot__burst" viewBox="0 0 100 100"><use href="#g-flower"/></svg>
         <img src="assets/novo/img/promisa-simbolo.webp" alt="" width="900" height="943" loading="lazy">
         <svg class="mascot__eyes" viewBox="0 0 120 60"><g class="blink"><ellipse cx="34" cy="30" rx="22" ry="25" fill="#fff" stroke="#09080e" stroke-width="5"/><ellipse cx="86" cy="30" rx="22" ry="25" fill="#fff" stroke="#09080e" stroke-width="5"/><circle class="pupil" cx="36" cy="33" r="10" fill="#09080e"/><circle class="pupil" cx="88" cy="33" r="10" fill="#09080e"/><circle cx="32" cy="27" r="3" fill="#fff" class="pupil-shine"/><circle cx="84" cy="27" r="3" fill="#fff" class="pupil-shine"/></g></svg>
       </div>
@@ -247,7 +247,7 @@
       <!-- Caminho 01 -->
       <article class="stack-card stack-card--purple" id="caminho-01" data-stack-card>
         <div class="stack-card__shade" aria-hidden="true"></div>
-        <header class="stack-card__top"><p class="eyebrow eyebrow--ink">Caminho 01 · O site</p><span class="stack-card__num" aria-hidden="true">01</span></header>
+        <header class="stack-card__top"><p class="eyebrow eyebrow--ink" data-home-text="path.eyebrow">Caminho 01 · O site</p><span class="stack-card__num" aria-hidden="true">01</span></header>
         <div class="stack-card__body stack-card__body--split">
           <div class="browser" aria-hidden="true" data-browser>
             <div class="browser__bar"><i></i><i></i><i></i><span class="browser__url" data-browser-url>seunegocio.com.br</span></div>
@@ -261,14 +261,14 @@
                 <div class="mini-site__bubble"><svg><use href="#g-wa"/></svg></div>
               </div>
             </div>
-            <div class="note note--1"><strong>Movimento de cinema</strong><p>Scroll, loop e interação em cada seção.</p><span class="note__tag">Animação premium</span></div>
-            <div class="note note--2"><strong>WhatsApp em 1 toque</strong><p>O cliente chama sem procurar o botão.</p><span class="note__tag">Conversão</span></div>
-            <div class="note note--3"><strong>Celular primeiro</strong><p>Pensado do celular ao monitor gigante.</p><span class="note__tag">Responsivo</span></div>
+            <div class="note note--1"><strong data-home-text="path.note1Title">Movimento de cinema</strong><p data-home-text="path.note1Description">Scroll, loop e interação em cada seção.</p><span class="note__tag" data-home-text="path.note1Tag">Animação premium</span></div>
+            <div class="note note--2"><strong data-home-text="path.note2Title">WhatsApp em 1 toque</strong><p data-home-text="path.note2Description">O cliente chama sem procurar o botão.</p><span class="note__tag" data-home-text="path.note2Tag">Conversão</span></div>
+            <div class="note note--3"><strong data-home-text="path.note3Title">Celular primeiro</strong><p data-home-text="path.note3Description">Pensado do celular ao monitor gigante.</p><span class="note__tag" data-home-text="path.note3Tag">Responsivo</span></div>
           </div>
           <div class="stack-card__copy">
-            <h3 class="display" data-split>O site, para quem quer <span class="hl hl--ink">vender mais</span>, não só aparecer.</h3>
-            <p data-reveal>Um site moderno e rápido, com botão de WhatsApp e tudo pronto para aparecer no Google. De 1 a 10 páginas, do jeito que o seu negócio precisa.</p>
-            <a class="btn btn--ink" href="#planos" data-reveal data-magnetic><span>Ver os planos de site</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
+            <h3 class="display" data-split><span data-home-text="path.title">O site, para quem quer</span> <span class="hl hl--ink" data-home-text="path.highlight">vender mais</span><span data-home-text="path.titleEnd">, não só aparecer.</span></h3>
+            <p data-reveal data-home-text="path.description">Um site moderno e rápido, com botão de WhatsApp e tudo pronto para aparecer no Google. De 1 a 10 páginas, do jeito que o seu negócio precisa.</p>
+            <a class="btn btn--ink" href="#planos" data-reveal data-magnetic data-home-link="path.buttonLink"><span data-home-text="path.button">Ver os planos de site</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
           </div>
         </div>
       </article>
@@ -304,10 +304,11 @@
               <div class="orbit">
                 <div class="orbit__ring">
                   <button type="button" class="orbit__sat orbit__sat--1" data-person="alexandre" aria-label="Conhecer Alexandre" aria-haspopup="dialog"><img src="assets/novo/img/alexandre.webp" alt="" width="64" height="64" loading="lazy"><em>Alexandre</em></button>
-                  <span class="orbit__sat orbit__sat--2"><b>V</b><em>Vitor</em></span>
+                  <button type="button" class="orbit__sat orbit__sat--2" data-person="vitor" aria-label="Conhecer Vitor" aria-haspopup="dialog"><img src="assets/novo/img/vitor.png" alt="" width="64" height="64" loading="lazy"><em>Vitor</em></button>
                   <button type="button" class="orbit__sat orbit__sat--3" data-person="yuri" aria-label="Conhecer Yuri" aria-haspopup="dialog"><img src="assets/novo/img/yuri.webp" alt="" width="64" height="64" loading="lazy"><em>Yuri</em></button>
+                  <button type="button" class="orbit__sat orbit__sat--4" data-person="vitoria" aria-label="Conhecer Vitória" aria-haspopup="dialog"><img src="assets/novo/img/vitoria.png" alt="" width="64" height="64" loading="lazy"><em>Vitória</em></button>
                 </div>
-                <span class="orbit__you display">Você</span>
+                <span class="orbit__you display">Sua presença digital</span>
               </div>
               <p class="compare__caption">Você fala com quem cria. Sem ruído no meio do caminho.</p>
             </div>
@@ -325,8 +326,9 @@
         <div class="marquee__track">
           <ul class="marquee__group">
             <li class="team__avatar team__avatar--a"><button type="button" class="team__person" data-person="alexandre" aria-label="Conhecer Alexandre" aria-haspopup="dialog"><img src="assets/novo/img/alexandre.webp" alt="" width="110" height="110" loading="lazy"></button></li><li class="team__name display">Alexandre</li><li class="team__sep" aria-hidden="true"><svg><use href="#g-spark"/></svg></li>
-            <li class="team__avatar team__avatar--v" aria-hidden="true">V</li><li class="team__name display">Vitor</li><li class="team__sep" aria-hidden="true"><svg><use href="#g-spark"/></svg></li>
+            <li class="team__avatar team__avatar--v"><button type="button" class="team__person" data-person="vitor" aria-label="Conhecer Vitor" aria-haspopup="dialog"><img src="assets/novo/img/vitor.png" alt="" width="110" height="110" loading="lazy"></button></li><li class="team__name display">Vitor</li><li class="team__sep" aria-hidden="true"><svg><use href="#g-spark"/></svg></li>
             <li class="team__avatar team__avatar--y"><button type="button" class="team__person" data-person="yuri" aria-label="Conhecer Yuri" aria-haspopup="dialog"><img src="assets/novo/img/yuri.webp" alt="" width="110" height="110" loading="lazy"></button></li><li class="team__name display">Yuri</li><li class="team__sep" aria-hidden="true"><svg><use href="#g-spark"/></svg></li>
+            <li class="team__avatar team__avatar--y"><button type="button" class="team__person" data-person="vitoria" aria-label="Conhecer Vitória" aria-haspopup="dialog"><img src="assets/novo/img/vitoria.png" alt="" width="110" height="110" loading="lazy"></button></li><li class="team__name display">Vitória</li><li class="team__sep" aria-hidden="true"><svg><use href="#g-spark"/></svg></li>
           </ul>
         </div>
       </div>
@@ -346,7 +348,7 @@
     </header>
 
     <div class="planner__card" data-planner>
-      <form class="planner__form" novalidate onsubmit="return false">
+      <form class="planner__form" novalidate>
         <fieldset class="field">
           <legend><span class="field__n">1</span> Seu negócio</legend>
           <div class="opts opts--chips">
@@ -686,64 +688,33 @@
 <!-- ============ 8. PROJETOS (baralho arrastável) ============ -->
 <section class="projects ground-light" id="projetos" aria-labelledby="projects-title">
   <div class="edge edge--hill" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="edge__fill" d="M0 120Q720-90 1440 120Z"/><path class="edge__line" d="M0 120Q720-90 1440 120"/></svg></div>
+  <div class="portfolio-wings" aria-hidden="true">
+    <div class="portfolio-wing"><span class="signal-orbit"></span><svg><use href="#s-bolt"/></svg><svg><use href="#s-pencil"/></svg></div>
+    <div class="portfolio-wing"><span class="signal-orbit"></span><svg><use href="#s-star"/></svg><svg><use href="#s-cursor"/></svg></div>
+  </div>
   <div class="container">
     <header class="projects__head">
-      <p class="eyebrow">Projetos reais</p>
-      <h2 class="display" id="projects-title" data-split>Cada negócio tem uma história. <span class="hl">O design dá forma a ela.</span></h2>
-      <p class="projects__hint">Arraste o baralho para ver todos</p>
+      <p class="eyebrow" data-home-text="projects.eyebrow">Projetos reais</p>
+      <h2 class="display" id="projects-title" data-split><span data-home-text="projects.title">Portfólio</span> <span class="hl" data-home-text="projects.highlight">digital</span></h2>
+      <p class="projects__hint" data-home-text="projects.hint">Selecione um projeto para abrir</p>
     </header>
 
-    <div class="deck" data-deck tabindex="0" role="group" aria-roledescription="carrossel" aria-label="Projetos da Promisa. Use as setas do teclado para navegar." data-cursor="Arraste">
-      <article class="deck-card" data-deck-card>
-        <figure class="deck-card__shot"><img src="assets/novo/img/projeto-kaetano-ink.webp" alt="Tela inicial do site Kaetano Ink, com identidade visual de tatuagem e ilustração." width="1440" height="960" loading="lazy" draggable="false"></figure>
-        <div class="deck-card__body">
-          <span class="chip chip--purple">Projeto real</span>
-          <h3>Kaetano Ink</h3>
-          <p>Tatuagem e ilustração. Traço pesado e personagem com atitude levados do estúdio para a tela.</p>
-        </div>
-      </article>
-      <article class="deck-card" data-deck-card>
-        <figure class="deck-card__shot"><img src="assets/novo/img/projeto-sidi-pesca.webp" alt="Tela inicial do site Sidi Pesca e Aquarismo, com apresentação da loja." width="1440" height="960" loading="lazy" draggable="false"></figure>
-        <div class="deck-card__body">
-          <span class="chip chip--purple">Projeto real</span>
-          <h3>Sidi Pesca e Aquarismo</h3>
-          <p>Pesca, aquarismo e camping. Uma loja física com vitrine online e atendimento pelo WhatsApp.</p>
-        </div>
-      </article>
-      <article class="deck-card" data-deck-card>
-        <figure class="deck-card__shot"><img src="assets/novo/img/projeto-espaco-divas.webp" alt="Tela inicial do site demonstrativo Espaço Divas, com apresentação do salão de beleza." width="1440" height="960" loading="lazy" draggable="false"></figure>
-        <div class="deck-card__body">
-          <span class="chip">Site demonstrativo</span>
-          <h3>Espaço Divas</h3>
-          <p>Salão de beleza. Um site demonstrativo para mostrar como agenda e Instagram trabalham juntos.</p>
-        </div>
-      </article>
-      <article class="deck-card deck-card--quote" data-deck-card>
-        <div class="deck-card__body">
-          <span class="chip chip--warn">Exemplo · substituir</span>
-          <p class="deck-card__quote">“Espaço reservado para o depoimento de um cliente real da Promisa.”</p>
-          <!-- CONFIRMAR COM O CLIENTE: inserir depoimento real com autorização de uso -->
-          <p class="deck-card__who"><b>Nome do cliente</b><span>Empresa · cidade</span></p>
-        </div>
-      </article>
-      <article class="deck-card deck-card--cta" data-deck-card>
-        <div class="deck-card__body">
-          <svg class="deck-card__stk" aria-hidden="true"><use href="#s-star"/></svg>
-          <h3 class="display">O próximo pode ser o seu.</h3>
-          <p>Conte sua ideia e receba uma proposta com escopo, prazo e investimento.</p>
-          <a class="btn btn--ink" href="https://wa.me/5549933811600" data-wa="Olá! Vi os projetos da Promisa e quero conversar sobre um projeto assim." target="_blank" rel="noopener"><span>Quero um projeto assim</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-        </div>
-      </article>
+    <div class="portfolio-tv">
+      <div class="portfolio-screen" data-portfolio aria-label="Projetos do portfólio">
+        <p class="portfolio-empty" role="status" lang="en">No signal<span class="signal-dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></p>
+      </div>
+      <div class="portfolio-controls" aria-hidden="true"><i></i><i></i><b></b></div>
     </div>
 
-    <div class="deck-nav">
-      <button class="round-btn" type="button" data-deck-prev aria-label="Projeto anterior"><svg aria-hidden="true"><use href="#g-left"/></svg></button>
-      <p class="deck-nav__count" aria-live="polite"><b data-deck-index>01</b> / <span data-deck-total>05</span></p>
-      <button class="round-btn" type="button" data-deck-next aria-label="Próximo projeto"><svg aria-hidden="true"><use href="#g-right"/></svg></button>
-    </div>
+    <button class="btn portfolio-expand" type="button" hidden>Ver em tela cheia ↗</button>
+    <dialog class="portfolio-viewer" aria-label="Portfólio em tela cheia" data-lenis-prevent>
+      <header><h2></h2><button type="button" data-close>Fechar ×</button></header>
+      <iframe title="Demonstração do projeto" sandbox="allow-scripts"></iframe>
+      <footer><button type="button" data-prev aria-label="Projeto anterior">←</button><a target="_blank" rel="noopener noreferrer">Abrir projeto ↗</a><button type="button" data-next aria-label="Próximo projeto">→</button></footer>
+    </dialog>
     <div class="projects__actions">
-      <a class="btn btn--purple btn--outline-ink" href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener"><span>Ver no Instagram</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-      <a class="btn btn--white" href="#monte"><span>Montar meu projeto</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
+      <a class="btn btn--purple btn--outline-ink" href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener" data-home-link="projects.instagramLink"><span data-home-text="projects.instagram">Ver no Instagram</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
+      <a class="btn btn--white" href="#monte" data-home-link="projects.proposalLink"><span data-home-text="projects.proposal">Montar meu projeto</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
     </div>
   </div>
 </section>
@@ -777,10 +748,6 @@
             <p class="reel__big">Um site em 60 segundos</p>
             <div class="reel__build"><i></i><i></i><i></i></div>
           </li>
-          <li class="reel reel--shot" data-reel data-title="Bastidores do Kaetano Ink: traço pesado, site com atitude." data-tags="#tatuagem #kaetanoink #sites">
-            <img src="assets/novo/img/projeto-kaetano-ink.webp" alt="" width="1440" height="960" loading="lazy">
-            <span class="reel__badge">Bastidores · Kaetano Ink</span>
-          </li>
           <li class="reel reel--paleta" data-reel data-title="Paleta do mês: como escolher cores com personalidade." data-tags="#cores #branding #paleta">
             <p class="reel__big">Paleta do mês</p>
             <div class="reel__swatches"><i></i><i></i><i></i><i></i><i></i></div>
@@ -789,7 +756,7 @@
       </div>
       <div class="reels__nav">
         <button class="round-btn round-btn--dark" type="button" data-reels-prev aria-label="Prévia anterior"><svg aria-hidden="true"><use href="#g-left"/></svg></button>
-        <p class="reels__count"><b data-reels-index>01</b> / <span data-reels-total>05</span></p>
+        <p class="reels__count"><b data-reels-index>01</b> / <span data-reels-total>04</span></p>
         <button class="round-btn round-btn--dark" type="button" data-reels-next aria-label="Próxima prévia"><svg aria-hidden="true"><use href="#g-right"/></svg></button>
       </div>
       <div class="reels__caption" aria-live="polite">
@@ -895,7 +862,8 @@
     <p class="footer__contacts"><a href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa." target="_blank" rel="noopener">+55 (49) 93381-1600</a><span aria-hidden="true">•</span><a href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener">@promisa_criativa</a></p>
 
     <nav class="footer__cols" aria-label="Rodapé">
-      <div><p class="footer__h">Estúdio</p><ul><li><a href="#inicio">Início</a></li><li><a href="#caminhos">Caminhos</a></li><li><a href="#para-quem">Para quem</a></li><li><a href="#processo">Processo</a></li></ul></div>
+      <div><p class="footer__h">Estúdio</p><ul><li><a href="#inicio">Início</a></li><li><a href="#caminhos">Caminhos</a></li><li><a href="#para-quem">Para quem</a></li><li><a href="portfolio-equipe.html"><svg class="menu__stk" aria-hidden="true"><use href="#s-palette"/></svg><span>Portfólios da equipe</span></a></li>
+        <li><a href="#processo">Processo</a></li></ul></div>
       <div><p class="footer__h">O que fazemos</p><ul><li><a href="#caminho-01">Sites sob medida</a></li><li><a href="#caminho-02">Identidade visual</a></li><li><a href="#planos">Planos</a></li><li><a href="#projetos">Projetos</a></li></ul></div>
       <div><p class="footer__h">Acompanhe</p><ul><li><a href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa." target="_blank" rel="noopener">WhatsApp</a></li><li><a href="/privacidade.html" target="_blank" rel="noopener">Privacidade</a></li><li><a class="admin-footer-link" href="/acesso.html">Área administrativa</a></li></ul></div>
     </nav>
@@ -932,8 +900,10 @@
   <span class="cursor__label" data-cursor-label></span>
 </div>
 
-<dialog class="person-dialog" id="person-alexandre" aria-labelledby="person-alexandre-title" data-lenis-prevent><button class="person-dialog__close" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="person-dialog__content"><img src="assets/novo/img/alexandre.webp" alt="Retrato de Alexandre" width="720" height="960" loading="eager"><div><h2 class="display" id="person-alexandre-title">Alexandre</h2><p class="team__role">Desenvolvedor Front-end</p><p>Sou desenvolvedor Front-end, com especialização pela Terra Cursos, focado na criação de sites modernos, responsivos e funcionais. Busco unir tecnologia, criatividade e design para desenvolver interfaces intuitivas, proporcionando uma excelente experiência ao usuário. Tenho como objetivo transformar ideias em soluções digitais de qualidade, valorizando a inovação, o profissionalismo e a atenção aos detalhes.</p></div></div></dialog>
-<dialog class="person-dialog" id="person-yuri" aria-labelledby="person-yuri-title" data-lenis-prevent><button class="person-dialog__close" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="person-dialog__content"><img src="assets/novo/img/yuri.webp" alt="Retrato de Yuri" width="720" height="960" loading="eager"><div><h2 class="display" id="person-yuri-title">Yuri</h2><p class="team__role">Desenvolvedor Back-end</p><p>Sou desenvolvedor Back-end, com 3 anos de experiência na área e formação em Análise e Desenvolvimento de Sistemas pela UNOESC. Meu foco é desenvolver soluções robustas, seguras e eficientes, trabalhando com bancos de dados, APIs e integração de sistemas. Busco constantemente aprimorar meus conhecimentos e transformar desafios complexos em soluções tecnológicas inovadoras, garantindo desempenho, segurança e qualidade em cada projeto.</p></div></div></dialog>
+<dialog class="person-dialog" id="person-vitor" aria-labelledby="person-vitor-title" data-lenis-prevent><button class="person-dialog__close" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="person-dialog__content"><img src="assets/novo/img/vitor.png" alt="Retrato de Vitor" width="720" height="960" loading="eager"><div><h2 class="display" id="person-vitor-title">Vitor</h2><p class="team__role">Marketing Digital e Tráfego Pago</p><p>Sou especialista em Marketing Digital e Tráfego Pago, com experiência em gerenciamento de bancos de dados e hospedagem de sites. Meu foco é desenvolver estratégias digitais que aumentem a visibilidade das empresas, atraiam novos clientes e potencializem resultados. Busco unir marketing e tecnologia para oferecer soluções eficientes, seguras e de alto desempenho.</p><a class="btn btn--purple person-portfolio" href="portfolio-equipe.html#vitor">Ver portfólio digital ↗</a></div></div></dialog>
+<dialog class="person-dialog" id="person-alexandre" aria-labelledby="person-alexandre-title" data-lenis-prevent><button class="person-dialog__close" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="person-dialog__content"><img src="assets/novo/img/alexandre.webp" alt="Retrato de Alexandre" width="720" height="960" loading="eager"><div><h2 class="display" id="person-alexandre-title">Alexandre</h2><p class="team__role">Desenvolvedor Front-end</p><p>Sou desenvolvedor Front-end, com especialização pela Terra Cursos, focado na criação de sites modernos, responsivos e funcionais. Busco unir tecnologia, criatividade e design para desenvolver interfaces intuitivas, proporcionando uma excelente experiência ao usuário. Tenho como objetivo transformar ideias em soluções digitais de qualidade, valorizando a inovação, o profissionalismo e a atenção aos detalhes.</p><a class="btn btn--purple person-portfolio" href="portfolio-equipe.html#alexandre">Ver portfólio digital ↗</a></div></div></dialog>
+<dialog class="person-dialog" id="person-yuri" aria-labelledby="person-yuri-title" data-lenis-prevent><button class="person-dialog__close" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="person-dialog__content"><img src="assets/novo/img/yuri.webp" alt="Retrato de Yuri" width="720" height="960" loading="eager"><div><h2 class="display" id="person-yuri-title">Yuri</h2><p class="team__role">Desenvolvedor Back-end</p><p>Sou desenvolvedor Back-end, com 3 anos de experiência na área e formação em Análise e Desenvolvimento de Sistemas pela UNOESC. Meu foco é desenvolver soluções robustas, seguras e eficientes, trabalhando com bancos de dados, APIs e integração de sistemas. Busco constantemente aprimorar meus conhecimentos e transformar desafios complexos em soluções tecnológicas inovadoras, garantindo desempenho, segurança e qualidade em cada projeto.</p><a class="btn btn--purple person-portfolio" href="portfolio-equipe.html#yuri">Ver portfólio digital ↗</a></div></div></dialog>
+<dialog class="person-dialog" id="person-vitoria" aria-labelledby="person-vitoria-title" data-lenis-prevent><button class="person-dialog__close" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="person-dialog__content"><img src="assets/novo/img/vitoria.png" alt="Retrato de Vitória" width="720" height="960" loading="eager"><div><h2 class="display" id="person-vitoria-title">Vitória</h2><p class="team__role">Design gráfico e edição digital</p><p>Sou profissional em design gráfico e edição digital, com especialização em Canva, criação de logotipos e identidade visual. Tenho experiência com Pinterest para pesquisa de tendências e referências criativas, além de conhecimentos em Adobe After Effects para edição de vídeos, animações e efeitos visuais. Meu objetivo é transformar ideias em conteúdos criativos, modernos e impactantes, fortalecendo a identidade visual de cada empresa.</p><a class="btn btn--purple person-portfolio" href="portfolio-equipe.html#vitoria">Ver portfólio digital ↗</a></div></div></dialog>
 <script src="assets/novo/js/vendor/gsap.min.js" defer></script>
 <script src="assets/novo/js/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/novo/js/vendor/lenis.min.js" defer></script>

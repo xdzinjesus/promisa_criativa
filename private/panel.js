@@ -21,6 +21,8 @@ const normalizeLeadStage=stage=>STAGE_ALIASES[stage]||(STAGES.includes(stage)?st
 function migrateLeadStages(){let changed=false;for(const lead of Array.isArray(S.sales)?S.sales:[]){const stage=normalizeLeadStage(lead.stage);if(lead.stage!==stage){lead.stage=stage;changed=true}}if(changed)save();return changed}
 migrateLeadStages();
 const TABS=[['dash',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>`,'Início'],['clients',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.5 3-6 6.5-6s6.5 2.5 6.5 6M17 5a3.5 3.5 0 0 1 0 7M21.5 20c0-2.8-1.8-4.8-4-5.6"/></svg>`,'Clientes'],['mySites',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>`,'Meus sites'],['entregas',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5zM3 7.5l9 4.5 9-4.5M12 12v9"/></svg>`,'Entregas'],['plano',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/></svg>`,'Plano'],['notes',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3H4v18h16V3h-4M8 3v3h8V3zM8 11h8M8 15h8"/></svg>`,'Anotações'],['projects',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h7l2 2h9v11H3z"/><path d="M3 11h18"/></svg>`,'Projetos'],['backup',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-4-4 4 4 4-4M4 16v5h16v-5"/></svg>`,'Backup'],['prompts2',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>`,'Prompts de IA'],['instagram',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l5-6 4 4 8-9M15 6h5v5"/></svg>`,'Instagram'],['clientPanel',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 18v3"/></svg>`,'Painel do cliente'],['clientAccess',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 15v2"/></svg>`,'Acessos dos clientes'],['bank',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/></svg>`,'Extratos bancários'],['products',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>`,'Produtos físicos'],['help',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg>`,'Ajuda'],['partners',`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="8" r="3.5"/><path d="M3.5 20a6.5 6.5 0 0 1 13 0"/><path d="M19 8v6M16 11h6"/></svg>`,'Sócios']];
+TABS.splice(3,0,['homepage','<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="5" width="17" height="14" rx="2"/><path d="M4 9h16M8 13h8M8 16h5"/></svg>','Página inicial']);
+TABS.splice(4,0,['staffPortfolio',TABS[3][1],'Portfólios da equipe']);
 const MORE_ICON=`<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="19" cy="12" r="1.2"/></svg>`;
 const TAB_ALIAS={vendas:'clients',sites:'clients'},tabKey=t=>TAB_ALIAS[t]||t;
 const CLIENT_SEG=[['active','Ativos'],['Fechado','Fechados'],['Perdido','Perdidos'],['all','Todos'],['trash','Lixeira']],CLIENT_MORE=[['Novo','Novos'],['Em contato','Em contato'],['Proposta enviada','Proposta'],['pending','Demonstração pendente'],['briefing','Formulário respondido'],['prazo','Prazo vencendo']],CLIENT_FILTERS=[...CLIENT_SEG,...CLIENT_MORE];
@@ -33,7 +35,7 @@ function copy(t){try{navigator.clipboard.writeText(t).then(()=>toast())}catch(e)
 function toast(){const b=document.createElement('div');b.textContent='Copiado ✓';b.style.cssText='position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:8px 16px;border-radius:20px;z-index:9';document.body.appendChild(b);setTimeout(()=>b.remove(),1200)}
 // Quem está usando o painel: dono (tudo) ou sócio (só os módulos liberados). Vem do servidor; o servidor também bloqueia.
 let ACCESS={role:'owner',modules:null};
-const canTab=t=>t==='help'||ACCESS.role==='owner'||(t!=='partners'&&t!=='backup'&&(ACCESS.modules||[]).includes(t));
+const canTab=t=>t==='help'||ACCESS.role==='owner'||(t!=='partners'&&t!=='backup'&&t!=='homepage'&&(ACCESS.modules||[]).includes(t));
 async function loadAccess(){try{const r=await fetch('/api/access?action=session',{credentials:'same-origin',cache:'no-store'});const d=await r.json();if(d.role==='partner'){ACCESS={role:'partner',id:String(d.id||''),name:d.name||'',modules:Array.isArray(d.modules)?d.modules:[]};document.body.classList.add('is-partner')}}catch{}window.promisaAccess=ACCESS;try{const t=await fetch('/api/access?action=team',{credentials:'same-origin',cache:'no-store'});if(t.ok)TEAM=(await t.json()).team||[]}catch{}}
 // Equipe (dono + sócios) e o "Responsável" de cada cliente (sem campo = o dono).
 let TEAM=[],clientOwner='all';
@@ -48,14 +50,19 @@ function toggleMoreNav(){const menu=document.getElementById("navMore"),button=do
 let lastAnimTab='',pmTimer=0;
 function countUpKpis(){if(window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)return;for(const el of document.querySelectorAll('#app .kpi > b,#app .kpi .dk-txt > b')){const txt=el.textContent.trim(),money=/R\$/.test(txt),neg=/^-|−/.test(txt),raw=txt.replace(/[^\d,]/g,'').replace(',','.'),end=(neg?-1:1)*(parseFloat(raw)||0);if(!end||Math.abs(end)>1e9)continue;const t0=performance.now(),dur=650;const step=t=>{if(!el.isConnected)return;const k=Math.min(1,(t-t0)/dur),e=1-Math.pow(1-k,3),v=end*e;el.textContent=money?R(v):String(Math.round(v));if(k<1)requestAnimationFrame(step);else el.textContent=txt};requestAnimationFrame(step)}}
 function render(){
+ if(tab==='staffPortfolio' && canTab(tab)){location.assign('/portfolio-equipe.html');return}
  if(!canTab(tab))tab=TABS.map(t=>t[0]).find(canTab)||'dash';
  document.getElementById("navMore")?.remove();
  const navBtn=t=>`<button type="button" class="${t[0]===tab?'on':''}" aria-current="${t[0]===tab?'page':'false'}" data-click="go" data-click-args="${esc(JSON.stringify([t[0]]))}"><span class="em">${t[1]}</span><span>${t[2]}</span></button>`;
  const group=(label,ids)=>{const list=TABS.filter(t=>ids.includes(t[0])&&canTab(t[0]));return list.length?`<div class="nav-group"><span class="nav-label">${label}</span>${list.map(navBtn).join('')}</div>`:''};
- const primaryIds=['dash','clients','mySites'],moreIds=['partners','bank','products','entregas','plano','notes','projects','backup','prompts2','instagram','clientPanel','clientAccess','help'],moreActive=moreIds.includes(tab);
+ const primaryIds=['dash','clients','mySites'],moreIds=['partners','bank','products','entregas','plano','notes','projects','backup','prompts2','instagram','clientPanel','clientAccess','homepage','staffPortfolio','help'],moreActive=moreIds.includes(tab);
  $('#nav').innerHTML=`<div class="brand"><img src="${ICON}" alt=""><div><b>Promisa</b><small>Gestão de negócios digitais</small></div></div>`+group('Principal',primaryIds)+group('Mais',moreIds)+`<div class="nav-mobile">${TABS.filter(t=>primaryIds.includes(t[0])&&canTab(t[0])).map(navBtn).join('')}<button type="button" class="${moreActive?'on':''}" id="moreToggle" aria-expanded="false" aria-controls="navMore" data-click="toggleMoreNav" data-click-args="[]"><span class="em">${MORE_ICON}</span><span>Mais</span></button></div><div id="navMore" aria-label="Mais seções">${TABS.filter(t=>moreIds.includes(t[0])&&canTab(t[0])).map(navBtn).join('')}</div>`;
  document.body.appendChild(document.getElementById("navMore"));
- $('#app').innerHTML=({dash,clients,entregas:entregasPage,plano,mySites:personalSites,projects,notes:notesPage,backup:backupPage,prompts2:promptsPage,instagram:instagramPage,clientPanel:clientPanelPage,clientAccess:clientAccessPage,bank:bankPage,help:helpPage,products:productsPage,partners:partnersPage})[tab]();
+ $('#app').innerHTML=({dash,clients,entregas:entregasPage,plano,mySites:personalSites,projects,notes:notesPage,backup:backupPage,prompts2:promptsPage,instagram:instagramPage,clientPanel:clientPanelPage,clientAccess:clientAccessPage,bank:bankPage,help:helpPage,homepage:homepagePage,products:productsPage,partners:partnersPage})[tab]();
+ if(tab==='homepage'){
+  mountModule('promisaHomepage','/assets/homepage-panel.js','homepageRoot');
+  drawHomepageProjects();
+ }
  if(tab==='mySites') drawClientSites();
  if(tab==='projects') drawProjects();
  if(tab==='clients') drawClients();
@@ -116,6 +123,31 @@ function loadLib(name,src){if(window[name])return Promise.resolve(window[name]);
 function mountModule(name,src,rootId){const root=document.getElementById(rootId);if(!root)return;if(window[name]){window[name].mount(root);return}const fail=()=>{if(root.isConnected&&!window[name]){root.innerHTML='<div class="card"><b>Não consegui abrir esta tela.</b><p class="sub">Verifique a internet e toque em tentar de novo.</p><button type="button" class="sec">Tentar de novo</button></div>';root.querySelector('button').addEventListener('click',()=>{root.innerHTML='<p class="sub">Carregando…</p>';mountModule(name,src,rootId)})}};const s=document.createElement('script');s.src=src+'?r='+Date.now();s.onload=()=>{const r=document.getElementById(rootId);if(window[name]&&r)window[name].mount(r);else fail()};s.onerror=fail;document.head.append(s);setTimeout(fail,15000)}
 function partnersPage(){return `<h1>👥 Sócios</h1><p class="sub">Crie o acesso do seu sócio com usuário e senha e escolha quais partes do painel ele pode ver. Só você vê esta tela.</p><div id="partnersRoot"><p class="sub">Carregando…</p></div>`}
 function productsPage(){return `<h1>📦 Produtos físicos</h1><p class="sub">Estoque, compras e vendas das suas placas e outros produtos: quanto custou, quanto lucrou e quem falta pagar.</p><div id="productsRoot"><p class="sub">Carregando…</p></div>`}
+function homepagePage(){return `<h1>Página inicial</h1><p class="sub">Edite o conteúdo da página pública da Promisa.</p>
+  <section class="card" aria-labelledby="homepage-projects-title">
+    <h2 id="homepage-projects-title">Projetos do portfólio</h2>
+    <p class="sub">Escolha um site da biblioteca para editar título, categoria, posição e destino do clique no portfólio.</p>
+    <div id="homepageProjects"></div>
+  </section>
+  <div id="homepageRoot"><p class="sub">Carregando textos e botões…</p></div>`}
+async function drawHomepageProjects(){
+ const root=document.getElementById('homepageProjects');
+ if(!root)return;
+ root.textContent='Carregando sites…';
+ try{
+  await loadSiteRows();
+  if(!root.isConnected)return;
+  const sites=[...clientSiteRows].sort((a,b)=>Number(Boolean(b.featured?.on))-Number(Boolean(a.featured?.on)) || (a.featured?.order??99)-(b.featured?.order??99) || String(a.name).localeCompare(String(b.name),'pt-BR'));
+  if(!sites.length){root.textContent='Nenhum site disponível neste painel.';return}
+  root.innerHTML=`<form class="demo-links-form"><label>Site<select required><option value="">Escolher site…</option>${sites.map(site=>`<option value="${esc(site.id)}">${esc(site.name)}${site.featured?.on?' · Em destaque (posição '+esc(site.featured.order)+')':''}</option>`).join('')}</select></label><div><button type="submit" class="sec">Editar destaque</button></div><p role="status" class="sub"></p></form>`;
+  const form=root.querySelector('form');
+  form.addEventListener('submit',async event=>{
+   event.preventDefault();
+   try{await openFeatured(form.querySelector('select').value)}
+   catch(error){form.querySelector('[role="status"]').textContent=error.message||'Não foi possível abrir o destaque.'}
+  });
+ }catch{root.textContent='Não foi possível carregar a biblioteca. Reabra Página inicial para tentar de novo.'}
+}
 function helpPage(){return `<h1>Ajuda</h1><p class="sub">Tutorial de todos os módulos, botões e funções do painel. Use a busca ou toque num módulo.</p><div id="helpRoot"><p class="sub">Carregando…</p></div>`}
 function bankPage(){return `<h1>🏦 Extratos bancários</h1><p class="sub">Importe o extrato do seu banco e veja quanto entrou, quanto saiu e para onde foi o dinheiro, mês a mês. Só você vê esta tela.</p><div id="bankRoot"><p class="sub">Carregando…</p></div>`}
 function clientAccessPage(){return `<h1>🔐 Acessos dos clientes</h1><p class="sub">Controle interno: quem pode editar o próprio site, quando editou e o botão para cortar o acesso. Só você vê esta tela.</p><div id="caRoot"></div>`}
@@ -898,7 +930,7 @@ async function briefingRevoke(id){
 
 // Projetos em destaque da página inicial (de 1 a 6; prévia ao vivo, sem link).
 const FEATURED_MAX=6;
-async function publishFeatured(){await loadSiteRows();const items=clientSiteRows.filter(s=>s.featured?.on).sort((a,b)=>a.featured.order-b.featured.order).slice(0,FEATURED_MAX).map(s=>({siteId:s.id,title:s.featured.title,category:s.featured.category,order:s.featured.order,demo:s.featured.demo===true}));const data=await demoLinksApi('featured-publish',{items});const skipped=data.skipped||[];clientSiteToast(skipped.length?`Publicado: ${data.published}. Não publicado (ainda não salvo online): ${skipped.length}. Aguarde "Salvo online" e publique de novo.`:`Destaques publicados na página inicial (${data.published}).`);return data}
+async function publishFeatured(){await loadSiteRows();const items=clientSiteRows.filter(s=>s.featured?.on).sort((a,b)=>a.featured.order-b.featured.order).slice(0,FEATURED_MAX).map(s=>({siteId:s.id,person:s.featured.person,siteUrl:s.featured.siteUrl,title:s.featured.title,category:s.featured.category,order:s.featured.order,demo:s.featured.demo===true}));const data=await demoLinksApi('featured-publish',{items});const skipped=data.skipped||[];clientSiteToast(skipped.length?`Publicado: ${data.published}. Não publicado (ainda não salvo online): ${skipped.length}. Aguarde "Salvo online" e publique de novo.`:`Destaques publicados na página inicial (${data.published}).`);return data}
 async function openFeatured(key){await loadSiteRows();const site=clientSiteRows.find(x=>x.id===key);if(!site)return;
 const el=(tag,cls,text)=>{const node=document.createElement(tag);if(cls)node.className=cls;if(text!==undefined)node.textContent=text;return node};
 const lead=site.siteType==='pessoal'?null:(LEADS()||[]).find(x=>String(x.id)===String(site.leadId));const cur=site.featured||{on:false,title:lead?.client||site.name||'',category:'',order:1,demo:false};
@@ -906,10 +938,16 @@ const dialog=el('dialog','project-preview-dialog demo-links-dialog');dialog.setA
 const form=el('form','demo-links-form');
 const checkRow=(label,checked)=>{const wrap=el('label','demo-check');const box=el('input');box.type='checkbox';box.checked=checked;wrap.append(box,document.createTextNode(' '+label));form.append(wrap);return box};
 const field=(label,node)=>{const wrap=el('label','');wrap.append(document.createTextNode(label),node);form.append(wrap);return node};
-form.append(el('p','demo-links-info','Mostra uma prévia ao vivo deste site na seção "Projetos em destaque" da página inicial. Quem visita só olha: a prévia não abre o site. Até '+FEATURED_MAX+' projetos.'));
+form.append(el('p','demo-links-info','Mostra uma prévia ao vivo deste site na seção "Projetos em destaque" da página inicial. Ao clicar, o visitante abre o site original ou a demonstração anexada. Até '+FEATURED_MAX+' projetos.'));
 const on=checkRow('Mostrar nos Projetos em destaque',cur.on===true);
 const title=el('input');title.type='text';title.maxLength=60;title.value=cur.title;field('Título',title);
 const category=el('input');category.type='text';category.maxLength=60;category.value=cur.category;category.placeholder='Ex.: Tatuagem e ilustração';field('Categoria',category);
+const person=el('select');
+for(const [id,name] of [['','Sem vínculo'],['alexandre','Alexandre'],['vitor','Vitor'],['yuri','Yuri'],['vitoria','Vitória']]){
+ const option=el('option','',name);option.value=id;person.append(option);
+}
+person.value=cur.person||'';field('Portfólio do profissional',person);
+const siteUrl=el('input');siteUrl.type='url';siteUrl.placeholder='https://';siteUrl.value=cur.siteUrl||'';field('Site original (deixe vazio para abrir a demonstração anexada)',siteUrl);
 const order=el('select');for(let i=1;i<=FEATURED_MAX;i++){const o=el('option','',String(i));o.value=String(i);order.append(o)}order.value=String(cur.order||1);field('Posição (1 aparece primeiro)',order);
 const demo=checkRow('É um site demonstrativo',cur.demo===true);
 const save=el('button','','Salvar e publicar');save.type='submit';
@@ -920,9 +958,9 @@ now.addEventListener('click',async()=>{now.disabled=true;try{await publishFeatur
 form.addEventListener('submit',async event=>{event.preventDefault();const name=title.value.trim();
  if(on.checked){if(!name)return clientSiteToast('Digite o título do projeto.');const others=clientSiteRows.filter(s=>s.id!==site.id&&s.featured?.on).length;if(others>=FEATURED_MAX)return clientSiteToast('Já existem '+FEATURED_MAX+' projetos em destaque. Desligue um deles antes de ligar este.')}
  save.disabled=true;
- try{site.featured={on:on.checked,title:name||cur.title||site.name||'Projeto',category:category.value.trim(),order:Number(order.value),demo:demo.checked};site.updatedAt=new Date().toISOString();await clientSiteTx('readwrite',o=>o.put(site));
+ try{site.featured={on:on.checked,person:person.value,siteUrl:siteUrl.value.trim(),title:name||cur.title||site.name||'Projeto',category:category.value.trim(),order:Number(order.value),demo:demo.checked};site.updatedAt=new Date().toISOString();await clientSiteTx('readwrite',o=>o.put(site));
   try{await publishFeatured()}catch(e){clientSiteToast('Salvo, mas não foi publicado: '+(e.message||'erro')+'. Use "Publicar destaques agora".')}
-  await drawClientSites();dialog.close()}
+  if(tab==='homepage')await drawHomepageProjects();else await drawClientSites();dialog.close()}
  catch(e){clientSiteToast(e.message||'Não foi possível salvar.')}finally{save.disabled=false}});
 dialog.append(el('h2','','⭐ Destaque no site'),el('p','demo-links-site',site.name||'Site'),form,close);document.body.append(dialog);dialog.showModal()}
 function planPromptsList(planId,data,withHeading){
