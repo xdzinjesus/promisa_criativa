@@ -686,7 +686,7 @@
     });
   }
 
-  function enableViewer(items, cards) {
+  function enableViewer(items, cards, currentOnTV) {
     const viewer = $('.portfolio-viewer');
     const expand = $('.portfolio-expand');
     const frame = $('iframe', viewer);
@@ -699,7 +699,7 @@
       if (ok && !reduce) G.fromTo(frame, { opacity: .65 }, { opacity: 1, duration: .3, overwrite: true });
     }
     expand.hidden = false;
-    expand.onclick = () => { viewer.showModal(); show(current); };
+    expand.onclick = () => { viewer.showModal(); show(currentOnTV() ?? current); };
     $('[data-close]', viewer).onclick = () => viewer.close();
     viewer.onclose = () => { frame.removeAttribute('src'); expand.focus(); };
     for (const [selector, step] of [['[data-prev]', -1], ['[data-next]', 1]]) {
@@ -726,7 +726,26 @@
         if (!items.length) return;
         const cards = items.map(featuredCard);
         deck.replaceChildren(...cards);
-        enableViewer(items, cards);
+        let active = 0;
+        const single = cards.length === 1 || data.homepage?.projects?.layout === 'single';
+        if (single) {
+          deck.classList.add('portfolio-screen--single');
+          const next = $('.portfolio-volume');
+          const show = () => {
+            cards.forEach((card, index) => { card.hidden = index !== active; });
+            fitLive($('.deck-live', cards[active]));
+          };
+          show();
+          if (cards.length > 1) {
+            next.hidden = false;
+            $('.portfolio-volume-placeholder').hidden = true;
+            next.onclick = () => {
+              active = (active + 1) % cards.length;
+              show();
+            };
+          }
+        }
+        enableViewer(items, cards, () => single ? active : undefined);
         const boxes = cards.map(c => c.querySelector('.deck-live'));
         boxes.forEach(fitLive);
         if ('ResizeObserver' in window) { const ro = new ResizeObserver(es => es.forEach(e => fitLive(e.target))); boxes.forEach(x => ro.observe(x)); }
