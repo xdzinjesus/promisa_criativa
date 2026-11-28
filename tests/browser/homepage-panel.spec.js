@@ -22,6 +22,7 @@ test('Página inicial edita o carrossel e o Caminho 01 pelo painel', async ({ pa
   const projects = page.getByRole('region', { name: 'Projetos reais' });
   const path = page.getByRole('region', { name: 'Caminho 01 · O site' });
   await expect(projects.getByLabel('Título', { exact: true })).toHaveValue('Portfólio');
+  await projects.getByLabel('Visualização da TV').selectOption('single');
   await projects.getByLabel('Título', { exact: true }).fill('Conheça nossos projetos.');
   await projects.getByRole('button', { name: 'Salvar e publicar' }).click();
   await expect(projects.getByRole('status')).toContainText('Publicado');
@@ -31,6 +32,7 @@ test('Página inicial edita o carrossel e o Caminho 01 pelo painel', async ({ pa
   await expect(path.getByRole('status')).toContainText('Publicado');
 
   await page.reload();
+  await expect(projects.getByLabel('Visualização da TV')).toHaveValue('single');
   await expect(projects.getByLabel('Título', { exact: true })).toHaveValue('Conheça nossos projetos.');
   await page.goto('/');
   await expect(page.locator('#projects-title')).toContainText('Conheça nossos projetos.');
