@@ -13,6 +13,7 @@ for (const file of ['index.html', 'portfolio-equipe.html', 'privacidade.html', '
  await writeFile(`public/${file}`, html);
 }
 await cp('assets', 'public/assets', { recursive: true });
+await build({ entryPoints: ['src/hero-plush.tsx'], bundle: true, minify: true, jsx: 'automatic', platform: 'browser', target: ['es2022'], outfile: 'public/assets/hero-plush.js' });
 await build({ entryPoints: ['src/cloud-client.js'], bundle: true, minify: true, platform: 'browser', target: ['es2022'], outfile: 'public/assets/cloud.js' });
 await build({ entryPoints: ['src/panel-security.js'], bundle: true, minify: true, platform: 'browser', target: ['es2022'], outfile: 'public/assets/security.js' });
 await build({ entryPoints: ['src/briefing-page.js'], bundle: true, minify: true, platform: 'browser', target: ['es2022'], outfile: 'public/assets/briefing.js' });
