@@ -394,7 +394,7 @@ html.menu-open { overflow: hidden; }
   .seal {
     top: auto;
     right: clamp(8px, 2vw, 32px);
-    bottom: -44px;
+    bottom: -24px;
     width: clamp(245px, 24vw, 320px);
   }
 
