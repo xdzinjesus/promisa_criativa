@@ -368,51 +368,6 @@ html.menu-open { overflow: hidden; }
 /* =========================================================
    1. HERO
    ========================================================= */
-.hero { padding-top: clamp(130px, 13vw, 176px); padding-bottom: clamp(110px, 12vw, 190px); overflow: hidden; }
-.hero__inner { position: relative; }
-.hero__title { position: relative; z-index: 1; font-size: clamp(34px, 5.1vw, 78px); font-weight: 900; line-height: 1.12; max-width: 15em; }
-.hero__title .line { display: block; }
-.hero__tag { position: absolute; z-index: 3; animation: float 4.6s ease-in-out infinite; }
-.hero__tag--1 { left: 1%; top: -46px; rotate: -8deg; }
-.hero__tag--2 { right: 3%; top: 15%; rotate: 7deg; animation-delay: -1.4s; }
-.hero__tag--3 { left: 47%; top: 33%; rotate: -5deg; animation-delay: -2.6s; }
-.hero__foot { position: relative; z-index: 2; display: grid; gap: 28px; margin-top: clamp(28px, 4vw, 56px); max-width: 560px; }
-.hero__lede { color: rgba(255, 255, 255, .82); font-size: clamp(16px, 1.25vw, 19px); }
-.hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 28px; }
-
-.seal { position: absolute; right: -1%; top: 40%; z-index: 2; width: clamp(180px, 27vw, 400px); aspect-ratio: 1; }
-.seal__ring { width: 100%; height: 100%; overflow: visible; }
-.hero-plush {
-  position: absolute;
-  inset: 0;
-  visibility: hidden;
-  mask-image: radial-gradient(ellipse closest-side, #000 87%, transparent 100%);
-}
-.hero-plush[data-ready] { visibility: visible; }
-.seal:has(.hero-plush[data-ready]) .seal__ring { visibility: hidden; }
-@media (min-width: 1024px) {
-  .seal {
-    top: auto;
-    right: clamp(8px, 2vw, 32px);
-    bottom: -24px;
-    width: clamp(245px, 24vw, 320px);
-  }
-
-  .seal__ring {
-    position: absolute;
-    inset: 15%;
-    width: 70%;
-    height: 70%;
-  }
-}
-
-.seal__shadow { fill: var(--violet-deep); }
-.seal__bg { fill: var(--purple); }
-.seal__text { font-family: var(--font-display); font-weight: 800; font-size: 19px; letter-spacing: .04em; text-transform: uppercase; fill: var(--ink); }
-.seal__core-bg { fill: #fff; stroke: var(--ink); stroke-width: 5; }
-.seal__logo { transform-box: fill-box; transform-origin: center; transition: rotate .6s var(--ease-snap), scale .6s var(--ease-snap); }
-.seal:hover .seal__logo { rotate: -10deg; scale: 1.08; }
-
 .hero__marquee { margin-top: clamp(56px, 8vw, 110px); padding-block: 18px; border-block: 1px solid rgba(255, 255, 255, .08); }
 .hero__marquee li { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; white-space: nowrap; font-size: clamp(16px, 1.7vw, 24px); color: #fff; padding-inline: clamp(14px, 2vw, 28px); }
 .hero__marquee li:nth-child(4n+3) { color: var(--purple-200); }
@@ -1062,25 +1017,11 @@ html.has-cursor input, html.has-cursor textarea { cursor: text; }
   .menu__aside { border-left: 0; padding-left: 0; border-top: 1px solid var(--ink-line); padding-top: 28px; }
   .diff__orbit { display: none; }
 
-  .hero__inner { display: flex; flex-direction: column; }
-  .hero__title { order: 1; }
-  .seal { order: 2; position: relative; right: auto; top: auto; align-self: flex-end; width: min(38vw, 270px); margin-top: -18px; }
-  .hero__foot { order: 3; margin-top: 4px; }
-  .hero__tag--3 { display: none; }
   .deal__grid { display: flex; flex-wrap: wrap; justify-content: center; }
   .deal__slot { flex: 0 1 calc((100% - 2 * clamp(10px, 1.2vw, 18px)) / 3); }
 }
 
 @media (max-width: 767px) {
-  .hero { padding-top: 118px; }
-  .hero__title { font-size: clamp(31px, 9.4vw, 46px); line-height: 1.14; }
-  .seal { width: min(54vw, 230px); margin-top: -8px; }
-  .hero__foot { margin-top: 20px; }
-  .hero__tag--1 { top: -42px; left: 0; }
-  .hero__tag--2 { left: auto; right: 0; top: auto; bottom: calc(100% - 4px); display: none; }
-  .hero__tag--3 { display: none; }
-  .hero__actions .btn { width: 100%; }
-
   .deal__grid { grid-template-columns: minmax(0, 1fr); }
   .deal__slot { flex-basis: 100%; min-height: 0; border: 0; }
   .deal__stamp { position: relative; left: auto; bottom: auto; translate: none; display: table; margin: 22px auto 0; }

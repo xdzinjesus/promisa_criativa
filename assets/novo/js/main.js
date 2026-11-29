@@ -215,19 +215,13 @@
   /* ---------- Entrada (cortina + hero) ---------- */
   const curtain = $('.curtain');
   function heroIn() {
-    const title = $('#hero-title');
-    const tl = G.timeline();
-    tl.add(revealSplit(title), 0)
-      .fromTo('.hero__title .shape', { scale: 0, rotate: -120 }, { scale: 1, rotate: 0, duration: 0.9, ease: 'back.out(2)', stagger: 0.12 }, 0.25)
-      .fromTo('[data-hero-tag]', { y: -40, opacity: 0, rotate: -20 }, { y: 0, opacity: 1, rotate: 0, duration: 0.9, ease: 'back.out(2.2)', stagger: 0.12 }, 0.5)
-      .fromTo('[data-seal]', { scale: 0.4, rotate: -140, opacity: 0 }, { scale: 1, rotate: 0, opacity: 1, duration: 1.3, ease: 'back.out(1.5)' }, 0.35)
-      .fromTo('[data-hero-fade]', { y: 26, opacity: 0 }, { y: 0, opacity: 1, duration: 0.9, ease: 'power3.out', stagger: 0.1 }, 0.6)
-      .fromTo('.hero__marquee', { opacity: 0 }, { opacity: 1, duration: 1 }, 0.8);
-    return tl;
+    return G.timeline()
+      .fromTo('[data-hero-entry]', { y: 18, opacity: 0 }, { y: 0, opacity: 1, duration: .75, ease: 'power3.out', stagger: .07 }, 0)
+      .fromTo('.hero__marquee', { opacity: 0 }, { opacity: 1, duration: .8 }, .28);
   }
   function startIntro() {
     if (!ok || reduce) { if (curtain) curtain.remove(); return; }
-    G.set(['[data-hero-tag]', '[data-seal]', '[data-hero-fade]', '.hero__marquee'], { opacity: 0 });
+    G.set(['[data-hero-entry]', '.hero__marquee'], { opacity: 0 });
     const tl = G.timeline({ delay: 0.1 });
     tl.to('.curtain__inner', { scale: 0.86, opacity: 0, duration: 0.45, ease: 'power2.in' })
       .to(curtain, { yPercent: -100, duration: 0.95, ease: 'expo.inOut', onComplete: () => curtain && curtain.remove() }, '-=0.05')
@@ -339,11 +333,7 @@
   });
 
   /* ---------- Selo giratório do hero ---------- */
-  const sealSpin = $('.seal__spin');
-  if (sealSpin && ok && !reduce) {
-    let rot = 0;
-    G.ticker.add(() => { rot += 0.12 + Math.min(Math.abs(velocity) * 0.06, 3); sealSpin.setAttribute('transform', `rotate(${rot % 360} 150 150)`); });
-  }
+
 
   /* ---------- Olhos que seguem o cursor ---------- */
   const eyeSets = $$('[data-eyes], .mascot__eyes').map(svg => {

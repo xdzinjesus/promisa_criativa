@@ -21,6 +21,7 @@
 <meta name="twitter:image" content="__SITE_URL__/assets/novo/img/projeto-kaetano-ink.webp">
 <link rel="icon" type="image/webp" href="assets/novo/img/promisa-simbolo.webp">
 <link rel="stylesheet" href="assets/novo/css/styles.css">
+<link rel="stylesheet" href="assets/novo/css/hero-editor.css">
 <script src="assets/novo/js/boot.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Promisa Criação Digital","alternateName":"Promisa Criativa","url":"__SITE_URL__/","sameAs":["https://www.instagram.com/promisa_criativa/"],"contactPoint":{"@type":"ContactPoint","telephone":"+55-49-93381-1600","contactType":"Atendimento comercial","availableLanguage":"Portuguese"}}</script>
 </head>
@@ -84,6 +85,9 @@
     <img src="assets/novo/img/promisa-simbolo.webp" alt="" width="900" height="943">
     <span>Promisa</span>
   </a>
+  <nav class="nav__links" aria-label="Atalhos">
+    <a href="#caminhos">Serviços</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
+  </nav>
   <a class="nav__cta" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa e quero pedir um orçamento." target="_blank" rel="noopener">
     <span>Orçamento</span><svg aria-hidden="true"><use href="#g-arrow"/></svg>
   </a>
@@ -120,38 +124,111 @@
 <main id="conteudo">
 
 <!-- ============ 1. HERO ============ -->
-<section class="hero ground-dark" id="inicio" aria-labelledby="hero-title">
-  <div class="container hero__inner">
-    <span class="tag tag--purple hero__tag hero__tag--1" data-hero-tag>Sem template</span>
-    <span class="tag tag--white hero__tag hero__tag--2" data-hero-tag>Prazo combinado</span>
-    <span class="tag tag--purple hero__tag hero__tag--3" data-hero-tag>Sem enrolação</span>
+<section class="hero ground-dark" id="inicio" aria-labelledby="hero-title" data-hero-editor data-editor-mode="select" data-editor-selection="text">
+  <div class="hero-workbench">
+    <div class="hero-board">
+      <div class="hero-board__meta" data-hero-entry>
+        <span>▦ Hero / Promisa</span>
+        <span class="hero-board__edition"><i></i> Prévia interativa</span>
+      </div>
 
-    <h1 class="hero__title display" id="hero-title" data-split="hero">
-      <span class="line">Sua marca <svg class="shape shape--flower" aria-hidden="true"><use href="#g-flower"/></svg> na tela</span>
-      <span class="line">com <span class="hl">presença</span>,</span>
-      <span class="line">não com <svg class="shape shape--spark" aria-hidden="true"><use href="#g-spark"/></svg></span>
-      <span class="line"><span class="strike">cara de template.</span></span>
-    </h1>
+      <div class="hero-editor-tools" role="group" aria-label="Ferramentas de edição" data-hero-entry>
+        <button type="button" data-editor-tool="select" aria-label="Selecionar" aria-pressed="true" title="Selecionar">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 6H7v10m0-10 11 11"/></svg>
+        </button>
+        <button type="button" data-editor-tool="rectangle" aria-label="Retângulo" aria-pressed="false" title="Retângulo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="1"/></svg>
+        </button>
+        <button type="button" data-editor-tool="text" aria-label="Editar texto" aria-pressed="false" title="Editar texto">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14m-7 0v14"/></svg>
+        </button>
+        <button type="button" data-editor-tool="pencil" aria-label="Lápis" aria-pressed="false" title="Lápis">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4-1 12-12a2.1 2.1 0 0 0-3-3L5 16l-1 4Zm11-14 3 3"/></svg>
+        </button>
+        <button type="button" data-editor-tool="circle" aria-label="Círculo" aria-pressed="false" title="Círculo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/></svg>
+        </button>
+      </div>
 
-    <div class="hero__foot">
-      <p class="hero__lede" data-hero-fade>Sites, identidade visual e materiais que fazem o seu negócio ser visto, lembrado e escolhido. Você fala direto com quem cria, e escopo, prazo e investimento ficam definidos antes de começar.</p>
-      <div class="hero__actions" data-hero-fade>
-        <a class="btn btn--purple btn--lg" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa e quero pedir um orçamento." target="_blank" rel="noopener" data-magnetic><span>Pedir orçamento no WhatsApp</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-        <a class="link-line" href="#caminhos">Ver os dois caminhos <svg aria-hidden="true"><use href="#g-down"/></svg></a>
+      <div class="hero-board__canvas" data-editor-canvas data-hero-entry>
+        <h1 class="hero__title" id="hero-title">Sua marca na tela com <span class="hero-word"><span class="hero-word__text" data-editor-text>presença</span><span class="hero-word__selection" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>, não com <del>cara de template</del>.</h1>
+        <svg class="hero-board__art" data-editor-art aria-hidden="true"></svg>
+      </div>
+      <p class="hero-board__hint" data-editor-hint hidden></p>
+
+      <div class="hero-board__lower">
+        <div class="hero__foot" data-hero-entry>
+          <p class="hero__lede">Sites, identidade visual e materiais <strong>criados do zero, junto com você.</strong> Você acompanha cada etapa e fala direto com quem cria.</p>
+          <div class="hero__actions">
+            <a class="btn hero-cta-primary" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa e quero pedir um orçamento." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#g-wa"/></svg><span>Pedir orçamento no WhatsApp</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
+            <a class="btn hero-cta-secondary" href="#caminhos"><span>Ver os dois caminhos</span><svg aria-hidden="true"><use href="#g-down"/></svg></a>
+          </div>
+          <p class="hero-board__promise"><span aria-hidden="true"><i>✦</i><i>✓</i><i>◷</i></span><span><strong>Sem template</strong> · prazo combinado · sem enrolação</span></p>
+        </div>
+
+        <aside class="hero-conversation" aria-label="Exemplo de conversa com a Promisa" data-hero-entry>
+          <div class="hero-collaborator hero-collaborator--studio" aria-hidden="true">
+            <svg viewBox="0 0 24 29"><path d="m3 3 17 10-8 1-4 9z"/></svg><span><b>Promisa</b></span>
+          </div>
+          <div class="hero-collaborator hero-collaborator--guest" aria-hidden="true">
+            <svg viewBox="0 0 24 29"><path d="m3 3 17 10-8 1-4 9z"/></svg><span><b>Você</b></span>
+          </div>
+          <div class="hero-message hero-message--guest">
+            <span class="hero-message__avatar" aria-hidden="true">VC</span>
+            <p><b>Você</b><span>Quero que a marca pareça só minha.</span></p>
+          </div>
+          <div class="hero-message hero-message--studio">
+            <img class="hero-message__avatar" src="assets/novo/img/promisa-simbolo.webp" alt="" width="26" height="26">
+            <p><b>Promisa</b><span>Feito. Nada de template aqui ✦</span></p>
+          </div>
+          <div class="hero-chat">
+            <div class="hero-chat__header"><img src="assets/novo/img/promisa-simbolo.webp" alt="" width="28" height="28"><div><strong>Promisa</strong><span>Exemplo de conversa</span></div></div>
+            <p>Oi! Quero um site pra minha empresa.</p>
+            <p>Bora! Te mando escopo, prazo e valor antes de começar. <span aria-hidden="true">✓✓</span></p>
+          </div>
+        </aside>
       </div>
     </div>
 
-    <div class="seal" data-seal aria-hidden="true">
-      <svg class="seal__ring" viewBox="0 0 300 300">
-        <defs><path id="seal-path" d="M150 150m-112 0a112 112 0 1 1 224 0a112 112 0 1 1-224 0"/></defs>
-        <circle class="seal__shadow" cx="158" cy="160" r="146"/>
-        <circle class="seal__bg" cx="150" cy="150" r="146"/>
-        <g class="seal__spin"><text class="seal__text"><textPath href="#seal-path" textLength="700" lengthAdjust="spacing">Promisa ✦ Design que cumpre o que promete ✦</textPath></text></g>
-        <circle class="seal__core-bg" cx="150" cy="150" r="84"/>
-        <image class="seal__logo" href="assets/novo/img/promisa-selo.svg" x="91" y="88" width="118" height="124" preserveAspectRatio="xMidYMid meet"/>
-      </svg>
-      <div class="hero-plush" data-hero-plush="assets/novo/img/promisa-p.png"></div>
-    </div>
+    <aside class="hero-inspector" aria-label="Controles da prévia" data-hero-entry>
+      <div class="hero-inspector__group">
+        <h2>Marca / Preview</h2>
+        <div class="hero-inspector__stage" aria-hidden="true">
+          <div class="hero-inspector__tile">
+            <img class="hero-inspector__poster" src="assets/novo/img/hero-plush-poster.webp" alt="" width="300" height="300" decoding="async">
+            <div class="hero-plush" data-hero-plush="assets/novo/img/promisa-p.png"></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-inspector__group">
+        <h2>Tipografia</h2>
+        <button class="hero-inspector__type" type="button" data-editor-type aria-label="Tipografia">
+          <span aria-hidden="true">Aa</span><span><strong data-editor-type-label>Tilt Warp</strong><small>Alternar fonte ↗</small></span>
+        </button>
+      </div>
+      <div class="hero-inspector__group">
+        <h2 id="hero-palette-label">Cores</h2>
+        <div class="hero-inspector__colors" role="group" aria-labelledby="hero-palette-label">
+          <button type="button" data-editor-color="#12101c" style="--swatch:#12101c" aria-label="Grafite" aria-pressed="false" title="Grafite"></button>
+          <button type="button" data-editor-color="#8b57f3" style="--swatch:#8b57f3" aria-label="Violeta" aria-pressed="true" title="Violeta"></button>
+          <button type="button" data-editor-color="#c6b6ff" style="--swatch:#c6b6ff" aria-label="Lavanda" aria-pressed="false" title="Lavanda"></button>
+          <button type="button" data-editor-color="#ea7ef0" style="--swatch:#ea7ef0" aria-label="Rosa" aria-pressed="false" title="Rosa"></button>
+        </div>
+      </div>
+      <div class="hero-inspector__group">
+        <h2>Projeto</h2>
+        <dl class="hero-inspector__facts">
+          <div><dt>Escopo</dt><dd>definido ✓</dd></div>
+          <div><dt>Prazo</dt><dd>combinado ✓</dd></div>
+          <div><dt>Template</dt><dd>0%</dd></div>
+        </dl>
+      </div>
+      <div class="hero-inspector__publish">
+        <p data-editor-status role="status">Pronto para publicar</p>
+        <button type="button" data-editor-publish aria-label="Publicar prévia">Publicar ↗</button>
+      </div>
+      <button class="hero-inspector__reset" type="button" data-editor-reset>Restaurar prévia</button>
+    </aside>
   </div>
 
   <div class="marquee hero__marquee" data-marquee data-speed="0.6">
@@ -914,6 +991,7 @@
 <script src="assets/novo/js/vendor/lenis.min.js" defer></script>
 <script src="assets/novo/js/main.js" defer></script>
 <script src="assets/hero-plush.js" defer></script>
+<script src="assets/novo/js/hero-editor.js" defer></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>

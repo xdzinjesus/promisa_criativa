@@ -10,7 +10,9 @@ function HeroTile({ host, image }: { host: HTMLElement; image: string }) {
     if (!canvas) return;
     const show = () => { host.dataset.ready = 'true'; };
     const hide = () => { delete host.dataset.ready; };
-    const frame = requestAnimationFrame(show);
+    const frame = requestAnimationFrame(() => {
+      if (canvas.getContext('webgl2')?.isContextLost() === false) show();
+    });
     canvas.addEventListener('webglcontextlost', hide);
     canvas.addEventListener('webglcontextrestored', show);
     return () => {
@@ -21,27 +23,54 @@ function HeroTile({ host, image }: { host: HTMLElement; image: string }) {
     };
   }, [host]);
 
-  return <PlushTile image={image} background="#09080e" scale={114} fur={{ density: 3 }} />;
+  return (
+    <PlushTile
+      image={image}
+      background="#09080e"
+      scale={114}
+      fur={{ density: 3 }}
+      entrance={{ animate: false }}
+      breeze={0}
+    />
+  );
 }
 
 async function renderTile(host: HTMLElement) {
   const image = host.dataset.heroPlush;
   if (!image || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  const probe = document.createElement('canvas').getContext('webgl2', {
-    failIfMajorPerformanceCaveat: true,
-    powerPreference: 'low-power',
-  });
-  if (!probe) return;
-  probe.getExtension('WEBGL_lose_context')?.loseContext();
-
   const artwork = new Image();
   artwork.src = image;
   await artwork.decode();
 
-  createRoot(host, {
-    onUncaughtError: () => { delete host.dataset.ready; },
-  }).render(<HeroTile host={host} image={image} />);
+  const initialize = () => {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const probe = document.createElement('canvas').getContext('webgl2', {
+      failIfMajorPerformanceCaveat: true,
+      powerPreference: 'low-power',
+    });
+    if (!probe) return;
+    probe.getExtension('WEBGL_lose_context')?.loseContext();
+
+    createRoot(host, {
+      onUncaughtError: () => { delete host.dataset.ready; },
+    }).render(<HeroTile host={host} image={image} />);
+  };
+  if ('requestIdleCallback' in window) window.requestIdleCallback(initialize, { timeout: 800 });
+  else requestAnimationFrame(initialize);
 }
 
-if (mount) void renderTile(mount).catch(() => {});
+if (mount) {
+  const prepare = () => { void renderTile(mount).catch(() => {}); };
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) return;
+      observer.disconnect();
+      prepare();
+    }, { rootMargin: '160px' });
+    observer.observe(mount);
+  } else {
+    prepare();
+  }
+}
