@@ -390,6 +390,21 @@ html.menu-open { overflow: hidden; }
 }
 .hero-plush[data-ready] { visibility: visible; }
 .seal:has(.hero-plush[data-ready]) .seal__ring { visibility: hidden; }
+@media (min-width: 1024px) {
+  .seal {
+    top: auto;
+    right: clamp(8px, 2vw, 32px);
+    bottom: -44px;
+    width: clamp(245px, 24vw, 320px);
+  }
+
+  .seal__ring {
+    position: absolute;
+    inset: 15%;
+    width: 70%;
+    height: 70%;
+  }
+}
 
 .seal__shadow { fill: var(--violet-deep); }
 .seal__bg { fill: var(--purple); }
