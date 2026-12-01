@@ -21,25 +21,26 @@ test('Página inicial edita o carrossel e o Caminho 01 pelo painel', async ({ pa
   await expect(page.getByRole('heading', { name: 'Projetos do portfólio' })).toBeVisible();
   const projects = page.getByRole('region', { name: 'Projetos reais' });
   const path = page.getByRole('region', { name: 'Caminho 01 · O site' });
-  await expect(projects.getByLabel('Título', { exact: true })).toHaveValue('Portfólio');
-  await projects.getByLabel('Visualização da TV').selectOption('single');
+  await expect(projects.getByLabel('Título', { exact: true })).toHaveValue('Em cartaz: portfólio digital');
   await projects.getByLabel('Título', { exact: true }).fill('Conheça nossos projetos.');
   await projects.getByRole('button', { name: 'Salvar e publicar' }).click();
   await expect(projects.getByRole('status')).toContainText('Publicado');
-  await path.getByLabel('Descrição', { exact: true }).fill('Um site para o seu negócio.');
+  await path.getByLabel('Trecho em destaque', { exact: true }).fill('crescer');
+  await path.getByLabel('Item 2 · Título', { exact: true }).fill('Chama no zap');
   await path.getByLabel('Link do botão', { exact: true }).fill('#monte');
   await path.getByRole('button', { name: 'Salvar e publicar' }).click();
   await expect(path.getByRole('status')).toContainText('Publicado');
 
   await page.reload();
-  await expect(projects.getByLabel('Visualização da TV')).toHaveValue('single');
   await expect(projects.getByLabel('Título', { exact: true })).toHaveValue('Conheça nossos projetos.');
+  await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/');
-  await expect(page.locator('#projects-title')).toContainText('Conheça nossos projetos.');
-  await expect(page.locator('#caminho-01 .stack-card__copy p')).toHaveText('Um site para o seu negócio.');
+  await expect(page.locator('#projetos .head .title')).toHaveText('Conheça nossos projetos.');
+  await expect(page.locator('#caminho-01 .comic__text b')).toHaveText('crescer');
+  await expect(page.locator('#caminho-01 .comic__text')).toContainText('Para quem quer crescer, não só aparecer.');
+  await expect(page.locator('#caminho-01 .comic__feats li').nth(1)).toHaveText('Chama no zap O cliente chama sem procurar o botão.');
   await expect(page.locator('#caminho-01 a.btn')).toHaveAttribute('href', '#monte');
-  await expect(page.locator('.orbit__you')).toHaveText('Sua presença digital');
-  await expect(page.locator('.portfolio-empty')).toBeVisible();
+  await expect(page.locator('#caminho-01 a.btn')).toContainText('Ver os planos de site');
 });
 test('Menu administrativo dos portfólios publica projeto só para a equipe', async ({ page }) => {
   await page.goto('/acesso.html');

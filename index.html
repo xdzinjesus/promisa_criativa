@@ -1,997 +1,761 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Promisa Criativa — Sua marca na tela com presença, não com cara de template</title>
-<meta name="description" content="Sites com animações de cinema, identidade visual e presença digital sob medida. Você fala direto com quem cria, e escopo, prazo e investimento ficam definidos antes de começar.">
-<meta name="theme-color" content="#09080e">
-<meta property="og:title" content="Promisa Criativa — Sua marca na tela com presença">
-<meta property="og:description" content="Sites, identidade visual e presença digital sob medida. Sem template, sem enrolação.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="pt_BR">
-<meta name="color-scheme" content="dark">
-<link rel="canonical" href="__SITE_URL__/">
-<meta name="robots" content="index,follow">
-<meta property="og:site_name" content="Promisa Criação Digital">
-<meta property="og:url" content="__SITE_URL__/">
-<meta property="og:image" content="__SITE_URL__/assets/novo/img/projeto-kaetano-ink.webp">
-<meta property="og:image:alt" content="Projeto da Promisa: site da Kaetano Ink">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="__SITE_URL__/assets/novo/img/projeto-kaetano-ink.webp">
-<link rel="icon" type="image/webp" href="assets/novo/img/promisa-simbolo.webp">
-<link rel="stylesheet" href="assets/novo/css/styles.css">
-<link rel="stylesheet" href="assets/novo/css/hero-editor.css">
-<script src="assets/novo/js/boot.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Promisa Criação Digital","alternateName":"Promisa Criativa","url":"__SITE_URL__/","sameAs":["https://www.instagram.com/promisa_criativa/"],"contactPoint":{"@type":"ContactPoint","telephone":"+55-49-93381-1600","contactType":"Atendimento comercial","availableLanguage":"Portuguese"}}</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Promisa Criativa — Sua marca na tela com presença, não com cara de template</title>
+  <meta name="description" content="Sites, identidade visual e materiais criados do zero, junto com você. Você acompanha cada etapa e fala direto com quem cria.">
+  <meta name="theme-color" content="#5b21c8">
+  <meta property="og:title" content="Promisa Criativa — Sua marca na tela com presença">
+  <meta property="og:description" content="Sites, identidade visual e presença digital sob medida. Sem template, sem enrolação.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Promisa Criação Digital">
+  <meta property="og:url" content="__SITE_URL__/">
+  <meta property="og:image" content="__SITE_URL__/assets/home/img/pe/trio.webp">
+  <meta property="og:image:alt" content="Pê, o mascote da Promisa Criativa">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="__SITE_URL__/assets/home/img/pe/trio.webp">
+  <link rel="canonical" href="__SITE_URL__/">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="assets/home/img/promisa-simbolo.webp" type="image/webp">
+  <link rel="stylesheet" href="assets/home/fonts/fonts.css">
+  <link rel="stylesheet" href="assets/home/css/style.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Promisa Criação Digital","alternateName":"Promisa Criativa","url":"__SITE_URL__/","sameAs":["https://www.instagram.com/promisa_criativa/"],"contactPoint":{"@type":"ContactPoint","telephone":"+55-49-93381-1600","contactType":"Atendimento comercial","availableLanguage":"Portuguese"}}</script>
 </head>
 <body>
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-<!-- ============ SPRITE DE FIGURINHAS (SVG) ============ -->
-<svg class="sprite" aria-hidden="true" focusable="false">
+<!-- ================= SÍMBOLOS SVG ================= -->
+<svg width="0" height="0" class="sr-only" aria-hidden="true">
   <defs>
-    <filter id="fx-sticker" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
-      <feMorphology in="SourceAlpha" operator="dilate" radius="8" result="d"/>
-      <feOffset in="d" dx="9" dy="10" result="ds"/>
-      <feFlood flood-color="#09080e" result="ink"/>
-      <feComposite in="ink" in2="ds" operator="in" result="shadow"/>
-      <feFlood flood-color="#ffffff" result="w"/>
-      <feComposite in="w" in2="d" operator="in" result="outline"/>
-      <feMerge><feMergeNode in="shadow"/><feMergeNode in="outline"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-    <symbol id="g-flower" viewBox="0 0 100 100"><g fill="currentColor"><circle cx="50" cy="27" r="23"/><circle cx="73" cy="50" r="23"/><circle cx="50" cy="73" r="23"/><circle cx="27" cy="50" r="23"/><rect x="27" y="27" width="46" height="46"/></g></symbol>
-    <symbol id="g-spark" viewBox="0 0 100 100"><path fill="currentColor" d="M50 2C53 30 70 47 98 50 70 53 53 70 50 98 47 70 30 53 2 50 30 47 47 30 50 2Z"/></symbol>
-    <symbol id="g-asterisk" viewBox="0 0 100 100"><g fill="currentColor"><rect x="43" y="4" width="14" height="92" rx="7"/><rect x="43" y="4" width="14" height="92" rx="7" transform="rotate(45 50 50)"/><rect x="43" y="4" width="14" height="92" rx="7" transform="rotate(90 50 50)"/><rect x="43" y="4" width="14" height="92" rx="7" transform="rotate(135 50 50)"/></g></symbol>
-    <symbol id="g-x" viewBox="0 0 100 100"><path d="M18 18 82 82M82 18 18 82" stroke="currentColor" stroke-width="15" stroke-linecap="round" fill="none"/></symbol>
-    <symbol id="g-check" viewBox="0 0 100 100"><path d="M22 52 42 72 78 30" stroke="currentColor" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
-    <symbol id="g-arrow" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
-    <symbol id="g-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
-    <symbol id="g-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
-    <symbol id="g-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
-    <symbol id="g-insta" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.2"/></g><circle cx="17.4" cy="6.6" r="1.4" fill="currentColor"/></symbol>
-    <symbol id="g-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.3 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 17.8a8 8 0 0 1-4.1-1.1l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 1 1 12 20Zm4.4-6c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.5-.4h-.5a.9.9 0 0 0-.7.3 2.8 2.8 0 0 0-.9 2.1 4.9 4.9 0 0 0 1 2.6 11.2 11.2 0 0 0 4.3 3.8c1.6.7 2.2.7 3 .6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .1-1.2c0-.1-.2-.2-.5-.3Z"/></symbol>
 
-    <!-- Figurinhas com contorno (estilo adesivo) -->
-    <symbol id="s-wrench" viewBox="0 0 100 100"><g transform="rotate(42 50 50)" stroke-linejoin="round"><path d="M36 6C24 10 22 30 34 38H44V88a6 6 0 0 0 12 0V38H66C78 30 76 10 64 6V20H36Z" fill="#fff" stroke="#fff" stroke-width="16"/><path d="M36 6C24 10 22 30 34 38H44V88a6 6 0 0 0 12 0V38H66C78 30 76 10 64 6V20H36Z" fill="#9c6aff" stroke="#09080e" stroke-width="5"/><circle cx="50" cy="78" r="3.5" fill="#09080e"/></g></symbol>
-    <symbol id="s-mug" viewBox="0 0 100 100"><g stroke-linejoin="round" stroke-linecap="round"><path d="M18 34h50v32a18 18 0 0 1-18 18H36a18 18 0 0 1-18-18z" fill="#fff" stroke="#fff" stroke-width="16"/><path d="M68 44h5a10 10 0 0 1 0 20h-5" fill="none" stroke="#fff" stroke-width="24"/><path d="M32 26c-5-6 5-9 0-16M44 26c-5-6 5-9 0-16M56 26c-5-6 5-9 0-16" fill="none" stroke="#fff" stroke-width="14"/><path d="M68 44h5a10 10 0 0 1 0 20h-5" fill="none" stroke="#09080e" stroke-width="13"/><path d="M68 44h5a10 10 0 0 1 0 20h-5" fill="none" stroke="#9c6aff" stroke-width="4"/><path d="M18 34h50v32a18 18 0 0 1-18 18H36a18 18 0 0 1-18-18z" fill="#9c6aff" stroke="#09080e" stroke-width="5"/><path d="M19 48h48" stroke="#09080e" stroke-width="5"/><path d="M19 56h48" stroke="#fff" stroke-width="7"/><path d="M32 26c-5-6 5-9 0-16M44 26c-5-6 5-9 0-16M56 26c-5-6 5-9 0-16" fill="none" stroke="#09080e" stroke-width="4.5"/></g></symbol>
-    <symbol id="s-bolt" viewBox="0 0 100 100"><g stroke-linejoin="round"><path d="M58 4 20 58h26l-8 38 44-58H56z" fill="#fff" stroke="#fff" stroke-width="16"/><path d="M58 4 20 58h26l-8 38 44-58H56z" fill="#9c6aff" stroke="#09080e" stroke-width="5"/></g></symbol>
-    <symbol id="s-cursor" viewBox="0 0 100 100"><g stroke-linejoin="round"><path d="M24 8v76l18-17 12 27 14-6-12-26h26z" fill="#fff" stroke="#fff" stroke-width="16"/><path d="M24 8v76l18-17 12 27 14-6-12-26h26z" fill="#9c6aff" stroke="#09080e" stroke-width="5"/></g></symbol>
-    <symbol id="s-heart" viewBox="0 0 100 100"><g stroke-linejoin="round"><path d="M50 88C20 66 8 48 8 31 8 17 19 8 31 8c9 0 15 5 19 12 4-7 10-12 19-12 12 0 23 9 23 23 0 17-12 35-42 57Z" fill="#fff" stroke="#fff" stroke-width="16"/><path d="M50 88C20 66 8 48 8 31 8 17 19 8 31 8c9 0 15 5 19 12 4-7 10-12 19-12 12 0 23 9 23 23 0 17-12 35-42 57Z" fill="#9c6aff" stroke="#09080e" stroke-width="5"/><path d="M24 28c2-6 7-9 12-9" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none"/></g></symbol>
-    <symbol id="s-pencil" viewBox="0 0 100 100"><g transform="rotate(38 50 50)" stroke-linejoin="round"><path d="M38 4h24v66L50 96 38 70z" fill="#fff" stroke="#fff" stroke-width="16"/><path d="M38 70h24L50 96z" fill="#fff" stroke="#09080e" stroke-width="5"/><path d="M45 84h10l-5 12z" fill="#09080e"/><rect x="38" y="20" width="24" height="50" fill="#9c6aff" stroke="#09080e" stroke-width="5"/><rect x="38" y="4" width="24" height="16" rx="4" fill="#d7c1ff" stroke="#09080e" stroke-width="5"/><path d="M50 22v46" stroke="#09080e" stroke-width="3"/></g></symbol>
-    <symbol id="s-smile" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#fff" stroke="#fff" stroke-width="16"/><circle cx="50" cy="50" r="40" fill="#9c6aff" stroke="#09080e" stroke-width="5"/><ellipse cx="37" cy="42" rx="5" ry="8" fill="#09080e"/><ellipse cx="63" cy="42" rx="5" ry="8" fill="#09080e"/><path d="M31 58q19 20 38 0" fill="none" stroke="#09080e" stroke-width="5" stroke-linecap="round"/></symbol>
-    <symbol id="s-star" viewBox="0 0 100 100"><g stroke-linejoin="round"><polygon points="50,8 61.8,35.8 91.8,38.4 69,58.2 75.9,87.6 50,72 24.1,87.6 31,58.2 8.2,38.4 38.2,35.8" fill="#fff" stroke="#fff" stroke-width="16"/><polygon points="50,8 61.8,35.8 91.8,38.4 69,58.2 75.9,87.6 50,72 24.1,87.6 31,58.2 8.2,38.4 38.2,35.8" fill="#9c6aff" stroke="#09080e" stroke-width="5"/></g></symbol>
-    <symbol id="s-palette" viewBox="0 0 100 100"><g stroke-linejoin="round"><path d="M50 8C24 8 6 26 6 48c0 20 16 36 34 36 8 0 10-6 8-12-2-7 3-12 10-12h12c10 0 24-6 24-24C94 18 74 8 50 8z" fill="#fff" stroke="#fff" stroke-width="16"/><path d="M50 8C24 8 6 26 6 48c0 20 16 36 34 36 8 0 10-6 8-12-2-7 3-12 10-12h12c10 0 24-6 24-24C94 18 74 8 50 8z" fill="#fff" stroke="#09080e" stroke-width="5"/><circle cx="28" cy="44" r="8" fill="#9c6aff" stroke="#09080e" stroke-width="4"/><circle cx="44" cy="26" r="8" fill="#d946ef" stroke="#09080e" stroke-width="4"/><circle cx="66" cy="26" r="8" fill="#7c3aed" stroke="#09080e" stroke-width="4"/><circle cx="76" cy="46" r="7" fill="#09080e"/></g></symbol>
-    <symbol id="s-phone" viewBox="0 0 100 100"><g stroke-linejoin="round"><rect x="26" y="6" width="48" height="88" rx="11" fill="#fff" stroke="#fff" stroke-width="16"/><rect x="26" y="6" width="48" height="88" rx="11" fill="#09080e"/><rect x="31" y="16" width="38" height="66" rx="5" fill="#efe8ff"/><path d="M38 30h24a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H48l-7 6v-6h-3a5 5 0 0 1-5-5V35a5 5 0 0 1 5-5z" fill="#9c6aff" stroke="#09080e" stroke-width="3.5"/><path d="M40 62h20M40 70h12" stroke="#09080e" stroke-width="4" stroke-linecap="round"/></g></symbol>
-    <symbol id="s-orbit" viewBox="0 0 100 100"><g fill="none" stroke-linecap="round"><ellipse cx="50" cy="50" rx="42" ry="17" transform="rotate(35 50 50)" stroke="#fff" stroke-width="20"/><ellipse cx="50" cy="50" rx="42" ry="17" transform="rotate(-35 50 50)" stroke="#fff" stroke-width="20"/><ellipse cx="50" cy="50" rx="42" ry="17" transform="rotate(35 50 50)" stroke="#09080e" stroke-width="12"/><ellipse cx="50" cy="50" rx="42" ry="17" transform="rotate(-35 50 50)" stroke="#09080e" stroke-width="12"/><ellipse cx="50" cy="50" rx="42" ry="17" transform="rotate(35 50 50)" stroke="#9c6aff" stroke-width="5"/><ellipse cx="50" cy="50" rx="42" ry="17" transform="rotate(-35 50 50)" stroke="#9c6aff" stroke-width="5"/></g><circle cx="50" cy="50" r="9" fill="#9c6aff" stroke="#09080e" stroke-width="4"/></symbol>
+    <symbol id="star" viewBox="0 0 100 100">
+      <path style="fill:var(--star,#f6b82a)" d="M50 5 C54 22 58 32 64 36 C72 38 84 38 95 40 C84 50 76 56 73 62 C73 72 78 84 80 95 C68 88 58 82 50 80 C42 82 32 88 20 95 C22 84 27 72 27 62 C24 56 16 50 5 40 C16 38 28 38 36 36 C42 32 46 22 50 5 Z" stroke="#15111a" stroke-width="6" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="burst" viewBox="0 0 200 200">
+      <path d="M100 4 L118 52 L162 22 L150 74 L198 78 L158 108 L192 146 L140 142 L146 194 L108 160 L80 198 L70 148 L22 170 L44 124 L2 104 L48 84 L18 42 L70 52 L74 6 Z" fill="#e5352b" stroke="#15111a" stroke-width="7" stroke-linejoin="round"/>
+    </symbol>
+
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
   </defs>
 </svg>
 
-<!-- ============ CORTINA DE ENTRADA ============ -->
-<div class="curtain" aria-hidden="true">
-  <div class="curtain__inner">
-    <img class="curtain__logo" src="assets/novo/img/promisa-simbolo.webp" alt="" width="900" height="943">
-    <span class="curtain__word">Promisa</span>
+<!-- ================= INTRO: ROLO DE FILME ================= -->
+<div class="intro" aria-hidden="true">
+  <div class="intro__leader">
+    <div class="intro__sweep"></div>
+    <span class="intro__cross intro__cross--h"></span>
+    <span class="intro__cross intro__cross--v"></span>
+    <span class="intro__ring intro__ring--1"></span>
+    <span class="intro__ring intro__ring--2"></span>
+    <b class="intro__num">3</b>
   </div>
+  <div class="intro__card">
+    <img class="intro__pe" src="assets/home/img/pe/jump.webp" alt="" width="642" height="540">
+    <div class="intro__frame">
+      <small>uma produção</small>
+      <strong>Promisa</strong>
+      <span>Criativa</span>
+      <small>apresenta</small>
+    </div>
+  </div>
+  <button class="intro__skip" type="button">Pular ↘</button>
 </div>
 
-<!-- ============ NAVEGAÇÃO ============ -->
-<header class="nav" data-nav>
-  <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
-    <span class="nav__burger" aria-hidden="true"><i></i><i></i><i></i></span>
-    <span class="sr-only" data-menu-label>Abrir menu</span>
-  </button>
-  <a class="nav__brand" href="#inicio" aria-label="Promisa Criativa, voltar ao início">
-    <img src="assets/novo/img/promisa-simbolo.webp" alt="" width="900" height="943">
-    <span>Promisa</span>
+<!-- ================= FILME POR CIMA DE TUDO ================= -->
+<div class="film" aria-hidden="true">
+  <div class="film__grain"></div>
+  <div class="film__flicker"></div>
+  <div class="film__scratches"></div>
+  <div class="film__vignette"></div>
+</div>
+
+<!-- cursor de luva -->
+<div class="cursor" aria-hidden="true"><img src="assets/home/img/pe/luva-tchau.webp" alt="" width="243" height="246"></div>
+
+<!-- ================= TOPO ================= -->
+<header class="top">
+  <a class="brand" href="#inicio" aria-label="Promisa Criativa — início">
+    <span class="brand__p"><img src="assets/home/img/pe/cabeca.webp" alt="" width="180" height="180"></span>
+    <span class="brand__name">Promisa<small>criativa</small></span>
   </a>
-  <nav class="nav__links" aria-label="Atalhos">
-    <a href="#caminhos">Serviços</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a>
+  <nav class="top__nav" aria-label="Principal">
+    <span class="top__blob" aria-hidden="true"></span>
+    <a href="#caminhos" data-spy="#caminhos"><span class="roll" data-text="Caminhos">Caminhos</span></a>
+    <a href="#planos" data-spy="#planos"><span class="roll" data-text="Planos">Planos</span></a>
+    <a href="#projetos" data-spy="#projetos"><span class="roll" data-text="Projetos">Projetos</span></a>
+    <a href="#equipe" data-spy="#equipe"><span class="roll" data-text="Equipe">Equipe</span></a>
+    <a href="#processo" data-spy="#processo"><span class="roll" data-text="Processo">Processo</span></a>
   </nav>
-  <a class="nav__cta" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa e quero pedir um orçamento." target="_blank" rel="noopener">
-    <span>Orçamento</span><svg aria-hidden="true"><use href="#g-arrow"/></svg>
-  </a>
+  <a class="top__cta" href="https://wa.me/5549933811600" data-wa="Olá! Vi o site da Promisa e quero pedir um orçamento." target="_blank" rel="noopener"><span class="top__bulbs" aria-hidden="true"></span><svg aria-hidden="true"><use href="#wa"/></svg><span>Orçamento</span></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span><span class="sr-only">Abrir menu</span></button>
 </header>
 
-<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu principal" hidden data-menu>
-  <div class="menu__inner">
-    <nav class="menu__nav" aria-label="Seções do site">
-      <ol class="menu__list">
-        <li><a href="#inicio" data-menu-link><svg class="menu__stk" aria-hidden="true"><use href="#s-heart"/></svg><span>Início</span><em>Você está aqui</em></a></li>
-        <li><a href="#caminhos" data-menu-link><svg class="menu__stk" aria-hidden="true"><use href="#s-bolt"/></svg><span>Caminhos</span></a></li>
-        <li><a href="#monte" data-menu-link><svg class="menu__stk" aria-hidden="true"><use href="#s-pencil"/></svg><span>Monte seu projeto</span></a></li>
-        <li><a href="#para-quem" data-menu-link><svg class="menu__stk" aria-hidden="true"><use href="#s-smile"/></svg><span>Para quem</span></a></li>
-        <li><a href="#planos" data-menu-link><svg class="menu__stk" aria-hidden="true"><use href="#s-star"/></svg><span>Planos</span></a></li>
-        <li><a href="#projetos" data-menu-link><svg class="menu__stk" aria-hidden="true"><use href="#s-palette"/></svg><span>Projetos</span></a></li>
-        <li><a href="portfolio-equipe.html"><svg class="menu__stk" aria-hidden="true"><use href="#s-palette"/></svg><span>Portfólios da equipe</span></a></li>
-        <li><a href="#processo" data-menu-link><svg class="menu__stk" aria-hidden="true"><use href="#s-cursor"/></svg><span>Processo</span></a></li>
-      </ol>
+<div id="menu" class="menu" hidden>
+  <div class="menu__bg" aria-hidden="true">
+    <div class="menu__rays"></div>
+    <span class="menu__spot menu__spot--l"></span>
+    <span class="menu__spot menu__spot--r"></span>
+    <svg class="menu__twinkle" style="--x:12%;--y:22%;--s:26px" viewBox="0 0 100 100"><use href="#star"/></svg>
+    <svg class="menu__twinkle" style="--x:84%;--y:30%;--s:20px" viewBox="0 0 100 100"><use href="#star"/></svg>
+    <svg class="menu__twinkle" style="--x:70%;--y:62%;--s:30px" viewBox="0 0 100 100"><use href="#star"/></svg>
+    <svg class="menu__twinkle" style="--x:8%;--y:70%;--s:18px" viewBox="0 0 100 100"><use href="#star"/></svg>
+  </div>
+  <div class="menu__stage">
+    <p class="menu__title" aria-hidden="true">Escolha a cena</p>
+    <nav class="menu__nav" aria-label="Menu">
+      <a href="#caminhos" style="--c:var(--yellow)"><b>01</b><span>Caminhos<small>O site ou a presença completa</small></span></a>
+      <a href="#monte" style="--c:var(--sky)"><b>02</b><span>Monte seu projeto<small>Plano recomendado em 3 toques</small></span></a>
+      <a href="#planos" style="--c:var(--pink)"><b>03</b><span>Planos<small>Essencial, Profissional e Premium</small></span></a>
+      <a href="#projetos" style="--c:var(--yellow)"><b>04</b><span>Projetos<small>Em cartaz e a Roleta da Presença</small></span></a>
+      <a href="#equipe" style="--c:var(--sky)"><b>05</b><span>Equipe<small>Fale com quem cria</small></span></a>
+      <a href="#processo" style="--c:var(--pink)"><b>06</b><span>Processo<small>Do primeiro olá à entrega</small></span></a>
     </nav>
-    <aside class="menu__aside">
-      <p class="eyebrow">Fale com quem cria</p>
-      <a class="menu__contact" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa e gostaria de conversar sobre um projeto." target="_blank" rel="noopener">+55 (49) 93381-1600</a>
-      <a class="menu__contact" href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener">@promisa_criativa</a>
-      <div class="menu__social">
-        <a class="social" href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener" aria-label="Instagram da Promisa"><svg aria-hidden="true"><use href="#g-insta"/></svg></a>
-        <a class="social" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa." target="_blank" rel="noopener" aria-label="WhatsApp da Promisa"><svg aria-hidden="true"><use href="#g-wa"/></svg></a>
-      </div>
-      <a class="btn btn--purple" href="#monte" data-menu-link><span>Montar meu projeto</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-      <p class="menu__legal"><a href="/privacidade.html" target="_blank" rel="noopener">Privacidade</a></p>
-    </aside>
+    <div class="menu__foot">
+      <a class="btn btn--yellow" href="https://wa.me/5549933811600" data-wa="Olá! Vi o site da Promisa e quero pedir um orçamento." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg>+55 (49) 93381-1600</a>
+      <a class="btn btn--ghost" href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener">@promisa_criativa</a>
+    </div>
+  </div>
+  <div class="menu__floor" aria-hidden="true">
+    <img class="menu__walker" src="assets/home/img/pe/stride.webp" alt="" width="638" height="618">
+  </div>
+  <div class="menu__curtain menu__curtain--l" aria-hidden="true"></div>
+  <div class="menu__curtain menu__curtain--r" aria-hidden="true"></div>
+</div>
+
+<main id="inicio">
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+  <div class="hero__rays" aria-hidden="true"></div>
+  <div class="hero__dots" aria-hidden="true"></div>
+
+  <svg class="deco deco--star" data-bob style="--x:6%;--y:16%;--s:54px" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="deco deco--star" data-bob="b" style="--x:46%;--y:8%;--s:34px" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="deco deco--star" data-bob style="--x:92%;--y:70%;--s:44px" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="deco deco--star" data-bob="b" style="--x:3%;--y:80%;--s:30px" aria-hidden="true"><use href="#star"/></svg>
+
+  <div class="hero__copy">
+    <p class="tag tag--cream hero__tag" data-pop>✦ Sem template · prazo combinado · sem enrolação</p>
+    <h1 class="hero__title">
+      <span class="hero__l1" data-split>Sua marca na tela com</span>
+      <span class="hero__big" data-split>presença,</span>
+      <span class="hero__l3" data-split>não com <s>cara de template</s>.</span>
+    </h1>
+    <p class="hero__lede" data-pop>Sites, identidade visual e materiais <b>criados do zero, junto com você</b>. Você acompanha cada etapa e fala direto com quem cria.</p>
+    <div class="hero__ctas" data-pop>
+      <a class="btn btn--yellow btn--lg" data-approve href="https://wa.me/5549933811600" data-wa="Olá! Vi o site da Promisa e quero pedir um orçamento." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Pedir orçamento no WhatsApp</a>
+      <a class="btn btn--ghost btn--lg" href="#caminhos">Ver os dois caminhos <svg><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+
+  <!-- Mascote: o Pê -->
+  <div class="hero__stage">
+    <div class="seal" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <defs><path id="seal-path" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs>
+        <circle cx="100" cy="100" r="96" fill="#e5352b" stroke="#15111a" stroke-width="6"/>
+        <circle cx="100" cy="100" r="58" fill="#f8ead0" stroke="#15111a" stroke-width="5"/>
+        <text><textPath href="#seal-path">NADA DE TEMPLATE ✦ FEITO DO ZERO ✦ </textPath></text>
+      </svg>
+      <b>0%<small>template</small></b>
+    </div>
+
+    <div class="mascot" data-pose="stride">
+      <p class="mascot__say" aria-live="polite"><span>Oi! Eu sou o Pê.</span></p>
+      <button class="mascot__btn" type="button" aria-label="O Pê, mascote da Promisa. Clique para ele pular">
+        <span class="mascot__flip">
+          <span class="mascot__body">
+            <span class="mascot__boil">
+              <img class="mascot__img is-on" data-pose="stride" src="assets/home/img/pe/stride.webp" alt="" width="638" height="618" fetchpriority="high">
+              <img class="mascot__img" data-pose="thumbs" src="assets/home/img/pe/thumbs.webp" alt="" width="706" height="604">
+              <img class="mascot__img" data-pose="jump" src="assets/home/img/pe/jump.webp" alt="" width="642" height="540">
+            </span>
+          </span>
+        </span>
+      </button>
+      <span class="mascot__shadow" aria-hidden="true"></span>
+    </div>
+  </div>
+</section>
+
+<!-- letreiro -->
+<div class="marquee" aria-label="Serviços">
+  <div class="marquee__track">
+    <span>Sites sob medida</span><svg><use href="#star"/></svg><span>Identidade visual</span><svg><use href="#star"/></svg><span>Posts para redes</span><svg><use href="#star"/></svg><span>Banners e folders</span><svg><use href="#star"/></svg><span>Materiais personalizados</span><svg><use href="#star"/></svg><span>Gestão empresarial</span><svg><use href="#star"/></svg><span>Animações de cinema</span><svg><use href="#star"/></svg>
+    <span aria-hidden="true">Sites sob medida</span><svg><use href="#star"/></svg><span aria-hidden="true">Identidade visual</span><svg><use href="#star"/></svg><span aria-hidden="true">Posts para redes</span><svg><use href="#star"/></svg><span aria-hidden="true">Banners e folders</span><svg><use href="#star"/></svg><span aria-hidden="true">Materiais personalizados</span><svg><use href="#star"/></svg><span aria-hidden="true">Gestão empresarial</span><svg><use href="#star"/></svg><span aria-hidden="true">Animações de cinema</span><svg><use href="#star"/></svg>
   </div>
 </div>
 
-<main id="conteudo">
+<!-- ================= PROMESSAS QUEBRADAS ================= -->
+<section class="broken">
+  <header class="head head--center">
+    <p class="tag tag--black" data-pop>Já ouviu essa?</p>
+    <h2 class="title" data-split>Tocar um negócio já é puxado.</h2>
+    <p class="head__sub" data-pop>Ter presença online não deveria ser um <em class="script">mistério.</em></p>
+  </header>
 
-<!-- ============ 1. HERO ============ -->
-<section class="hero ground-dark" id="inicio" aria-labelledby="hero-title" data-hero-editor data-editor-mode="select" data-editor-selection="text">
-  <div class="hero-workbench">
-    <div class="hero-board">
-      <div class="hero-board__meta" data-hero-entry>
-        <span>▦ Hero / Promisa</span>
-        <span class="hero-board__edition"><i></i> Prévia interativa</span>
-      </div>
-
-      <div class="hero-editor-tools" role="group" aria-label="Ferramentas de edição" data-hero-entry>
-        <button type="button" data-editor-tool="select" aria-label="Selecionar" aria-pressed="true" title="Selecionar">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 6H7v10m0-10 11 11"/></svg>
-        </button>
-        <button type="button" data-editor-tool="rectangle" aria-label="Retângulo" aria-pressed="false" title="Retângulo">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="1"/></svg>
-        </button>
-        <button type="button" data-editor-tool="text" aria-label="Editar texto" aria-pressed="false" title="Editar texto">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14m-7 0v14"/></svg>
-        </button>
-        <button type="button" data-editor-tool="pencil" aria-label="Lápis" aria-pressed="false" title="Lápis">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 20 4-1 12-12a2.1 2.1 0 0 0-3-3L5 16l-1 4Zm11-14 3 3"/></svg>
-        </button>
-        <button type="button" data-editor-tool="circle" aria-label="Círculo" aria-pressed="false" title="Círculo">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/></svg>
-        </button>
-      </div>
-
-      <div class="hero-board__canvas" data-editor-canvas data-hero-entry>
-        <h1 class="hero__title" id="hero-title">Sua marca na tela com <span class="hero-word"><span class="hero-word__text" data-editor-text>presença</span><span class="hero-word__selection" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span>, não com <del>cara de template</del>.</h1>
-        <svg class="hero-board__art" data-editor-art aria-hidden="true"></svg>
-      </div>
-      <p class="hero-board__hint" data-editor-hint hidden></p>
-
-      <div class="hero-board__lower">
-        <div class="hero__foot" data-hero-entry>
-          <p class="hero__lede">Sites, identidade visual e materiais <strong>criados do zero, junto com você.</strong> Você acompanha cada etapa e fala direto com quem cria.</p>
-          <div class="hero__actions">
-            <a class="btn hero-cta-primary" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa e quero pedir um orçamento." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#g-wa"/></svg><span>Pedir orçamento no WhatsApp</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-            <a class="btn hero-cta-secondary" href="#caminhos"><span>Ver os dois caminhos</span><svg aria-hidden="true"><use href="#g-down"/></svg></a>
-          </div>
-          <p class="hero-board__promise"><span aria-hidden="true"><i>✦</i><i>✓</i><i>◷</i></span><span><strong>Sem template</strong> · prazo combinado · sem enrolação</span></p>
-        </div>
-
-        <aside class="hero-conversation" aria-label="Exemplo de conversa com a Promisa" data-hero-entry>
-          <div class="hero-collaborator hero-collaborator--studio" aria-hidden="true">
-            <svg viewBox="0 0 24 29"><path d="m3 3 17 10-8 1-4 9z"/></svg><span><b>Promisa</b></span>
-          </div>
-          <div class="hero-collaborator hero-collaborator--guest" aria-hidden="true">
-            <svg viewBox="0 0 24 29"><path d="m3 3 17 10-8 1-4 9z"/></svg><span><b>Você</b></span>
-          </div>
-          <div class="hero-message hero-message--guest">
-            <span class="hero-message__avatar" aria-hidden="true">VC</span>
-            <p><b>Você</b><span>Quero que a marca pareça só minha.</span></p>
-          </div>
-          <div class="hero-message hero-message--studio">
-            <img class="hero-message__avatar" src="assets/novo/img/promisa-simbolo.webp" alt="" width="26" height="26">
-            <p><b>Promisa</b><span>Feito. Nada de template aqui ✦</span></p>
-          </div>
-          <div class="hero-chat">
-            <div class="hero-chat__header"><img src="assets/novo/img/promisa-simbolo.webp" alt="" width="28" height="28"><div><strong>Promisa</strong><span>Exemplo de conversa</span></div></div>
-            <p>Oi! Quero um site pra minha empresa.</p>
-            <p>Bora! Te mando escopo, prazo e valor antes de começar. <span aria-hidden="true">✓✓</span></p>
-          </div>
-        </aside>
-      </div>
-    </div>
-
-    <aside class="hero-inspector" aria-label="Controles da prévia" data-hero-entry>
-      <div class="hero-inspector__group">
-        <h2>Marca / Preview</h2>
-        <div class="hero-inspector__stage" aria-hidden="true">
-          <div class="hero-inspector__tile">
-            <img class="hero-inspector__poster" src="assets/novo/img/hero-plush-poster.webp" alt="" width="300" height="300" decoding="async">
-            <div class="hero-plush" data-hero-plush="assets/novo/img/promisa-p.png"></div>
-          </div>
-        </div>
-      </div>
-      <div class="hero-inspector__group">
-        <h2>Tipografia</h2>
-        <button class="hero-inspector__type" type="button" data-editor-type aria-label="Tipografia">
-          <span aria-hidden="true">Aa</span><span><strong data-editor-type-label>Tilt Warp</strong><small>Alternar fonte ↗</small></span>
-        </button>
-      </div>
-      <div class="hero-inspector__group">
-        <h2 id="hero-palette-label">Cores</h2>
-        <div class="hero-inspector__colors" role="group" aria-labelledby="hero-palette-label">
-          <button type="button" data-editor-color="#12101c" style="--swatch:#12101c" aria-label="Grafite" aria-pressed="false" title="Grafite"></button>
-          <button type="button" data-editor-color="#8b57f3" style="--swatch:#8b57f3" aria-label="Violeta" aria-pressed="true" title="Violeta"></button>
-          <button type="button" data-editor-color="#c6b6ff" style="--swatch:#c6b6ff" aria-label="Lavanda" aria-pressed="false" title="Lavanda"></button>
-          <button type="button" data-editor-color="#ea7ef0" style="--swatch:#ea7ef0" aria-label="Rosa" aria-pressed="false" title="Rosa"></button>
-        </div>
-      </div>
-      <div class="hero-inspector__group">
-        <h2>Projeto</h2>
-        <dl class="hero-inspector__facts">
-          <div><dt>Escopo</dt><dd>definido ✓</dd></div>
-          <div><dt>Prazo</dt><dd>combinado ✓</dd></div>
-          <div><dt>Template</dt><dd>0%</dd></div>
-        </dl>
-      </div>
-      <div class="hero-inspector__publish">
-        <p data-editor-status role="status">Pronto para publicar</p>
-        <button type="button" data-editor-publish aria-label="Publicar prévia">Publicar ↗</button>
-      </div>
-      <button class="hero-inspector__reset" type="button" data-editor-reset>Restaurar prévia</button>
-    </aside>
+  <div class="broken__grid">
+    <article class="promise"><span class="promise__n">Promessa quebrada 01</span><p>Fecharam o site para a "semana que vem". Já faz três meses e nada no ar.</p><b class="promise__stamp">Quebrada!</b></article>
+    <article class="promise"><span class="promise__n">Promessa quebrada 02</span><p>O logo foi feito às pressas. Hoje cada material sai de uma cor diferente.</p><b class="promise__stamp">Quebrada!</b></article>
+    <article class="promise"><span class="promise__n">Promessa quebrada 03</span><p>O site até existe, mas no celular tudo quebra e ninguém chama no WhatsApp.</p><b class="promise__stamp">Quebrada!</b></article>
+    <article class="promise"><span class="promise__n">Promessa quebrada 04</span><p>Você posta toda semana, mas cada arte parece de uma empresa diferente.</p><b class="promise__stamp">Quebrada!</b></article>
+    <article class="promise"><span class="promise__n">Promessa quebrada 05</span><p>O orçamento parecia fechado, até chegar um valor extra no fim do projeto.</p><b class="promise__stamp">Quebrada!</b></article>
   </div>
 
-  <div class="marquee hero__marquee" data-marquee data-speed="0.6">
-    <div class="marquee__track">
-      <ul class="marquee__group">
-        <li>Sites sob medida</li><li class="sep"><svg><use href="#g-flower"/></svg></li>
-        <li>Identidade visual</li><li class="sep"><svg><use href="#g-spark"/></svg></li>
-        <li>Posts para redes</li><li class="sep"><svg><use href="#g-asterisk"/></svg></li>
-        <li>Banners e folders</li><li class="sep"><svg><use href="#g-flower"/></svg></li>
-        <li>Materiais personalizados</li><li class="sep"><svg><use href="#g-spark"/></svg></li>
-        <li>Gestão empresarial</li><li class="sep"><svg><use href="#g-asterisk"/></svg></li>
-        <li>Animações de cinema</li><li class="sep"><svg><use href="#g-flower"/></svg></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 2. DOR: PROMESSAS QUEBRADAS ============ -->
-<section class="pain ground-light" id="promessas" aria-labelledby="pain-title">
-  <div class="edge edge--wave" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="edge__fill" d="M0 70C170 18 360 4 560 30s390 92 600 78c120-8 210-38 280-62V120H0Z"/><path class="edge__line" d="M0 70C170 18 360 4 560 30s390 92 600 78c120-8 210-38 280-62"/></svg></div>
-  <svg class="decor decor--ring" aria-hidden="true" viewBox="0 0 100 100"><circle cx="50" cy="50" r="38" fill="none" stroke="currentColor" stroke-width="12"/></svg>
-  <svg class="decor decor--spark" aria-hidden="true"><use href="#g-spark"/></svg>
-  <div class="container">
-    <p class="eyebrow">Já ouviu essa?</p>
-    <h2 class="pain__title display" id="pain-title" data-split>
-      Tocar um negócio <span class="stk"><svg><use href="#s-wrench"/></svg></span> já é puxado.
-      <span class="stk"><svg><use href="#s-mug"/></svg></span> Ter presença online não deveria ser um
-      <span class="stk stk--eyes"><svg viewBox="0 0 120 84" data-eyes><g stroke-linejoin="round"><ellipse cx="34" cy="42" rx="26" ry="33" fill="#fff" stroke="#fff" stroke-width="14"/><ellipse cx="86" cy="42" rx="26" ry="33" fill="#fff" stroke="#fff" stroke-width="14"/><g class="blink"><ellipse cx="34" cy="42" rx="26" ry="33" fill="#fff" stroke="#09080e" stroke-width="5"/><ellipse cx="86" cy="42" rx="26" ry="33" fill="#fff" stroke="#09080e" stroke-width="5"/><circle class="pupil" cx="38" cy="46" r="12" fill="#09080e"/><circle class="pupil" cx="90" cy="46" r="12" fill="#09080e"/></g></g></svg></span>
-      <span class="hl">mistério.</span>
-    </h2>
-
-    <div class="deal" data-deal>
-      <ol class="deal__grid">
-        <li class="deal__slot"><article class="pcard pcard--purple"><svg class="pcard__x" aria-hidden="true"><use href="#g-x"/></svg><p class="pcard__label">Promessa quebrada 01</p><p class="pcard__text">Fecharam o site para a "semana que vem". Já faz três meses e nada no ar.</p></article></li>
-        <li class="deal__slot"><article class="pcard pcard--white"><svg class="pcard__x" aria-hidden="true"><use href="#g-x"/></svg><p class="pcard__label">Promessa quebrada 02</p><p class="pcard__text">O logo foi feito às pressas. Hoje cada material sai de uma cor diferente.</p></article></li>
-        <li class="deal__slot"><article class="pcard pcard--ink"><svg class="pcard__x" aria-hidden="true"><use href="#g-x"/></svg><p class="pcard__label">Promessa quebrada 03</p><p class="pcard__text">O site até existe, mas no celular tudo quebra e ninguém chama no WhatsApp.</p></article></li>
-        <li class="deal__slot"><article class="pcard pcard--white"><svg class="pcard__x" aria-hidden="true"><use href="#g-x"/></svg><p class="pcard__label">Promessa quebrada 04</p><p class="pcard__text">Você posta toda semana, mas cada arte parece de uma empresa diferente.</p></article></li>
-        <li class="deal__slot"><article class="pcard pcard--purple"><svg class="pcard__x" aria-hidden="true"><use href="#g-x"/></svg><p class="pcard__label">Promessa quebrada 05</p><p class="pcard__text">O orçamento parecia fechado, até chegar um valor extra no fim do projeto.</p></article></li>
-      </ol>
-      <span class="deal__stamp tag tag--purple" data-deal-stamp>5 promessas quebradas</span>
-    </div>
-
-    <div class="pain__verdict">
-      <h3 class="display" data-split>Três promessas quebradas já seria demais. <span class="hl">Você está na quinta.</span></h3>
-      <p data-reveal>Nada disso é culpa sua. É o jeito como esse mercado costuma funcionar. A gente mostra outro caminho em uma conversa, sem compromisso.</p>
-      <div class="pain__actions" data-reveal>
-        <a class="btn btn--ink" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa. Cansei de promessa quebrada e quero conversar sobre o meu projeto." target="_blank" rel="noopener" data-magnetic><span>Quero outro caminho</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-        <a class="link-line link-line--ink" href="#caminhos">Ou veja os dois jeitos de resolver <svg aria-hidden="true"><use href="#g-down"/></svg></a>
+  <div class="broken__out">
+    <div class="counter" aria-hidden="true"><b data-count="5">0</b><small>promessas<br>quebradas</small></div>
+    <div>
+      <h3 class="broken__punch" data-split>Três promessas quebradas já seria demais. Você está na quinta.</h3>
+      <p>Nada disso é culpa sua. É o jeito como esse mercado costuma funcionar. A gente mostra outro caminho em uma conversa, sem compromisso.</p>
+      <div class="row">
+        <a class="btn btn--purple" href="https://wa.me/5549933811600" data-wa="Olá! Vi o site da Promisa e quero conhecer outro caminho." target="_blank" rel="noopener">Quero outro caminho <svg><use href="#arrow"/></svg></a>
+        <a class="link" href="#caminhos">Ou veja os dois jeitos de resolver</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ 3. SOLUÇÃO: DOIS CAMINHOS ============ -->
-<section class="solution ground-dark" id="caminhos" aria-labelledby="sol-title">
-  <div class="edge edge--dip" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="edge__fill" d="M0 0Q720 210 1440 0V120H0Z"/><path class="edge__line" d="M0 0Q720 210 1440 0"/></svg></div>
-  <svg class="decor decor--asterisk" aria-hidden="true"><use href="#g-asterisk"/></svg>
-  <div class="container">
-    <div class="sol__head">
-      <div>
-        <p class="eyebrow">Escolha seu caminho</p>
-        <h2 class="display sol__title" id="sol-title" data-split>Dois jeitos de resolver. <span class="hl">Um time</span> por trás dos dois.</h2>
-      </div>
-      <p class="sol__lede" data-reveal><span class="mark">Promisa Criativa</span> é o estúdio do Alexandre, do Vitor e do Yuri: três sócios que juntam direção de arte, IA e código para criar sites com movimento de cinema. Tem quem queira só o site certo. Tem quem queira a marca inteira cuidada. Você escolhe, ou fica com os dois.</p>
-    </div>
+<!-- ================= RAIO ANTI-TEMPLATE ================= -->
+<section class="ray">
+  <div class="ray__bg" aria-hidden="true"></div>
+  <header class="head">
+    <p class="tag tag--yellow" data-pop>O Raio Anti-Template™</p>
+    <h2 class="title title--light" data-split>Site parado não passa daqui.</h2>
+    <p class="head__sub">A gente conhece o atalho do template porque vê ele todo dia. Então criamos um raio para ele. <b>Aponte para o site genérico. Dispare. Veja a marca ganhar vida.</b></p>
+  </header>
 
-    <div class="mascot">
-      <p class="mascot__motto display" data-split>Design primeiro. <span class="hl">Enrolação nunca.</span></p>
-      <div class="mascot__fig" data-mascot aria-hidden="true">
-        <img src="assets/novo/img/promisa-simbolo.webp" alt="" width="900" height="943" loading="lazy">
-        <svg class="mascot__eyes" viewBox="0 0 120 60"><g class="blink"><ellipse cx="34" cy="30" rx="22" ry="25" fill="#fff" stroke="#09080e" stroke-width="5"/><ellipse cx="86" cy="30" rx="22" ry="25" fill="#fff" stroke="#09080e" stroke-width="5"/><circle class="pupil" cx="36" cy="33" r="10" fill="#09080e"/><circle class="pupil" cx="88" cy="33" r="10" fill="#09080e"/><circle cx="32" cy="27" r="3" fill="#fff" class="pupil-shine"/><circle cx="84" cy="27" r="3" fill="#fff" class="pupil-shine"/></g></svg>
-      </div>
-      <p class="mascot__name">O Pê da Promisa</p>
-      <a class="btn btn--purple" href="#monte" data-magnetic><span>Montar meu projeto</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-    </div>
-
-    <div class="choices">
-      <a class="choice choice--purple" href="#caminho-01" data-reveal>
-        <span class="choice__kicker">Caminho 01</span>
-        <strong class="choice__title display">O site</strong>
-        <span class="choice__sub">Um site sob medida que trabalha por você.</span>
-        <span class="choice__go" aria-hidden="true"><svg><use href="#g-down"/></svg></span>
-      </a>
-      <span class="choices__or" aria-hidden="true">ou</span>
-      <a class="choice choice--white" href="#caminho-02" data-reveal>
-        <span class="choice__kicker">Caminho 02</span>
-        <strong class="choice__title display">A presença</strong>
-        <span class="choice__sub">Marca, site e redes. A gente cuida de tudo.</span>
-        <span class="choice__go" aria-hidden="true"><svg><use href="#g-down"/></svg></span>
-      </a>
-    </div>
-
-    <div class="stack">
-      <!-- Caminho 01 -->
-      <article class="stack-card stack-card--purple" id="caminho-01" data-stack-card>
-        <div class="stack-card__shade" aria-hidden="true"></div>
-        <header class="stack-card__top"><p class="eyebrow eyebrow--ink" data-home-text="path.eyebrow">Caminho 01 · O site</p><span class="stack-card__num" aria-hidden="true">01</span></header>
-        <div class="stack-card__body stack-card__body--split">
-          <div class="browser" aria-hidden="true" data-browser>
-            <div class="browser__bar"><i></i><i></i><i></i><span class="browser__url" data-browser-url>seunegocio.com.br</span></div>
-            <div class="browser__screen" data-browser-screen>
-              <div class="mini-site">
-                <div class="mini-site__nav"><b data-browser-brand>KAETANO INK</b><span></span><span></span><span></span><em>WhatsApp</em></div>
-                <p class="mini-site__kicker" data-browser-kicker>Tatuagem · ilustração</p>
-                <p class="mini-site__title" data-browser-title>Traço pesado. Atitude de sobra.</p>
-                <div class="mini-site__row"><span class="mini-site__btn">Agendar pelo WhatsApp</span><span class="mini-site__ghost">Ver trabalhos</span></div>
-                <div class="mini-site__cards"><i></i><i></i><i></i></div>
-                <div class="mini-site__bubble"><svg><use href="#g-wa"/></svg></div>
-              </div>
-            </div>
-            <div class="note note--1"><strong data-home-text="path.note1Title">Movimento de cinema</strong><p data-home-text="path.note1Description">Scroll, loop e interação em cada seção.</p><span class="note__tag" data-home-text="path.note1Tag">Animação premium</span></div>
-            <div class="note note--2"><strong data-home-text="path.note2Title">WhatsApp em 1 toque</strong><p data-home-text="path.note2Description">O cliente chama sem procurar o botão.</p><span class="note__tag" data-home-text="path.note2Tag">Conversão</span></div>
-            <div class="note note--3"><strong data-home-text="path.note3Title">Celular primeiro</strong><p data-home-text="path.note3Description">Pensado do celular ao monitor gigante.</p><span class="note__tag" data-home-text="path.note3Tag">Responsivo</span></div>
-          </div>
-          <div class="stack-card__copy">
-            <h3 class="display" data-split><span data-home-text="path.title">O site, para quem quer</span> <span class="hl hl--ink" data-home-text="path.highlight">vender mais</span><span data-home-text="path.titleEnd">, não só aparecer.</span></h3>
-            <p data-reveal data-home-text="path.description">Um site moderno e rápido, com botão de WhatsApp e tudo pronto para aparecer no Google. De 1 a 10 páginas, do jeito que o seu negócio precisa.</p>
-            <a class="btn btn--ink" href="#planos" data-reveal data-magnetic data-home-link="path.buttonLink"><span data-home-text="path.button">Ver os planos de site</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Caminho 02 -->
-      <article class="stack-card stack-card--white" id="caminho-02" data-stack-card>
-        <header class="stack-card__top"><p class="eyebrow eyebrow--ink">Caminho 02 · A presença</p><span class="stack-card__num" aria-hidden="true">02</span></header>
-        <div class="stack-card__body">
-          <div class="presence__intro">
-            <h3 class="display" data-split>A presença completa, para quem quer <span class="hl">tudo cuidado</span>.</h3>
-            <div>
-              <p data-reveal>Logo, paleta e manual da marca, site com animações, artes para o Instagram e perfil no Google, tudo na mesma direção. E você fala direto com quem cria, sem intermediários.</p>
-              <ul class="chips" data-reveal>
-                <li class="chip chip--purple">Identidade visual</li>
-                <li class="chip">Site + Instagram + Google</li>
-                <li class="chip">3 meses de manutenção no Premium</li>
-              </ul>
-            </div>
-          </div>
-          <div class="compare">
-            <div class="compare__side compare__side--old">
-              <p class="compare__label">Como costuma ser</p>
-              <p class="compare__big compare__big--gray display">Telefone sem fio</p>
-              <div class="chaos" data-chaos aria-hidden="true">
-                <div class="chaos__face"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#e7e5ec"/><path d="M28 40a6 6 0 1 1 6 6 3 3 0 1 1-3-3M62 40a6 6 0 1 1 6 6 3 3 0 1 1-3-3" fill="none" stroke="#5b5866" stroke-width="3.5" stroke-linecap="round"/><path d="M30 68q5-6 10 0t10 0 10 0 10 0" fill="none" stroke="#5b5866" stroke-width="3.5" stroke-linecap="round"/></svg></div>
-              </div>
-              <p class="compare__caption">Você → atendimento → gerente → designer → ?</p>
-            </div>
-            <span class="compare__vs" aria-hidden="true">vs</span>
-            <div class="compare__side compare__side--new">
-              <p class="compare__label">Como é na Promisa</p>
-              <p class="compare__big display"><span class="hl">Papo direto</span></p>
-              <div class="orbit">
-                <div class="orbit__ring">
-                  <button type="button" class="orbit__sat orbit__sat--1" data-person="alexandre" aria-label="Conhecer Alexandre" aria-haspopup="dialog"><img src="assets/novo/img/alexandre.webp" alt="" width="64" height="64" loading="lazy"><em>Alexandre</em></button>
-                  <button type="button" class="orbit__sat orbit__sat--2" data-person="vitor" aria-label="Conhecer Vitor" aria-haspopup="dialog"><img src="assets/novo/img/vitor.png" alt="" width="64" height="64" loading="lazy"><em>Vitor</em></button>
-                  <button type="button" class="orbit__sat orbit__sat--3" data-person="yuri" aria-label="Conhecer Yuri" aria-haspopup="dialog"><img src="assets/novo/img/yuri.webp" alt="" width="64" height="64" loading="lazy"><em>Yuri</em></button>
-                  <button type="button" class="orbit__sat orbit__sat--4" data-person="vitoria" aria-label="Conhecer Vitória" aria-haspopup="dialog"><img src="assets/novo/img/vitoria.png" alt="" width="64" height="64" loading="lazy"><em>Vitória</em></button>
-                </div>
-                <span class="orbit__you display">Sua presença digital</span>
-              </div>
-              <p class="compare__caption">Você fala com quem cria. Sem ruído no meio do caminho.</p>
-            </div>
-          </div>
-          <div class="center">
-            <a class="btn btn--purple btn--outline-ink" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa e quero conversar direto com quem cria." target="_blank" rel="noopener" data-magnetic><span>Falar com quem cria</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-          </div>
-        </div>
-      </article>
-    </div>
-
-    <div class="team" aria-labelledby="team-title">
-      <p class="team__title eyebrow" id="team-title">Um time. Gente de verdade.</p>
-      <div class="marquee team__marquee" data-marquee data-speed="1" data-dir="-1">
-        <div class="marquee__track">
-          <ul class="marquee__group">
-            <li class="team__avatar team__avatar--a"><button type="button" class="team__person" data-person="alexandre" aria-label="Conhecer Alexandre" aria-haspopup="dialog"><img src="assets/novo/img/alexandre.webp" alt="" width="110" height="110" loading="lazy"></button></li><li class="team__name display">Alexandre</li><li class="team__sep" aria-hidden="true"><svg><use href="#g-spark"/></svg></li>
-            <li class="team__avatar team__avatar--v"><button type="button" class="team__person" data-person="vitor" aria-label="Conhecer Vitor" aria-haspopup="dialog"><img src="assets/novo/img/vitor.png" alt="" width="110" height="110" loading="lazy"></button></li><li class="team__name display">Vitor</li><li class="team__sep" aria-hidden="true"><svg><use href="#g-spark"/></svg></li>
-            <li class="team__avatar team__avatar--y"><button type="button" class="team__person" data-person="yuri" aria-label="Conhecer Yuri" aria-haspopup="dialog"><img src="assets/novo/img/yuri.webp" alt="" width="110" height="110" loading="lazy"></button></li><li class="team__name display">Yuri</li><li class="team__sep" aria-hidden="true"><svg><use href="#g-spark"/></svg></li>
-            <li class="team__avatar team__avatar--y"><button type="button" class="team__person" data-person="vitoria" aria-label="Conhecer Vitória" aria-haspopup="dialog"><img src="assets/novo/img/vitoria.png" alt="" width="110" height="110" loading="lazy"></button></li><li class="team__name display">Vitória</li><li class="team__sep" aria-hidden="true"><svg><use href="#g-spark"/></svg></li>
-          </ul>
-        </div>
-      </div>
-      <p class="fineprint center">Clique nas fotos para conhecer quem cria.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 4. MONTE SEU PROJETO (interação-assinatura) ============ -->
-<section class="planner ground-dark" id="monte" aria-labelledby="planner-title">
-  <svg class="squiggle" viewBox="0 0 1440 140" preserveAspectRatio="none" aria-hidden="true"><defs><clipPath id="sq-clip"><rect data-squiggle-clip x="0" y="0" width="1440" height="140"/></clipPath></defs><path clip-path="url(#sq-clip)" d="M-10 90C120 40 220 30 330 70s200 70 330 20 220-80 360-40 220 90 430 10"/></svg>
-  <div class="container">
-    <header class="planner__head">
-      <p class="eyebrow">Seu projeto em 3 toques</p>
-      <h2 class="display" id="planner-title" data-split><span class="hl">Monte seu projeto</span> e a gente cuida do resto.</h2>
-      <p data-reveal>Escolha o tipo de negócio e o que você mais precisa agora. O plano recomendado aparece na hora, com o motivo, e vai pronto para o WhatsApp sem você redigitar nada.</p>
-    </header>
-
-    <div class="planner__card" data-planner>
-      <form class="planner__form" novalidate>
-        <fieldset class="field">
-          <legend><span class="field__n">1</span> Seu negócio</legend>
-          <div class="opts opts--chips">
-            <label class="opt"><input type="radio" name="segmento" value="arte" checked><span>Tatuagem e arte</span></label>
-            <label class="opt"><input type="radio" name="segmento" value="loja"><span>Loja</span></label>
-            <label class="opt"><input type="radio" name="segmento" value="restaurante"><span>Restaurante</span></label>
-            <label class="opt"><input type="radio" name="segmento" value="beleza"><span>Beleza</span></label>
-            <label class="opt"><input type="radio" name="segmento" value="saude"><span>Saúde</span></label>
-            <label class="opt"><input type="radio" name="segmento" value="servicos"><span>Serviços</span></label>
-            <label class="opt"><input type="radio" name="segmento" value="outro"><span>Outro</span></label>
-          </div>
-        </fieldset>
-        <fieldset class="field">
-          <legend><span class="field__n">2</span> O que você mais precisa agora?</legend>
-          <div class="opts opts--cards">
-            <label class="opt opt--card"><input type="radio" name="objetivo" value="google"><span><b>Aparecer no Google</b><small>e passar confiança logo</small></span></label>
-            <label class="opt opt--card"><input type="radio" name="objetivo" value="pedidos" checked><span><b>Receber pedidos</b><small>e orçamentos pelo site</small></span></label>
-            <label class="opt opt--card"><input type="radio" name="objetivo" value="referencia"><span><b>Virar referência</b><small>do segmento na região</small></span></label>
-          </div>
-        </fieldset>
-        <fieldset class="field">
-          <legend><span class="field__n">3</span> Sua marca já tem logo?</legend>
-          <div class="opts opts--chips">
-            <label class="opt"><input type="radio" name="logo" value="sim" checked><span>Sim, e gosto dele</span></label>
-            <label class="opt"><input type="radio" name="logo" value="modernizar"><span>Tenho, mas quero modernizar</span></label>
-            <label class="opt"><input type="radio" name="logo" value="nao"><span>Ainda não</span></label>
-          </div>
-        </fieldset>
-        <div class="field field--name">
-          <label for="planner-nome">Seu nome <small>(opcional, fica só nesta página)</small></label>
-          <input id="planner-nome" name="nome" type="text" maxlength="40" autocomplete="given-name" placeholder="Como podemos te chamar?">
-        </div>
-      </form>
-
-      <div class="planner__result">
-        <div class="planner__resulthead">
-          <p class="eyebrow">Seu plano</p>
-          <p class="planner__hello display" aria-live="polite"><span data-out="hello">Pronto.</span></p>
-        </div>
-        <div class="planner__grid">
-          <div class="planner__plan">
-            <p class="planner__planname display"><span class="hl" data-out="plano">Profissional</span></p>
-            <p class="planner__why" data-out="motivo" aria-live="polite">Você quer receber pedidos pelo site. O Profissional traz até 5 páginas, catálogo e formulário de orçamento direto no WhatsApp.</p>
-            <p class="planner__extra" data-out="extra" hidden></p>
-            <ul class="bars">
-              <li><span class="bars__label">Páginas</span><span class="bars__track"><i data-bar="paginas"></i></span><b data-out="paginas">até 5</b></li>
-              <li><span class="bars__label">Rodadas de ajuste</span><span class="bars__track"><i data-bar="ajustes"></i></span><b data-out="ajustes">até 3</b></li>
-              <li><span class="bars__label">Artes para Instagram</span><span class="bars__track"><i data-bar="artes"></i></span><b data-out="artes">—</b></li>
-            </ul>
-            <p class="planner__price">Valor sob consulta · até 12x no cartão</p>
-          </div>
-          <figure class="phone" aria-label="Prévia ilustrativa do site para o tipo de negócio escolhido" data-phone>
-            <div class="phone__screen">
-              <div class="phone__nav"><b data-out="pv-brand">SEU NEGÓCIO</b><i></i></div>
-              <p class="phone__kicker" data-out="pv-kicker">Tatuagem · ilustração</p>
-              <p class="phone__title" data-out="pv-title">Traço pesado. Atitude de sobra.</p>
-              <span class="phone__btn" data-out="pv-cta">Agendar pelo WhatsApp</span>
-              <div class="phone__blocks"><i></i><i></i></div>
-              <div class="phone__bubble"><svg><use href="#g-wa"/></svg></div>
-            </div>
-            <figcaption>Prévia ilustrativa</figcaption>
-          </figure>
-        </div>
-        <div class="planner__actions">
-          <button class="btn btn--purple" type="button" data-planner-send data-magnetic><span>Levar para o WhatsApp</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></button>
-          <button class="btn-link" type="button" data-planner-reset>Recomeçar</button>
-        </div>
-        <div class="draft" data-draft hidden>
-          <label for="planner-draft">Sua mensagem. Confira antes de enviar.</label>
-          <textarea id="planner-draft" rows="7" readonly></textarea>
-          <div class="draft__actions">
-            <a class="btn btn--purple" href="https://wa.me/5549933811600" target="_blank" rel="noopener" data-draft-open><span>Abrir no WhatsApp</span><svg aria-hidden="true"><use href="#g-wa"/></svg></a>
-            <button class="btn btn--ghost" type="button" data-draft-copy><span>Copiar mensagem</span></button>
-          </div>
-          <p class="draft__note" data-draft-status aria-live="polite">O WhatsApp abre com o texto pronto. Quem confirma o envio é você, por lá. Seu nome não fica salvo neste site.</p>
-        </div>
-      </div>
-    </div>
-
-    <ul class="stat-boxes">
-      <li class="stat-box" data-reveal><b class="display">1–10</b><span class="stat-box__k">Páginas</span><span>Do site de uma página ao site completo com animações.</span></li>
-      <li class="stat-box" data-reveal><b class="display">2–5</b><span class="stat-box__k">Rodadas de ajuste</span><span>Conforme o plano. Tudo combinado antes de começar.</span></li>
-      <li class="stat-box" data-reveal><b class="display">12x</b><span class="stat-box__k">No cartão</span><span>Em todos os planos. Valor sob consulta.</span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ============ 5. PARA QUEM ============ -->
-<section class="fit ground-light" id="para-quem" aria-labelledby="fit-title">
-  <div class="edge edge--hill" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="edge__fill" d="M0 120Q720-90 1440 120Z"/><path class="edge__line" d="M0 120Q720-90 1440 120"/></svg></div>
-  <svg class="fit__asterisk" aria-hidden="true" viewBox="0 0 100 100" data-spin-scroll><use href="#g-asterisk"/></svg>
-  <div class="container">
-    <div class="fit__head">
-      <p class="eyebrow">Para quem a gente cria</p>
-      <h2 class="display" id="fit-title" data-split><span class="hl">Negócios locais</span> que querem ser lembrados.</h2>
-      <p data-reveal>Da tatuagem à loja de pesca: se o seu negócio tem uma história, a Promisa dá forma a ela. Do primeiro logo ao site completo.</p>
-      <a class="btn btn--ink" href="#projetos" data-reveal data-magnetic><span>Ver projetos</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-    </div>
-
-    <ul class="pile" data-pile aria-label="Segmentos atendidos">
-      <li class="pill pill--ink">Tatuagem</li><li class="pill pill--white">Pesca</li><li class="pill pill--purple">Aquarismo</li><li class="pill pill--white">Salão de beleza</li>
-      <li class="pill pill--purple">Barbearia</li><li class="pill pill--ink">Restaurante</li><li class="pill pill--white">Confeitaria</li><li class="pill pill--ink">Clínica</li>
-      <li class="pill pill--white">Academia</li><li class="pill pill--purple">Pet shop</li><li class="pill pill--ink">Loja de roupas</li><li class="pill pill--white">Oficina</li>
-      <li class="pill pill--purple">Imobiliária</li><li class="pill pill--white">Advocacia</li><li class="pill pill--ink">Arquitetura</li><li class="pill pill--purple">Camping</li>
-    </ul>
-
-    <div class="fit__filter">
-      <h3 class="display" data-split>Nem todo mundo <span class="hl">deveria</span> contratar a gente.</h3>
-      <p data-reveal>A Promisa não é para quem quer o mais barato de qualquer jeito. É para quem quer fazer bem feito, uma vez só.</p>
-    </div>
-
-    <div class="versus" data-reveal>
-      <table>
-        <caption class="sr-only">Para quem a Promisa é e para quem não é</caption>
-        <thead><tr><th scope="col" class="versus__no">Para quem não é</th><th scope="col" class="versus__yes">Para quem é</th></tr></thead>
-        <tbody>
-          <tr><td><svg aria-hidden="true"><use href="#g-x"/></svg>Quer um template com o logo trocado</td><td><svg aria-hidden="true"><use href="#g-check"/></svg>Quer um design feito do zero</td></tr>
-          <tr><td><svg aria-hidden="true"><use href="#g-x"/></svg>Precisa de tudo pra ontem, sem conversa</td><td><svg aria-hidden="true"><use href="#g-check"/></svg>Topa uma conversa antes de começar</td></tr>
-          <tr><td><svg aria-hidden="true"><use href="#g-x"/></svg>Quer o mais barato, de qualquer jeito</td><td><svg aria-hidden="true"><use href="#g-check"/></svg>Vê o site como investimento</td></tr>
-          <tr><td><svg aria-hidden="true"><use href="#g-x"/></svg>Prefere falar só com o atendimento</td><td><svg aria-hidden="true"><use href="#g-check"/></svg>Gosta de falar direto com quem cria</td></tr>
-          <tr><td><svg aria-hidden="true"><use href="#g-x"/></svg>Acha que site é só cartão de visita</td><td><svg aria-hidden="true"><use href="#g-check"/></svg>Quer receber pedidos e orçamentos</td></tr>
-          <tr><td><svg aria-hidden="true"><use href="#g-x"/></svg>Esquece que o cliente usa o celular</td><td><svg aria-hidden="true"><use href="#g-check"/></svg>Sabe que tudo começa no celular</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="fit__foot">
-      <p data-reveal>Ficou do lado de lá e sabe disso? A conversa é sem compromisso e serve justamente para te trazer para o <span class="mark">lado bom</span>. Se ainda não for a hora, a gente continua aqui.</p>
-      <a class="btn btn--purple btn--outline-ink" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa e quero ir para o lado bom. Bora conversar?" target="_blank" rel="noopener" data-reveal data-magnetic><span>Pedir orçamento</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 6. RAIO ANTI-TEMPLATE ============ -->
-<section class="ray ground-white" id="raio" aria-labelledby="ray-title">
-  <div class="container ray__grid">
-    <div class="ray__copy">
-      <p class="eyebrow">O Raio Anti-Template™</p>
-      <h2 class="display" id="ray-title" data-split>Site parado <span class="hl">não passa</span> daqui.</h2>
-      <p data-reveal>A gente conhece o atalho do template porque vê ele todo dia. Então criamos um raio para ele. Aponte para o site genérico. Dispare. Veja a marca ganhar vida.</p>
-      <ol class="ray__steps" data-reveal>
-        <li data-step="1"><span>1</span>Mirar</li>
-        <li data-step="2"><span>2</span>Disparar</li>
-        <li data-step="3"><span>3</span>Dar vida</li>
-      </ol>
-      <div class="ray__actions" data-reveal>
-        <button class="btn btn--ink" type="button" data-zap data-magnetic><span data-zap-label>Disparar o raio</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></button>
-        <button class="btn-link" type="button" data-zap-reset hidden>Voltar ao template</button>
-      </div>
-      <p class="fineprint" data-reveal>Não vendido em lojas · demonstração ilustrativa</p>
-      <p class="sr-only" aria-live="polite" data-zap-status></p>
-    </div>
-
-    <div class="ray__visual">
-    <div class="ray__stage" data-ray>
-      <svg class="ray__burst" viewBox="0 0 600 600" aria-hidden="true">
-        <path class="ray__burst-shadow" d="M300.0 50.0 L325.3 124.2 L374.1 47.6 L364.9 157.8 L452.9 62.1 L408.7 174.6 L500.1 126.6 L445.2 206.7 L558.3 182.0 L459.5 253.2 L577.9 260.0 L469.1 300.0 L583.8 340.8 L450.9 344.3 L542.7 410.8 L444.1 392.6 L512.7 484.3 L399.3 414.6 L451.8 536.2 L368.1 449.2 L382.1 579.7 L324.8 472.4 L300.0 555.5 L276.5 463.7 L217.9 579.7 L229.1 455.2 L149.2 534.7 L190.4 426.5 L80.0 490.6 L150.9 395.8 L57.4 410.8 L146.4 345.1 L15.3 340.9 L140.0 300.0 L45.7 263.4 L147.5 255.2 L55.1 188.1 L166.4 214.1 L79.2 108.7 L190.8 174.0 L147.1 62.1 L226.7 139.6 L228.8 57.6 L277.5 143.4 Z"/>
-        <path class="ray__burst-fill" d="M300.0 50.0 L325.3 124.2 L374.1 47.6 L364.9 157.8 L452.9 62.1 L408.7 174.6 L500.1 126.6 L445.2 206.7 L558.3 182.0 L459.5 253.2 L577.9 260.0 L469.1 300.0 L583.8 340.8 L450.9 344.3 L542.7 410.8 L444.1 392.6 L512.7 484.3 L399.3 414.6 L451.8 536.2 L368.1 449.2 L382.1 579.7 L324.8 472.4 L300.0 555.5 L276.5 463.7 L217.9 579.7 L229.1 455.2 L149.2 534.7 L190.4 426.5 L80.0 490.6 L150.9 395.8 L57.4 410.8 L146.4 345.1 L15.3 340.9 L140.0 300.0 L45.7 263.4 L147.5 255.2 L55.1 188.1 L166.4 214.1 L79.2 108.7 L190.8 174.0 L147.1 62.1 L226.7 139.6 L228.8 57.6 L277.5 143.4 Z"/>
-      </svg>
-
-      <svg class="ray__gun" viewBox="0 0 600 600" aria-hidden="true">
-        <g transform="translate(70 345) rotate(-36) scale(.9)">
-          <g class="gun" data-gun filter="url(#fx-sticker)" stroke="#09080e" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
-            <path d="M88 96 62 44q-4-8 6-6l64 54Z" fill="#7c3aed"/>
-            <path d="M88 164 64 212q-4 8 6 6l62-50Z" fill="#7c3aed"/>
-            <path d="M128 158h54l-10 104q-2 14-16 14h-38q-14 0-12-14Z" fill="#9c6aff"/>
-            <path d="M124 196h48M122 222h46M120 248h44" fill="none" stroke-width="5"/>
-            <path d="M188 166q16 30-6 44" fill="none" stroke-width="7"/>
-            <path d="M210 90l16-48" fill="none" stroke-width="7"/>
-            <circle cx="228" cy="34" r="12" fill="#fff"/>
-            <rect x="56" y="88" width="214" height="84" rx="42" fill="#9c6aff"/>
-            <rect x="150" y="91" width="30" height="78" fill="#09080e" stroke="none"/>
-            <circle cx="104" cy="130" r="22" fill="#fff"/>
-            <path d="M104 130l13-11" fill="none" stroke-width="5"/>
-            <circle cx="202" cy="114" r="6" fill="#fff" stroke-width="4"/>
-            <circle cx="224" cy="114" r="6" fill="#d7c1ff" stroke-width="4"/>
-            <circle cx="246" cy="114" r="6" fill="#fff" stroke-width="4"/>
-            <rect x="262" y="106" width="34" height="48" rx="10" fill="#fff"/>
-            <rect x="292" y="114" width="44" height="32" rx="10" fill="#9c6aff"/>
-            <path d="M334 112l38-14v64l-38-14Z" fill="#fff"/>
-            <path d="M76 112q12-16 32-18" fill="none" stroke="#fff" stroke-width="6" opacity=".85"/>
-            <circle id="ray-muzzle" cx="384" cy="130" r="2" fill="none" stroke="none"/>
+  <div class="ray__lab">
+    <div class="ray__gunwrap">
+      <svg class="ray__gun" viewBox="0 0 270 175" aria-hidden="true">
+        <g class="ray__gunbody" stroke="#15111a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+          <!-- antena -->
+          <g class="ray__antenna">
+            <path d="M118 42 L126 12" fill="none"/>
+            <circle class="ray__bulb" cx="127" cy="10" r="8" fill="#e5352b"/>
           </g>
+          <!-- aletas -->
+          <path d="M44 56 L14 22 Q10 16 18 17 L78 46 Z" fill="#e5352b"/>
+          <path d="M46 94 L16 126 Q12 132 20 132 L80 102 Z" fill="#e5352b"/>
+          <!-- cabo de madeira -->
+          <path d="M84 100 L66 162 Q64 170 72 170 L100 170 Q107 170 108 163 L118 104 Z" fill="#9a5a2e"/>
+          <path d="M84 120 L100 120 M80 136 L96 136 M76 152 L92 152" fill="none" stroke="#5e3217" stroke-width="3"/>
+          <path d="M112 104 Q130 132 104 138" fill="none"/>
+          <path d="M106 106 L112 122" fill="none" stroke-width="5"/>
+          <!-- cano e bobinas -->
+          <rect x="172" y="58" width="68" height="32" rx="8" fill="#4a17b0"/>
+          <rect class="ray__coil" x="180" y="50" width="11" height="48" rx="4" fill="#6d2ee6"/>
+          <rect class="ray__coil" x="197" y="50" width="11" height="48" rx="4" fill="#6d2ee6"/>
+          <rect class="ray__coil" x="214" y="50" width="11" height="48" rx="4" fill="#6d2ee6"/>
+          <!-- corpo -->
+          <path d="M28 76 C28 40 72 36 122 40 C162 43 180 52 180 76 C180 100 162 108 122 111 C72 115 28 112 28 76 Z" fill="#f6b82a"/>
+          <path d="M33 86 C42 106 84 111 122 109 C158 106 176 97 179 82 C150 95 74 99 33 86 Z" fill="#d99712" stroke="none"/>
+          <path d="M52 56 C72 46 112 44 140 49" fill="none" stroke="#fff6dc" stroke-width="6" opacity=".9"/>
+          <path d="M28 76 C28 40 72 36 122 40 C162 43 180 52 180 76 C180 100 162 108 122 111 C72 115 28 112 28 76 Z" fill="none"/>
+          <!-- rebites -->
+          <circle cx="150" cy="60" r="4" fill="#15111a" stroke="none"/>
+          <circle cx="150" cy="92" r="4" fill="#15111a" stroke="none"/>
+          <!-- mostrador -->
+          <circle cx="86" cy="74" r="18" fill="#f8ead0"/>
+          <path d="M74 80 A13 13 0 0 1 98 80" fill="none" stroke-width="3"/>
+          <path d="M98 80 A13 13 0 0 0 96 70" fill="none" stroke="#e5352b" stroke-width="4"/>
+          <line class="ray__needle" x1="86" y1="74" x2="76" y2="66" stroke-width="4"/>
+          <circle cx="86" cy="74" r="3" fill="#15111a"/>
+          <!-- boca -->
+          <circle class="ray__tip" cx="248" cy="74" r="14" fill="#7fe0ff"/>
+          <circle cx="248" cy="74" r="5" fill="#fff" stroke="none"/>
+        </g>
+        <g class="ray__flash">
+          <path d="M248 74 l26 -10 l-14 -14 l20 -16 l-28 6 l-4 -26 l-12 24 l-14 -20 l2 28 l-26 -4 l20 16 l-24 14 l28 2 l-10 22 l22 -14 l10 24 l4 -26 l26 10 l-18 -20 Z" fill="#fff6a8" stroke="#15111a" stroke-width="4" stroke-linejoin="round"/>
         </g>
       </svg>
+    </div>
 
-      <svg class="ray__beam" viewBox="0 0 600 600" aria-hidden="true"><line class="ray__beam-out" data-beam x1="0" y1="0" x2="0" y2="0"/><line class="ray__beam-in" data-beam x1="0" y1="0" x2="0" y2="0"/><circle class="ray__flash" data-flash cx="0" cy="0" r="26"/></svg>
+    <div class="ray__screen">
+      <div class="ray__generic">
+        <div class="ray__bar"><i></i><i></i><i></i></div>
+        <p class="ray__g1">Bem-vindo ao nosso site</p>
+        <p class="ray__g2">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        <span class="ray__g3">Saiba mais</span>
+        <span class="ray__label">Site genérico</span>
+      </div>
 
-      <div class="ray__target" data-ray-target>
-        <span class="ray__target-tag" data-target-tag>Site genérico</span>
-        <div class="mini mini--before" aria-hidden="true">
-          <div class="mini__nav"><i></i><i></i><i></i></div>
-          <p class="mini__serif">Bem-vindo ao nosso site</p>
-          <div class="mini__img"></div>
-          <div class="mini__lines"><i></i><i></i></div>
-          <span class="mini__btn">Saiba mais</span>
+      <div class="ray__alive">
+        <div class="ray__sun" aria-hidden="true"></div>
+        <div class="alive__bar" aria-hidden="true"><i></i><i></i><i></i><span class="alive__url">suamarca.com.br</span></div>
+        <div class="alive__nav" aria-hidden="true"><b class="alive__logo">Sua Marca</b><span>Início</span><span>Serviços</span><span>Contato</span></div>
+        <div class="alive__hero">
+          <div class="alive__copy">
+            <span class="alive__tag">✦ Feito do zero</span>
+            <p class="ray__a1">Viva, enfim.</p>
+            <p class="alive__sub">Agora o site tem a cara do seu negócio.</p>
+            <span class="alive__cta"><a class="btn btn--red btn--sm" href="https://wa.me/5549933811600" data-wa="Olá! Quero tirar meu site do template." target="_blank" rel="noopener">Pedir orçamento</a></span>
+          </div>
+          <img class="alive__pe" src="assets/home/img/pe/thumbs.webp" alt="" width="706" height="604" loading="lazy">
         </div>
-        <div class="mini mini--after" aria-hidden="true">
-          <span class="mini__logo"><svg><use href="#g-flower"/></svg>Sua marca</span>
-          <p class="mini__big">Viva, enfim.</p>
-          <span class="mini__cta">Pedir orçamento</span>
-          <svg class="mini__spark mini__spark--1"><use href="#g-spark"/></svg>
-          <svg class="mini__spark mini__spark--2"><use href="#g-spark"/></svg>
+        <div class="alive__cards" aria-hidden="true">
+          <span style="--c:var(--sky)"><svg viewBox="0 0 100 100"><use href="#star"/></svg>Identidade</span>
+          <span style="--c:var(--pink)"><b>60s</b>No ar rápido</span>
+          <span style="--c:var(--cream)"><svg viewBox="0 0 24 24"><use href="#wa"/></svg>WhatsApp</span>
         </div>
+        <div class="alive__ticker" aria-hidden="true"><div class="alive__track"><span>Sem template ✦ Feito do zero ✦ Do seu jeito ✦ </span><span>Sem template ✦ Feito do zero ✦ Do seu jeito ✦ </span></div></div>
+        <svg class="ray__astar" aria-hidden="true" viewBox="0 0 100 100"><use href="#star"/></svg>
       </div>
 
-      <span class="ray__zap" data-zap-word aria-hidden="true">Zap!</span>
-    </div>
-      <ul class="callouts">
-        <li class="callout callout--1"><strong>Lente de identidade</strong>Encontra o que o seu negócio tem de único.</li>
-        <li class="callout callout--2"><strong>Detector de clichê</strong>Bloqueia texto genérico de IA.</li>
-        <li class="callout callout--3"><strong>Gatilho de movimento</strong>Scroll, loop e interação num disparo só.</li>
-        <li class="callout callout--4"><strong>Bateria mobile-first</strong>Funciona do celular ao monitor gigante.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 7. PLANOS ============ -->
-<section class="pricing ground-dark" id="planos" aria-labelledby="pricing-title">
-  <div class="edge edge--dip edge--white" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="edge__fill" d="M0 30C240 110 480 120 720 80S1200 0 1440 50V120H0Z"/><path class="edge__line" d="M0 30C240 110 480 120 720 80S1200 0 1440 50"/></svg></div>
-  <div class="container">
-    <header class="pricing__head">
-      <p class="eyebrow">O ponto de partida</p>
-      <h2 class="display" id="pricing-title" data-split>Nossos <span class="hl">planos</span></h2>
-      <p data-reveal>Três formatos para diferentes momentos do seu negócio. Chame no WhatsApp e receba o valor e as condições para o seu caso.</p>
-    </header>
-
-    <div class="plans" data-plans>
-      <article class="plan plan--white" data-reveal>
-        <span class="plan__tag tag tag--purple">Essencial</span>
-        <p class="plan__big display"><b data-count="1" data-pad="2">01</b><small>/página</small></p>
-        <p class="plan__kicker">Site de 1 página</p>
-        <p class="plan__desc">Ideal para aparecer no Google e passar confiança logo.</p>
-        <ul class="plan__list" data-plan-list>
-          <li class="is-in">Página moderna, rápida e responsiva</li>
-          <li class="is-in">Botão do WhatsApp e link do Instagram</li>
-          <li class="is-in">Localização no Google Maps</li>
-          <li class="is-in">Domínio próprio por 1 ano</li>
-          <li class="is-in">Rodadas de ajuste <em>2</em></li>
-          <li class="is-in">Páginas <em>1</em></li>
-          <li class="is-out">Catálogo de produtos ou serviços</li>
-          <li class="is-out">Formulário de orçamento no WhatsApp</li>
-          <li class="is-out" data-more>Textos pensados para vender</li>
-          <li class="is-out" data-more>Configuração no Google para buscas</li>
-          <li class="is-out" data-more>Criação ou modernização do logo</li>
-          <li class="is-out" data-more>Paleta, fontes e mini manual da marca</li>
-          <li class="is-out" data-more>Cartão de visita digital + QR Code</li>
-          <li class="is-out" data-more>Animações premium</li>
-          <li class="is-out" data-more>Área administrativa</li>
-          <li class="is-out" data-more>Depoimentos, promoções e e-mail profissional</li>
-          <li class="is-out" data-more>Perfil da Empresa no Google otimizado</li>
-          <li class="is-out" data-more>15 artes para Instagram + capa e destaques</li>
-          <li class="is-out" data-more>Mensagens automáticas no WhatsApp Business</li>
-          <li class="is-out" data-more>3 meses de manutenção + relatório mensal</li>
-        </ul>
-        <a class="btn btn--ink btn--block" href="https://wa.me/5549933811600" data-wa="Olá! Vi o site da Promisa e tenho interesse no plano Essencial." target="_blank" rel="noopener"><span>Quero o Essencial</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-      </article>
-
-      <article class="plan plan--ink" data-reveal>
-        <span class="plan__ribbon">Mais escolhido</span>
-        <span class="plan__tag tag tag--purple">Profissional</span>
-        <p class="plan__big display"><b data-count="5" data-pad="2">05</b><small>/páginas</small></p>
-        <p class="plan__kicker">Site completo</p>
-        <p class="plan__desc">Ideal para receber pedidos e orçamentos pelo site.</p>
-        <ul class="plan__list" data-plan-list>
-          <li class="is-in">Página moderna, rápida e responsiva</li>
-          <li class="is-in">Botão do WhatsApp e link do Instagram</li>
-          <li class="is-in">Localização no Google Maps</li>
-          <li class="is-in">Domínio próprio por 1 ano</li>
-          <li class="is-in">Rodadas de ajuste <em>3</em></li>
-          <li class="is-in">Páginas <em>até 5</em></li>
-          <li class="is-in">Catálogo de produtos ou serviços</li>
-          <li class="is-in">Formulário de orçamento no WhatsApp</li>
-          <li class="is-in" data-more>Textos pensados para vender</li>
-          <li class="is-in" data-more>Configuração no Google para buscas</li>
-          <li class="is-out" data-more>Criação ou modernização do logo</li>
-          <li class="is-out" data-more>Paleta, fontes e mini manual da marca</li>
-          <li class="is-out" data-more>Cartão de visita digital + QR Code</li>
-          <li class="is-out" data-more>Animações premium</li>
-          <li class="is-out" data-more>Área administrativa</li>
-          <li class="is-out" data-more>Depoimentos, promoções e e-mail profissional</li>
-          <li class="is-out" data-more>Perfil da Empresa no Google otimizado</li>
-          <li class="is-out" data-more>15 artes para Instagram + capa e destaques</li>
-          <li class="is-out" data-more>Mensagens automáticas no WhatsApp Business</li>
-          <li class="is-out" data-more>3 meses de manutenção + relatório mensal</li>
-        </ul>
-        <a class="btn btn--purple btn--block" href="https://wa.me/5549933811600" data-wa="Olá! Vi o site da Promisa e tenho interesse no plano Profissional." target="_blank" rel="noopener"><span>Quero o Profissional</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-      </article>
-
-      <article class="plan plan--purple" data-reveal>
-        <span class="plan__tag tag tag--ink">Premium</span>
-        <p class="plan__big display"><b data-count="10" data-pad="2">10</b><small>/páginas</small></p>
-        <p class="plan__kicker">Presença digital completa</p>
-        <p class="plan__desc">Ideal para quem quer ser a referência do segmento na região.</p>
-        <ul class="plan__list" data-plan-list>
-          <li class="is-in">Página moderna, rápida e responsiva</li>
-          <li class="is-in">Botão do WhatsApp e link do Instagram</li>
-          <li class="is-in">Localização no Google Maps</li>
-          <li class="is-in">Domínio próprio por 1 ano</li>
-          <li class="is-in">Rodadas de ajuste <em>5</em></li>
-          <li class="is-in">Páginas <em>até 10</em></li>
-          <li class="is-in">Catálogo com carrinho e pedido no WhatsApp</li>
-          <li class="is-in">Formulário de orçamento no WhatsApp</li>
-          <li class="is-in" data-more>Textos pensados para vender</li>
-          <li class="is-in" data-more>Configuração no Google para buscas</li>
-          <li class="is-in" data-more>Criação ou modernização do logo</li>
-          <li class="is-in" data-more>Paleta, fontes e mini manual da marca</li>
-          <li class="is-in" data-more>Cartão de visita digital + QR Code</li>
-          <li class="is-in" data-more>Animações premium</li>
-          <li class="is-in" data-more>Área administrativa</li>
-          <li class="is-in" data-more>Depoimentos, promoções e e-mail profissional</li>
-          <li class="is-in" data-more>Perfil da Empresa no Google otimizado</li>
-          <li class="is-in" data-more>15 artes para Instagram + capa e destaques</li>
-          <li class="is-in" data-more>Mensagens automáticas no WhatsApp Business</li>
-          <li class="is-in" data-more>3 meses de manutenção + relatório mensal</li>
-        </ul>
-        <a class="btn btn--ink btn--block" href="https://wa.me/5549933811600" data-wa="Olá! Vi o site da Promisa e tenho interesse no plano Premium." target="_blank" rel="noopener"><span>Quero o Premium</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-      </article>
-    </div>
-
-    <div class="center">
-      <button class="btn btn--white btn--sm" type="button" aria-expanded="false" data-plans-toggle><span data-plans-toggle-label>Ver todos os 20 itens</span><svg aria-hidden="true"><use href="#g-down"/></svg></button>
-      <p class="pricing__fine">Todos os planos em até 12x no cartão · Manutenção mensal opcional (hospedagem, segurança e pequenas atualizações) · Valores sob consulta.</p>
-    </div>
-
-    <ul class="facts" data-reveal>
-      <li><svg class="facts__stk" aria-hidden="true"><use href="#s-palette"/></svg><b class="display" data-count="6" data-pad="2">06</b><span>Serviços sob o mesmo teto</span></li>
-      <li><svg class="facts__stk" aria-hidden="true"><use href="#s-wrench"/></svg><b class="display" data-count="4" data-pad="2">04</b><span>Etapas, do olá à entrega</span></li>
-      <li><svg class="facts__stk" aria-hidden="true"><use href="#s-smile"/></svg><b class="display" data-count="4" data-pad="2">04</b><span>Pessoas na equipe</span></li>
-      <li><svg class="facts__stk" aria-hidden="true"><use href="#s-star"/></svg><b class="display" data-count="15" data-pad="2">15</b><span>Artes para Instagram no Premium</span></li>
-    </ul>
-    <p class="facts__note">Números do jeito que a Promisa trabalha hoje. O valor de cada projeto é sob consulta.</p>
-  </div>
-</section>
-
-<!-- ============ 8. PROJETOS (baralho arrastável) ============ -->
-<section class="projects ground-light" id="projetos" aria-labelledby="projects-title">
-  <div class="edge edge--hill" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="edge__fill" d="M0 120Q720-90 1440 120Z"/><path class="edge__line" d="M0 120Q720-90 1440 120"/></svg></div>
-  <div class="portfolio-wings" aria-hidden="true">
-    <div class="portfolio-wing"><span class="signal-orbit"></span><svg><use href="#s-bolt"/></svg><svg><use href="#s-pencil"/></svg></div>
-    <div class="portfolio-wing"><span class="signal-orbit"></span><svg><use href="#s-star"/></svg><svg><use href="#s-cursor"/></svg></div>
-  </div>
-  <div class="container">
-    <header class="projects__head">
-      <p class="eyebrow" data-home-text="projects.eyebrow">Projetos reais</p>
-      <h2 class="display" id="projects-title" data-split><span data-home-text="projects.title">Portfólio</span> <span class="hl" data-home-text="projects.highlight">digital</span></h2>
-      <p class="projects__hint" data-home-text="projects.hint">Selecione um projeto para abrir</p>
-    </header>
-
-    <div class="portfolio-tv">
-      <div class="portfolio-screen" data-portfolio aria-label="Projetos do portfólio">
-        <p class="portfolio-empty" role="status" lang="en">No signal<span class="signal-dots" aria-hidden="true"><i>.</i><i>.</i><i>.</i></span></p>
-      </div>
-      <div class="portfolio-controls">
-        <i aria-hidden="true"></i><i class="portfolio-volume-placeholder" aria-hidden="true"></i>
-        <button type="button" class="portfolio-volume" aria-label="Próximo projeto na TV" hidden>→</button>
-        <b aria-hidden="true"></b>
-      </div>
-    </div>
-
-    <button class="btn portfolio-expand" type="button" hidden>Ver em tela cheia ↗</button>
-    <dialog class="portfolio-viewer" aria-label="Portfólio em tela cheia" data-lenis-prevent>
-      <header><h2></h2><button type="button" data-close>Fechar ×</button></header>
-      <iframe title="Demonstração do projeto" sandbox="allow-scripts"></iframe>
-      <footer><button type="button" data-prev aria-label="Projeto anterior">←</button><a target="_blank" rel="noopener noreferrer">Abrir projeto ↗</a><button type="button" data-next aria-label="Próximo projeto">→</button></footer>
-    </dialog>
-    <div class="projects__actions">
-      <a class="btn btn--purple btn--outline-ink" href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener" data-home-link="projects.instagramLink"><span data-home-text="projects.instagram">Ver no Instagram</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-      <a class="btn btn--white" href="#monte" data-home-link="projects.proposalLink"><span data-home-text="projects.proposal">Montar meu projeto</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============ 9. INSTAGRAM + PROCESSO ============ -->
-<section class="insta ground-dark" id="processo" aria-labelledby="social-title">
-  <div class="edge edge--hill" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="edge__fill" d="M0 120Q720-90 1440 120Z"/><path class="edge__line" d="M0 120Q720-90 1440 120"/></svg></div>
-  <div class="container">
-    <header class="social__head">
-      <p class="eyebrow">Bastidores toda semana</p>
-      <h2 class="display" id="social-title" data-split>Acompanhe a Promisa <span class="hl">no Instagram.</span></h2>
-      <p data-reveal>Novos projetos, bastidores e ideias para a presença digital da sua empresa, toda semana.</p>
-    </header>
-
-    <div class="reels" data-reels>
-      <div class="reels__stage">
-        <svg class="reels__deco reels__deco--orbit" aria-hidden="true"><use href="#s-orbit"/></svg>
-        <svg class="reels__deco reels__deco--spark" aria-hidden="true"><use href="#g-spark"/></svg>
-        <ol class="reels__track" aria-label="Prévias de posts">
-          <li class="reel reel--antes" data-reel data-title="Antes × depois: o mesmo negócio, outra presença." data-tags="#identidadevisual #redesign #promisa">
-            <div class="reel__before"><span>Bem-vindo</span><i></i><i></i></div>
-            <div class="reel__after"><span>Bem-vindo, de verdade.</span></div>
-            <span class="reel__badge">Antes × depois</span>
-          </li>
-          <li class="reel reel--erros" data-reel data-title="Três erros que envelhecem um logo (e como fugir deles)." data-tags="#logo #design #dicas">
-            <p class="reel__big">3 erros que envelhecem seu logo</p>
-            <ol class="reel__list"><li>Sombra em tudo</li><li>Fonte da moda de 2009</li><li>Uma cor para cada coisa</li></ol>
-          </li>
-          <li class="reel reel--60" data-reel data-title="Como nasce uma seção animada, do rascunho ao movimento." data-tags="#sites #animacao #bastidores">
-            <svg class="reel__timer" viewBox="0 0 100 100"><circle cx="50" cy="50" r="42"/><circle class="reel__timer-run" cx="50" cy="50" r="42"/></svg>
-            <p class="reel__big">Um site em 60 segundos</p>
-            <div class="reel__build"><i></i><i></i><i></i></div>
-          </li>
-          <li class="reel reel--paleta" data-reel data-title="Paleta do mês: como escolher cores com personalidade." data-tags="#cores #branding #paleta">
-            <p class="reel__big">Paleta do mês</p>
-            <div class="reel__swatches"><i></i><i></i><i></i><i></i><i></i></div>
-          </li>
-        </ol>
-      </div>
-      <div class="reels__nav">
-        <button class="round-btn round-btn--dark" type="button" data-reels-prev aria-label="Prévia anterior"><svg aria-hidden="true"><use href="#g-left"/></svg></button>
-        <p class="reels__count"><b data-reels-index>01</b> / <span data-reels-total>04</span></p>
-        <button class="round-btn round-btn--dark" type="button" data-reels-next aria-label="Próxima prévia"><svg aria-hidden="true"><use href="#g-right"/></svg></button>
-      </div>
-      <div class="reels__caption" aria-live="polite">
-        <p class="reels__title display" data-reels-title>Antes × depois: o mesmo negócio, outra presença.</p>
-        <p class="reels__tags"><span data-reels-tags>#identidadevisual #redesign #promisa</span> <a href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener">Ver no Instagram <svg aria-hidden="true"><use href="#g-arrow"/></svg></a></p>
-        <p class="fineprint">Prévias ilustrativas de formato. Os posts reais estão no Instagram.</p>
-      </div>
-    </div>
-
-    <div class="arch">
-      <svg class="arch__ring" viewBox="0 0 600 600" aria-hidden="true" data-arch-ring>
-        <defs><path id="arch-path" d="M300 300m-262 0a262 262 0 1 1 524 0a262 262 0 1 1-524 0"/></defs>
-        <text><textPath href="#arch-path" textLength="1630" lengthAdjust="spacing">Novos projetos ✦ Bastidores ✦ Ideias ✦ Toda semana ✦ Novos projetos ✦ Bastidores ✦ Ideias ✦ Toda semana ✦</textPath></text>
+      <svg class="ray__cloud" viewBox="0 0 400 320" aria-hidden="true">
+        <g class="ray__cloudrot">
+          <g class="ray__puffs-o" fill="#15111a"></g>
+          <g class="ray__puffs-f" fill="#efe2c4"></g>
+          <g class="ray__swirls" fill="none" stroke="#15111a" stroke-width="5" stroke-linecap="round">
+            <path d="M150 165 C150 140 182 140 182 162 C182 178 162 180 160 170"/>
+            <path d="M232 196 C232 172 264 172 264 194 C264 210 244 212 242 202"/>
+            <path d="M232 110 C220 98 200 104 204 120"/>
+          </g>
+          <g class="ray__glyphs" fill="#15111a">
+            <text x="118" y="122">@</text>
+            <text x="270" y="140">#</text>
+            <text x="186" y="225">!</text>
+            <text x="250" y="248">*</text>
+            <text x="138" y="232">%</text>
+          </g>
+          <image class="ray__fist ray__fist--1" href="assets/home/img/pe/luva-tchau.webp" x="12" y="96" width="88" height="90"/>
+          <image class="ray__fist ray__fist--2" href="assets/home/img/pe/luva-tchau.webp" x="300" y="44" width="88" height="90"/>
+          <image class="ray__fist ray__fist--3" href="assets/home/img/pe/luva-tchau.webp" x="262" y="214" width="88" height="90"/>
+          <use class="ray__cstar" href="#star" x="40" y="24" width="56" height="56"/>
+          <use class="ray__cstar" href="#star" x="318" y="244" width="48" height="48"/>
+          <use class="ray__cstar" href="#star" x="176" y="2" width="42" height="42"/>
+        </g>
       </svg>
-      <div class="arch__body">
-        <h3 class="display" data-split>Siga a gente. <span class="hl hl--ink">Toda semana tem novidade.</span></h3>
-        <a class="btn btn--ink" href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener" data-magnetic><svg aria-hidden="true" class="btn__lead"><use href="#g-insta"/></svg><span>Seguir @promisa_criativa</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-        <p>Sem cadastro e sem formulário: é só seguir.</p>
-      </div>
+      <div class="ray__fx" aria-hidden="true"></div>
     </div>
 
-    <div class="process">
-      <div class="process__intro">
-        <p class="eyebrow">O processo</p>
-        <h3 class="display" data-split>Clareza do primeiro olá <span class="hl">à entrega.</span></h3>
-        <p data-reveal>Um processo próximo e organizado. Você entende o caminho e acompanha a construção do seu projeto.</p>
-        <a class="btn btn--purple" href="https://wa.me/5549933811600" data-wa="Olá! Entendi como funciona o processo da Promisa e quero começar pela conversa." target="_blank" rel="noopener" data-reveal data-magnetic><span>Começar pela conversa</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
+    <svg class="ray__bolt" aria-hidden="true">
+      <path class="ray__bolt-glow" d="M0 0"/>
+      <path class="ray__bolt-core" d="M0 0"/>
+    </svg>
+
+    <div class="ray__controls">
+      <ol class="ray__steps"><li>Carregar</li><li>Disparar</li><li>Dar vida</li></ol>
+      <button class="btn btn--yellow btn--lg ray__fire" type="button">⚡ Disparar o raio</button>
+      <small>Não vendido em lojas · demonstração ilustrativa</small>
+    </div>
+  </div>
+
+  <ul class="ray__specs">
+    <li data-pop><b>Lente de identidade</b>Encontra o que o seu negócio tem de único.</li>
+    <li data-pop><b>Detector de clichê</b>Bloqueia texto genérico de IA.</li>
+    <li data-pop><b>Gatilho de movimento</b>Scroll, loop e interação num disparo só.</li>
+    <li data-pop><b>Bateria mobile-first</b>Funciona do celular ao monitor gigante.</li>
+  </ul>
+</section>
+
+<!-- ================= DOIS CAMINHOS ================= -->
+<section id="caminhos" class="paths">
+  <header class="head">
+    <p class="tag tag--red" data-pop>Escolha seu caminho</p>
+    <h2 class="title" data-split>Dois jeitos de resolver. Um time por trás dos dois.</h2>
+    <p class="head__sub"><b>Promisa Criativa</b> é o estúdio do Alexandre, do Vitor e do Yuri: três sócios que juntam direção de arte, IA e código para criar sites com movimento de cinema. Tem quem queira só o site certo. Tem quem queira a marca inteira cuidada. Você escolhe, ou fica com os dois.</p>
+  </header>
+
+  <div class="paths__grid">
+    <article class="comic comic--yellow" id="caminho-01" data-swing>
+      <div class="comic__top"><span>Caminho 01</span><span class="comic__price">Nº 1</span></div>
+      <h3 class="extrude">O site</h3>
+      <p class="comic__lead">Um site sob medida que trabalha por você.</p>
+      <p class="comic__text">Para quem quer <b>vender mais</b>, não só aparecer. Um site moderno e rápido, com botão de WhatsApp e tudo pronto para aparecer no Google. De 1 a 10 páginas, do jeito que o seu negócio precisa.</p>
+      <ul class="comic__feats">
+        <li><b>Movimento de cinema</b> Scroll, loop e interação em cada seção.</li>
+        <li><b>WhatsApp em 1 toque</b> O cliente chama sem procurar o botão.</li>
+        <li><b>Celular primeiro</b> Pensado do celular ao monitor gigante.</li>
+      </ul>
+      <a class="btn btn--black" href="#planos">Ver os planos de site <svg><use href="#arrow"/></svg></a>
+    </article>
+
+    <div class="paths__or" data-pop aria-hidden="true">ou</div>
+
+    <article class="comic comic--purple" data-swing>
+      <div class="comic__top"><span>Caminho 02</span><span class="comic__price">Nº 2</span></div>
+      <h3 class="extrude extrude--yellow">A presença</h3>
+      <p class="comic__lead">Marca, site e redes. A gente cuida de tudo.</p>
+      <p>A presença completa, para quem quer <b>tudo cuidado</b>. Logo, paleta e manual da marca, site com animações, artes para o Instagram e perfil no Google, tudo na mesma direção. E você fala direto com quem cria, sem intermediários.</p>
+      <ul class="comic__feats">
+        <li><b>Identidade visual</b> Logo, paleta e manual da marca.</li>
+        <li><b>Site + Instagram + Google</b> Tudo na mesma direção.</li>
+        <li><b>3 meses de manutenção</b> no plano Premium.</li>
+      </ul>
+      <a class="btn btn--yellow" href="#monte">Montar meu projeto <svg><use href="#arrow"/></svg></a>
+      <svg class="comic__star" aria-hidden="true" data-bob><use href="#star"/></svg>
+    </article>
+  </div>
+</section>
+
+<!-- ================= PAPO DIRETO / EQUIPE ================= -->
+<section id="equipe" class="team">
+  <div class="versus">
+    <div class="versus__side versus__side--no" data-pop>
+      <small>Como costuma ser</small>
+      <h3>Telefone sem fio</h3>
+      <p class="versus__chain">Você → atendimento → gerente → designer → <b>?</b></p>
+    </div>
+    <b class="versus__vs" data-pop>vs</b>
+    <div class="versus__side versus__side--yes" data-pop>
+      <small>Como é na Promisa</small>
+      <h3>Papo direto</h3>
+      <p class="versus__chain">Você ↔ <b>Alexandre · Vitor · Yuri · Vitória</b></p>
+      <p>Você fala com quem cria. Sem ruído no meio do caminho.</p>
+    </div>
+  </div>
+
+  <header class="head head--center">
+    <p class="tag tag--cream" data-pop>Figurinhas da coleção</p>
+    <h2 class="title title--light" data-split>Um time. Gente de verdade.</h2>
+    <p class="head__sub">Clique nas figurinhas para conhecer quem cria.</p>
+  </header>
+
+  <button class="trio" type="button" aria-label="Três Pês dançando. Clique para eles pularem">
+    <img src="assets/home/img/pe/trio.webp" alt="" width="1058" height="532" loading="lazy">
+    <span class="trio__shadow" aria-hidden="true"></span>
+  </button>
+
+  <div class="cards">
+    <button class="card" type="button" style="--c:#f6b82a" aria-label="Alexandre, Desenvolvedor Front-end — virar figurinha">
+      <span class="card__inner">
+        <span class="card__face card__front">
+          <span class="card__no">#01</span>
+          <span class="card__avatar"><img src="assets/home/img/equipe/alexandre.webp" alt="Foto de Alexandre" width="480" height="480" loading="lazy"></span>
+          <span class="card__name">Alexandre</span>
+          <span class="card__role">Desenvolvedor Front-end</span>
+        </span>
+        <span class="card__face card__back">
+          <span>Sou desenvolvedor Front-end, com especialização pela Terra Cursos, focado na criação de sites modernos, responsivos e funcionais. Busco unir tecnologia, criatividade e design para desenvolver interfaces intuitivas.</span>
+          <a href="/portfolio-equipe.html#alexandre" target="_blank" rel="noopener">Ver portfólio digital ↗</a>
+        </span>
+      </span>
+    </button>
+    <button class="card" type="button" style="--c:#e5352b" aria-label="Vitor, Marketing Digital e Tráfego Pago — virar figurinha">
+      <span class="card__inner">
+        <span class="card__face card__front">
+          <span class="card__no">#02</span>
+          <span class="card__avatar"><img src="assets/home/img/equipe/vitor.webp" alt="Foto de Vitor" width="480" height="480" loading="lazy"></span>
+          <span class="card__name">Vitor</span>
+          <span class="card__role">Marketing Digital e Tráfego Pago</span>
+        </span>
+        <span class="card__face card__back">
+          <span>Especialista em Marketing Digital e Tráfego Pago, com experiência em bancos de dados e hospedagem de sites. Foco em estratégias que aumentam a visibilidade das empresas e atraem novos clientes.</span>
+          <a href="/portfolio-equipe.html#vitor" target="_blank" rel="noopener">Ver portfólio digital ↗</a>
+        </span>
+      </span>
+    </button>
+    <button class="card" type="button" style="--c:#7fc8ff" aria-label="Yuri, Desenvolvedor Back-end — virar figurinha">
+      <span class="card__inner">
+        <span class="card__face card__front">
+          <span class="card__no">#03</span>
+          <span class="card__avatar"><img src="assets/home/img/equipe/yuri.webp" alt="Foto de Yuri" width="480" height="480" loading="lazy"></span>
+          <span class="card__name">Yuri</span>
+          <span class="card__role">Desenvolvedor Back-end</span>
+        </span>
+        <span class="card__face card__back">
+          <span>Desenvolvedor Back-end com 3 anos de experiência e formação em Análise e Desenvolvimento de Sistemas pela UNOESC. Soluções robustas, seguras e eficientes, com bancos de dados, APIs e integrações.</span>
+          <a href="/portfolio-equipe.html#yuri" target="_blank" rel="noopener">Ver portfólio digital ↗</a>
+        </span>
+      </span>
+    </button>
+    <button class="card" type="button" style="--c:#ff9ec4" aria-label="Vitória, Design gráfico e edição digital — virar figurinha">
+      <span class="card__inner">
+        <span class="card__face card__front">
+          <span class="card__no">#04</span>
+          <span class="card__avatar"><img src="assets/home/img/equipe/vitoria.webp" alt="Foto de Vitória" width="480" height="480" loading="lazy"></span>
+          <span class="card__name">Vitória</span>
+          <span class="card__role">Design gráfico e edição digital</span>
+        </span>
+        <span class="card__face card__back">
+          <span>Design gráfico e edição digital, com especialização em criação de logotipos e identidade visual. Pesquisa de tendências e After Effects para vídeos, animações e efeitos visuais.</span>
+          <a href="/portfolio-equipe.html#vitoria" target="_blank" rel="noopener">Ver portfólio digital ↗</a>
+        </span>
+      </span>
+    </button>
+  </div>
+  <p class="team__cta"><a class="btn btn--yellow" href="https://wa.me/5549933811600" data-wa="Olá! Quero falar com quem cria na Promisa." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Falar com quem cria</a></p>
+</section>
+
+<!-- ================= MONTE SEU PROJETO ================= -->
+<section id="monte" class="build">
+  <header class="head">
+    <p class="tag tag--purple" data-pop>Seu projeto em 3 toques</p>
+    <h2 class="title" data-split>Monte seu projeto e a gente cuida do resto.</h2>
+    <p class="head__sub">Escolha o tipo de negócio e o que você mais precisa agora. O plano recomendado aparece na hora, com o motivo, e vai pronto para o WhatsApp sem você redigitar nada.</p>
+  </header>
+
+  <div class="build__wrap">
+    <form class="build__form" id="build-form">
+      <fieldset>
+        <legend><b>1</b> Seu negócio</legend>
+        <div class="chips">
+          <label><input type="radio" name="negocio" value="Tatuagem e arte" checked><span>Tatuagem e arte</span></label>
+          <label><input type="radio" name="negocio" value="Loja"><span>Loja</span></label>
+          <label><input type="radio" name="negocio" value="Restaurante"><span>Restaurante</span></label>
+          <label><input type="radio" name="negocio" value="Beleza"><span>Beleza</span></label>
+          <label><input type="radio" name="negocio" value="Saúde"><span>Saúde</span></label>
+          <label><input type="radio" name="negocio" value="Serviços"><span>Serviços</span></label>
+          <label><input type="radio" name="negocio" value="Outro"><span>Outro</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend><b>2</b> O que você mais precisa agora?</legend>
+        <div class="chips chips--big">
+          <label><input type="radio" name="precisa" value="google"><span><strong>Aparecer no Google</strong> e passar confiança logo</span></label>
+          <label><input type="radio" name="precisa" value="pedidos" checked><span><strong>Receber pedidos</strong> e orçamentos pelo site</span></label>
+          <label><input type="radio" name="precisa" value="referencia"><span><strong>Virar referência</strong> do segmento na região</span></label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend><b>3</b> Sua marca já tem logo?</legend>
+        <div class="chips">
+          <label><input type="radio" name="logo" value="Sim, e gosto dele" checked><span>Sim, e gosto dele</span></label>
+          <label><input type="radio" name="logo" value="Tenho, mas quero modernizar"><span>Tenho, mas quero modernizar</span></label>
+          <label><input type="radio" name="logo" value="Ainda não"><span>Ainda não</span></label>
+        </div>
+      </fieldset>
+      <label class="build__name">
+        <span>Seu nome <small>(opcional, fica só nesta página)</small></span>
+        <input type="text" name="nome" autocomplete="name" placeholder="Como te chamam?">
+      </label>
+    </form>
+
+    <aside class="ticket" aria-live="polite">
+      <img class="ticket__pe" src="assets/home/img/pe/thumbs.webp" alt="" width="706" height="604" loading="lazy">
+      <span class="ticket__hole ticket__hole--l"></span><span class="ticket__hole ticket__hole--r"></span>
+      <p class="ticket__label">Seu plano · Pronto.</p>
+      <p class="ticket__plan">Profissional</p>
+      <p class="ticket__why">Você quer receber pedidos pelo site. O Profissional traz até 5 páginas, catálogo e formulário de orçamento direto no WhatsApp.</p>
+      <dl class="ticket__stats">
+        <div><dt>Páginas</dt><dd data-k="pages">até 5</dd></div>
+        <div><dt>Ajustes</dt><dd data-k="rounds">até 3</dd></div>
+        <div><dt>Artes p/ Insta</dt><dd data-k="arts">—</dd></div>
+      </dl>
+      <p class="ticket__note" hidden></p>
+      <p class="ticket__price">Valor sob consulta · até 12x no cartão</p>
+      <a class="btn btn--red btn--block ticket__send" href="https://wa.me/5549933811600" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Levar para o WhatsApp</a>
+      <button class="ticket__copy" type="button">Copiar mensagem</button>
+      <small>O WhatsApp abre com o texto pronto. Quem confirma o envio é você. Seu nome não fica salvo neste site.</small>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= PLANOS ================= -->
+<section id="planos" class="plans">
+  <div class="plans__curtain plans__curtain--l" aria-hidden="true"></div>
+  <div class="plans__curtain plans__curtain--r" aria-hidden="true"></div>
+  <header class="head head--center">
+    <p class="tag tag--yellow" data-pop>O ponto de partida</p>
+    <h2 class="title title--light" data-split>Nossos planos</h2>
+    <p class="head__sub">Três formatos para diferentes momentos do seu negócio. Chame no WhatsApp e receba o valor e as condições para o seu caso.</p>
+  </header>
+  <div class="plans__grid" id="plans-grid"><!-- preenchido pelo JS --></div>
+  <p class="plans__fine">Todos os planos em até 12x no cartão · Manutenção mensal opcional (hospedagem, segurança e pequenas atualizações) · Valores sob consulta.</p>
+
+  <div class="stats">
+    <div class="stat" data-pop><b data-count="6" data-pad="2">00</b><span>Serviços sob o mesmo teto</span></div>
+    <div class="stat" data-pop><b data-count="4" data-pad="2">00</b><span>Etapas, do olá à entrega</span></div>
+    <div class="stat" data-pop><b data-count="4" data-pad="2">00</b><span>Pessoas na equipe</span></div>
+    <div class="stat" data-pop><b data-count="15" data-pad="2">00</b><span>Artes para Instagram no Premium</span></div>
+  </div>
+</section>
+
+<!-- ================= PROJETOS ================= -->
+<section id="projetos" class="cinema">
+  <header class="head head--center">
+    <p class="tag tag--red" data-pop>Projetos reais</p>
+    <h2 class="title" data-split>Em cartaz: portfólio digital</h2>
+    <p class="head__sub">Selecione um projeto para abrir.</p>
+  </header>
+
+  <div class="theater">
+    <div class="theater__marquee">
+      <span class="bulbs" aria-hidden="true"></span>
+      <b class="theater__now">Agora em cartaz</b>
+      <span class="theater__title">Carregando a fita…</span>
+      <span class="bulbs" aria-hidden="true"></span>
+    </div>
+    <div class="theater__screen">
+      <div class="theater__curtain theater__curtain--l" aria-hidden="true"></div>
+      <div class="theater__curtain theater__curtain--r" aria-hidden="true"></div>
+      <div class="theater__view">
+        <p class="theater__empty">Sem sinal<span>.</span><span>.</span><span>.</span></p>
       </div>
-      <ol class="process__list">
-        <li data-reveal><span class="process__check"><svg aria-hidden="true"><use href="#g-check"/></svg></span><div><h4>Conversa</h4><p>Entendemos o seu negócio, o seu público e o que você quer alcançar.</p></div><em>Etapa 01</em></li>
-        <li data-reveal><span class="process__check"><svg aria-hidden="true"><use href="#g-check"/></svg></span><div><h4>Proposta</h4><p>Escopo, prazo e investimento definidos antes de começar. Tudo combinado com clareza.</p></div><em>Etapa 02</em></li>
-        <li data-reveal><span class="process__check"><svg aria-hidden="true"><use href="#g-check"/></svg></span><div><h4>Criação</h4><p>A ideia ganha forma com atenção aos detalhes. Você acompanha cada etapa.</p></div><em>Etapa 03</em></li>
-        <li data-reveal><span class="process__check"><svg aria-hidden="true"><use href="#g-check"/></svg></span><div><h4>Entrega</h4><p>Ajustes finais, publicação e suporte para a sua nova presença seguir em movimento.</p></div><em>Etapa 04</em></li>
-      </ol>
+    </div>
+    <div class="theater__reel" role="tablist" aria-label="Projetos"></div>
+  </div>
+
+  <div class="row row--center">
+    <a class="btn btn--black theater__open" href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener">Abrir projeto ↗</a>
+    <a class="btn btn--purple" href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener">Ver no Instagram <svg><use href="#arrow"/></svg></a>
+  </div>
+
+  <div class="niches">
+    <p class="niches__title"><b>Negócios locais que querem ser lembrados.</b> Da tatuagem à loja de pesca: se o seu negócio tem uma história, a Promisa dá forma a ela.</p>
+    <div class="slot" id="roleta">
+      <img class="slot__pe" src="assets/home/img/pe/thumbs.webp" alt="" width="706" height="604" loading="lazy">
+      <div class="slot__top">
+        <span class="slot__bulbs" aria-hidden="true"></span>
+        <p class="slot__name">Roleta da Presença</p>
+        <span class="slot__bulbs" aria-hidden="true"></span>
+      </div>
+      <div class="slot__body">
+        <div class="slot__glass">
+          <div class="slot__reels" aria-hidden="true">
+            <div class="reel"><div class="reel__strip"></div></div>
+            <div class="reel"><div class="reel__strip"></div></div>
+            <div class="reel"><div class="reel__strip"></div></div>
+            <span class="slot__payline"></span>
+          </div>
+          <div class="slot__labels" aria-hidden="true"><span>Seu negócio</span><span>O que a gente cria</span><span>Resultado</span></div>
+        </div>
+        <button class="slot__lever" type="button" aria-label="Puxar a alavanca da roleta">
+          <span class="slot__rod"></span>
+          <span class="slot__ball"></span>
+          <span class="slot__pivot"></span>
+        </button>
+      </div>
+      <div class="slot__tray">
+        <p class="slot__result" aria-live="polite">Puxe a alavanca e descubra o combo do seu negócio.</p>
+        <div class="slot__actions">
+          <button class="btn btn--yellow slot__spin" type="button">Puxar a alavanca</button>
+          <a class="btn btn--red slot__cta" href="https://wa.me/5549933811600" target="_blank" rel="noopener" hidden><svg><use href="#wa"/></svg>Quero esse combo</a>
+        </div>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- ============ 10. DIFERENCIAIS ============ -->
-<section class="edge-line-top diff ground-white" id="diferenciais" aria-labelledby="diff-title">
-  <div class="container">
-    <header class="diff__head">
-      <div>
-        <p class="eyebrow">O que muda na prática</p>
-        <h2 class="display" id="diff-title" data-split>Antes de criar, <span class="hl">entender você.</span></h2>
-        <p data-reveal>Uma presença profissional vai além da aparência. Ela traduz o que o seu negócio tem de único.</p>
-      </div>
-      <a class="btn btn--ink" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa e quero conversar sobre a minha marca." target="_blank" rel="noopener" data-reveal data-magnetic><span>Falar com a Promisa</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-    </header>
-    <div class="diff__grid">
-      <article class="feature" data-reveal>
-        <figure class="feature__shot"><span class="tag tag--purple feature__tag">Diferencial 01</span><img src="assets/novo/img/projeto-sidi-pesca.webp" alt="Tela inicial do site Sidi Pesca e Aquarismo." width="1440" height="960" loading="lazy"></figure>
-        <div class="feature__body">
-          <p class="feature__meta"><span class="chip chip--purple">Design exclusivo</span> Cada projeto parte do zero</p>
-          <h3 class="display">Escolhas visuais feitas para a sua marca, sem soluções genéricas.</h3>
-          <p>Cada projeto parte da sua identidade. Nada de template com o logo trocado.</p>
-          <div class="feature__foot"><span class="feature__by"><img src="assets/novo/img/promisa-simbolo.webp" alt="" width="900" height="943" loading="lazy">Promisa Criativa</span><a class="link-line link-line--ink" href="#projetos">Ver projetos <svg aria-hidden="true"><use href="#g-arrow"/></svg></a></div>
-        </div>
-      </article>
-      <ul class="diff__list">
-        <li data-reveal><span class="diff__thumb diff__thumb--1" aria-hidden="true"><svg><use href="#s-palette"/></svg></span><div><p class="feature__meta"><span class="chip chip--purple">Visual profissional</span> Diferencial 02</p><h4>Tipografia, cores e composição trabalhando juntas para transmitir credibilidade.</h4></div><a class="round-btn" href="#planos" aria-label="Ver planos"><svg aria-hidden="true"><use href="#g-arrow"/></svg></a></li>
-        <li data-reveal><span class="diff__thumb diff__thumb--2" aria-hidden="true"><svg><use href="#s-phone"/></svg></span><div><p class="feature__meta"><span class="chip chip--purple">Atendimento próximo</span> Diferencial 03</p><h4>Você conversa diretamente com quem cria. Mais troca, contexto e cuidado.</h4></div><a class="round-btn" href="https://wa.me/5549933811600" data-wa="Olá! Quero conversar direto com quem cria." target="_blank" rel="noopener" aria-label="Conversar no WhatsApp"><svg aria-hidden="true"><use href="#g-arrow"/></svg></a></li>
-        <li data-reveal><span class="diff__thumb diff__thumb--3" aria-hidden="true"><svg><use href="#s-bolt"/></svg></span><div><p class="feature__meta"><span class="chip chip--purple">Visão de negócio</span> Diferencial 04</p><h4>Criação digital e gestão com um olhar para os objetivos e o dia a dia da sua empresa.</h4></div><a class="round-btn" href="#monte" aria-label="Montar meu projeto"><svg aria-hidden="true"><use href="#g-arrow"/></svg></a></li>
+<!-- ================= PARA QUEM É ================= -->
+<section class="fit">
+  <header class="head head--center">
+    <p class="tag tag--black" data-pop>Para quem a Promisa é e para quem não é</p>
+    <h2 class="title" data-split>Nem todo mundo deveria contratar a gente.</h2>
+    <p class="head__sub">A Promisa não é para quem quer o mais barato de qualquer jeito. É para quem quer fazer bem feito, uma vez só.</p>
+  </header>
+  <div class="fit__grid">
+    <div class="fit__col fit__col--no">
+      <h3><img class="fit__thumb fit__thumb--down" src="assets/home/img/pe/luva-joinha.webp" alt="" width="216" height="261" loading="lazy">Para quem não é</h3>
+      <ul>
+        <li>Quer um template com o logo trocado</li>
+        <li>Precisa de tudo pra ontem, sem conversa</li>
+        <li>Quer o mais barato, de qualquer jeito</li>
+        <li>Prefere falar só com o atendimento</li>
+        <li>Acha que site é só cartão de visita</li>
+        <li>Esquece que o cliente usa o celular</li>
       </ul>
     </div>
-    <svg class="diff__orbit" aria-hidden="true"><use href="#s-orbit"/></svg>
+    <div class="fit__col fit__col--yes">
+      <h3><img class="fit__thumb" src="assets/home/img/pe/luva-joinha.webp" alt="" width="216" height="261" loading="lazy">Para quem é</h3>
+      <ul>
+        <li>Quer um design feito do zero</li>
+        <li>Topa uma conversa antes de começar</li>
+        <li>Vê o site como investimento</li>
+        <li>Gosta de falar direto com quem cria</li>
+        <li>Quer receber pedidos e orçamentos</li>
+        <li>Sabe que tudo começa no celular</li>
+      </ul>
+    </div>
+  </div>
+  <p class="fit__foot">Ficou do lado de lá e sabe disso? A conversa é sem compromisso e serve justamente para te trazer para o <em class="script">lado bom</em>. Se ainda não for a hora, a gente continua aqui.</p>
+</section>
+
+<!-- ================= PROCESSO (rolo de filme) ================= -->
+<section id="processo" class="process">
+  <div class="process__pin">
+    <header class="head process__head">
+      <p class="tag tag--yellow" data-pop>O processo</p>
+      <h2 class="title title--light" data-split>Clareza do primeiro olá à entrega.</h2>
+      <p class="head__sub">Um processo próximo e organizado. Você entende o caminho e acompanha a construção do seu projeto.</p>
+    </header>
+    <div class="strip">
+      <div class="strip__track">
+        <article class="frame"><span class="frame__n">Etapa 01</span><b class="frame__big">1</b><h3>Conversa</h3><p>Entendemos o seu negócio, o seu público e o que você quer alcançar.</p></article>
+        <article class="frame"><span class="frame__n">Etapa 02</span><b class="frame__big">2</b><h3>Proposta</h3><p>Escopo, prazo e investimento definidos antes de começar. Tudo combinado com clareza.</p></article>
+        <article class="frame"><span class="frame__n">Etapa 03</span><b class="frame__big">3</b><h3>Criação</h3><p>A ideia ganha forma com atenção aos detalhes. Você acompanha cada etapa.</p></article>
+        <article class="frame"><span class="frame__n">Etapa 04</span><b class="frame__big">4</b><h3>Entrega</h3><p>Ajustes finais, publicação e suporte para a sua nova presença seguir em movimento.</p></article>
+        <article class="frame frame--cta"><h3>Começar pela conversa</h3><a class="btn btn--red" href="https://wa.me/5549933811600" data-wa="Olá! Quero começar meu projeto com a Promisa." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Chamar agora</a></article>
+      </div>
+    </div>
   </div>
 </section>
 
-<!-- ============ 11. CTA FINAL ============ -->
-<section class="final ground-purple" id="contato" aria-labelledby="final-title">
-  <div class="edge edge--dip edge--purple" aria-hidden="true"><svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path class="edge__fill" d="M0 120Q720-60 1440 120Z"/><path class="edge__line" d="M0 120Q720-60 1440 120"/></svg></div>
-  <span class="motto motto--1" data-parallax="-0.25" aria-hidden="true">Sem template</span>
-  <svg class="final__stk final__stk--1" data-parallax="0.3" aria-hidden="true"><use href="#s-star"/></svg>
-  <svg class="final__stk final__stk--2" data-parallax="-0.4" aria-hidden="true"><use href="#s-cursor"/></svg>
-  <span class="motto motto--2" data-parallax="0.35" aria-hidden="true">Feito do zero</span>
-  <svg class="final__stk final__stk--3" data-parallax="0.2" aria-hidden="true"><use href="#s-heart"/></svg>
-  <div class="container final__inner">
-    <p class="eyebrow eyebrow--ink">Seu próximo passo</p>
-    <h2 class="display" id="final-title" data-split>Sua ideia. Nossa próxima criação. Pronto para ver <span class="hl hl--ink">sua marca no ar?</span></h2>
-    <p data-reveal>Conte o que você tem em mente. A primeira etapa é só uma conversa, sem compromisso.</p>
-    <div class="final__actions" data-reveal>
-      <a class="btn btn--ink btn--lg" href="https://wa.me/5549933811600" data-wa="Olá! Vi o site da Promisa e quero tirar uma ideia do papel." target="_blank" rel="noopener" data-magnetic><span>Vamos tirar a ideia do papel</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-      <a class="btn btn--white btn--lg" href="#monte" data-magnetic><span>Montar meu projeto</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
+<!-- ================= DIFERENCIAIS ================= -->
+<section class="diff">
+  <header class="head">
+    <p class="tag tag--red" data-pop>O que muda na prática</p>
+    <h2 class="title" data-split>Antes de criar, entender você.</h2>
+    <p class="head__sub">Uma presença profissional vai além da aparência. Ela traduz o que o seu negócio tem de único.</p>
+  </header>
+  <div class="diff__grid">
+    <article class="badge" data-pop style="--c:#f6b82a"><span>Diferencial 01</span><h3>Design exclusivo</h3><p>Cada projeto parte do zero. Nada de template com o logo trocado.</p></article>
+    <article class="badge" data-pop style="--c:#7fc8ff"><span>Diferencial 02</span><h3>Visual profissional</h3><p>Tipografia, cores e composição trabalhando juntas para transmitir credibilidade.</p></article>
+    <article class="badge" data-pop style="--c:#ff9ec4"><span>Diferencial 03</span><h3>Atendimento próximo</h3><p>Você conversa diretamente com quem cria. Mais troca, contexto e cuidado.</p></article>
+    <article class="badge" data-pop style="--c:#a6e36b"><span>Diferencial 04</span><h3>Visão de negócio</h3><p>Criação digital e gestão com um olhar para os objetivos e o dia a dia da sua empresa.</p></article>
+  </div>
+</section>
+
+<!-- ================= CTA FINAL ================= -->
+<section class="final iris">
+  <div class="hero__rays hero__rays--red" aria-hidden="true"></div>
+  <div class="final__box">
+    <p class="tag tag--cream" data-pop>Seu próximo passo</p>
+    <h2 class="final__title" data-split>Sua ideia. Nossa próxima criação.</h2>
+    <p class="final__sub">Pronto para ver <em class="script">sua marca no ar?</em></p>
+    <p>Conte o que você tem em mente. A primeira etapa é só uma conversa, sem compromisso.</p>
+    <div class="row row--center">
+      <a class="btn btn--yellow btn--lg" href="https://wa.me/5549933811600" data-wa="Olá! Vamos tirar minha ideia do papel?" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Vamos tirar a ideia do papel</a>
+      <a class="btn btn--ghost btn--lg" href="#monte">Montar meu projeto</a>
     </div>
+  </div>
+  <div class="final__pe" aria-hidden="true">
+    <img src="assets/home/img/pe/jump.webp" alt="" width="642" height="540" loading="lazy">
+    <span class="final__shadow"></span>
   </div>
 </section>
 
 </main>
 
-<!-- ============ 12. RODAPÉ ============ -->
-<footer class="footer ground-dark" aria-labelledby="footer-title">
-  <div class="marquee footer__marquee" data-marquee data-speed="1.2" aria-hidden="true">
-    <div class="marquee__track">
-      <ul class="marquee__group"><li class="display">Promisa</li><li class="sep"><svg><use href="#g-asterisk"/></svg></li><li class="display footer__outline">Criativa</li><li class="sep"><svg><use href="#g-asterisk"/></svg></li></ul>
-    </div>
+<!-- ================= FIM ================= -->
+<footer class="end">
+  <div class="end__card">
+    <p class="end__fim">Fim</p>
+    <p class="end__sub">uma produção Promisa Criativa</p>
   </div>
-  <div class="container footer__inner">
-    <img class="footer__logo" src="assets/novo/img/promisa-simbolo.webp" alt="" width="900" height="943" loading="lazy">
-    <h2 class="display" id="footer-title" data-split>Bora colocar sua marca <span class="hl">na tela.</span></h2>
-    <p class="footer__lede">Somos a Promisa Criativa: três sócios criando sites, marcas e presença digital com IA e direção de arte. Criar é o nosso esporte.</p>
-    <a class="btn btn--white" href="https://wa.me/5549933811600" data-wa="Olá! Vi o site da Promisa e quero pedir um orçamento." target="_blank" rel="noopener" data-magnetic><span>Pedir orçamento</span><svg aria-hidden="true"><use href="#g-arrow"/></svg></a>
-    <p class="footer__contacts"><a href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa." target="_blank" rel="noopener">+55 (49) 93381-1600</a><span aria-hidden="true">•</span><a href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener">@promisa_criativa</a></p>
-
-    <nav class="footer__cols" aria-label="Rodapé">
-      <div><p class="footer__h">Estúdio</p><ul><li><a href="#inicio">Início</a></li><li><a href="#caminhos">Caminhos</a></li><li><a href="#para-quem">Para quem</a></li><li><a href="portfolio-equipe.html"><svg class="menu__stk" aria-hidden="true"><use href="#s-palette"/></svg><span>Portfólios da equipe</span></a></li>
-        <li><a href="#processo">Processo</a></li></ul></div>
-      <div><p class="footer__h">O que fazemos</p><ul><li><a href="#caminho-01">Sites sob medida</a></li><li><a href="#caminho-02">Identidade visual</a></li><li><a href="#planos">Planos</a></li><li><a href="#projetos">Projetos</a></li></ul></div>
-      <div><p class="footer__h">Acompanhe</p><ul><li><a href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa." target="_blank" rel="noopener">WhatsApp</a></li><li><a href="/privacidade.html" target="_blank" rel="noopener">Privacidade</a></li><li><a class="admin-footer-link" href="/acesso.html">Área administrativa</a></li></ul></div>
-    </nav>
-
-    <div class="footer__social">
-      <a class="social" href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener" aria-label="Instagram da Promisa"><svg aria-hidden="true"><use href="#g-insta"/></svg></a>
-      <a class="social" href="https://wa.me/5549933811600" data-wa="Olá! Vim pelo site da Promisa." target="_blank" rel="noopener" aria-label="WhatsApp da Promisa"><svg aria-hidden="true"><use href="#g-wa"/></svg></a>
+  <div class="end__grid">
+    <div>
+      <p class="end__big">Bora colocar sua marca na tela.</p>
+      <p>Somos a Promisa Criativa: três sócios criando sites, marcas e presença digital com IA e direção de arte. Criar é o nosso esporte.</p>
+      <a class="btn btn--yellow" href="https://wa.me/5549933811600" data-wa="Olá! Vi o site da Promisa e quero pedir um orçamento." target="_blank" rel="noopener">Pedir orçamento</a>
     </div>
-    <p class="footer__legal">© 2026 Promisa Criação Digital. Todos os direitos reservados.</p>
+    <nav aria-label="Estúdio"><b>Estúdio</b><a href="#inicio">Início</a><a href="#caminhos">Caminhos</a><a href="#equipe">Equipe</a><a href="#processo">Processo</a><a href="/portfolio-equipe.html" target="_blank" rel="noopener">Portfólios da equipe</a></nav>
+    <nav aria-label="O que fazemos"><b>O que fazemos</b><a href="#caminhos">Sites sob medida</a><a href="#caminhos">Identidade visual</a><a href="#planos">Planos</a><a href="#projetos">Projetos</a></nav>
+    <nav aria-label="Acompanhe"><b>Acompanhe</b><a href="https://www.instagram.com/promisa_criativa/" target="_blank" rel="noopener">Instagram</a><a href="https://wa.me/5549933811600" target="_blank" rel="noopener">WhatsApp</a><a href="/privacidade.html">Privacidade</a><a class="admin-footer-link" href="/acesso.html">Área administrativa</a></nav>
   </div>
-
-  <div class="pit" data-pit>
-    <div class="pit__cta">
-      <button class="pit__play" type="button" data-pit-play aria-describedby="pit-hint">
-        <span class="pit__ring" aria-hidden="true"></span>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
-        <span class="pit__tag">Jogar</span>
-        <span class="sr-only">Soltar as figurinhas</span>
-      </button>
-      <p class="pit__title display">Solte as figurinhas</p>
-      <p class="pit__hint" id="pit-hint">Clique para soltar. Arraste para brincar.</p>
-    </div>
-    <div class="pit__floor" data-pit-floor aria-hidden="true"></div>
-  </div>
+  <p class="end__fine">© 2026 Promisa Criação Digital. Todos os direitos reservados. · +55 (49) 93381-1600 · @promisa_criativa</p>
 </footer>
 
-<a class="totop" href="#inicio" aria-label="Voltar ao topo" data-totop>
-  <svg class="totop__ring" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="23"/><circle class="totop__progress" cx="26" cy="26" r="23" data-totop-progress/></svg>
-  <svg class="totop__arrow" aria-hidden="true"><use href="#g-arrow"/></svg>
-</a>
-
-<div class="cursor" aria-hidden="true" data-cursor-el>
-  <svg class="cursor__arrow" viewBox="0 0 28 28"><path d="M4 3l18 8-7.5 2.5L12 21z" fill="#9c6aff" stroke="#09080e" stroke-width="2" stroke-linejoin="round"/></svg>
-  <span class="cursor__label" data-cursor-label></span>
+<!-- Pê guia: anda junto com a rolagem -->
+<div class="guide">
+  <div class="guide__track" aria-hidden="true"><span class="guide__fill"></span></div>
+  <button class="guide__pe" type="button" aria-label="Voltar ao topo">
+    <span class="guide__flip">
+      <span class="guide__body">
+        <img class="is-on" data-pose="stride" src="assets/home/img/pe/stride.webp" alt="" width="638" height="618" loading="lazy">
+        <img data-pose="jump" src="assets/home/img/pe/jump.webp" alt="" width="642" height="540" loading="lazy">
+      </span>
+    </span>
+  </button>
 </div>
 
-<dialog class="person-dialog" id="person-vitor" aria-labelledby="person-vitor-title" data-lenis-prevent><button class="person-dialog__close" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="person-dialog__content"><img src="assets/novo/img/vitor.png" alt="Retrato de Vitor" width="720" height="960" loading="eager"><div><h2 class="display" id="person-vitor-title">Vitor</h2><p class="team__role">Marketing Digital e Tráfego Pago</p><p>Sou especialista em Marketing Digital e Tráfego Pago, com experiência em gerenciamento de bancos de dados e hospedagem de sites. Meu foco é desenvolver estratégias digitais que aumentem a visibilidade das empresas, atraiam novos clientes e potencializem resultados. Busco unir marketing e tecnologia para oferecer soluções eficientes, seguras e de alto desempenho.</p><a class="btn btn--purple person-portfolio" href="portfolio-equipe.html#vitor">Ver portfólio digital ↗</a></div></div></dialog>
-<dialog class="person-dialog" id="person-alexandre" aria-labelledby="person-alexandre-title" data-lenis-prevent><button class="person-dialog__close" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="person-dialog__content"><img src="assets/novo/img/alexandre.webp" alt="Retrato de Alexandre" width="720" height="960" loading="eager"><div><h2 class="display" id="person-alexandre-title">Alexandre</h2><p class="team__role">Desenvolvedor Front-end</p><p>Sou desenvolvedor Front-end, com especialização pela Terra Cursos, focado na criação de sites modernos, responsivos e funcionais. Busco unir tecnologia, criatividade e design para desenvolver interfaces intuitivas, proporcionando uma excelente experiência ao usuário. Tenho como objetivo transformar ideias em soluções digitais de qualidade, valorizando a inovação, o profissionalismo e a atenção aos detalhes.</p><a class="btn btn--purple person-portfolio" href="portfolio-equipe.html#alexandre">Ver portfólio digital ↗</a></div></div></dialog>
-<dialog class="person-dialog" id="person-yuri" aria-labelledby="person-yuri-title" data-lenis-prevent><button class="person-dialog__close" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="person-dialog__content"><img src="assets/novo/img/yuri.webp" alt="Retrato de Yuri" width="720" height="960" loading="eager"><div><h2 class="display" id="person-yuri-title">Yuri</h2><p class="team__role">Desenvolvedor Back-end</p><p>Sou desenvolvedor Back-end, com 3 anos de experiência na área e formação em Análise e Desenvolvimento de Sistemas pela UNOESC. Meu foco é desenvolver soluções robustas, seguras e eficientes, trabalhando com bancos de dados, APIs e integração de sistemas. Busco constantemente aprimorar meus conhecimentos e transformar desafios complexos em soluções tecnológicas inovadoras, garantindo desempenho, segurança e qualidade em cada projeto.</p><a class="btn btn--purple person-portfolio" href="portfolio-equipe.html#yuri">Ver portfólio digital ↗</a></div></div></dialog>
-<dialog class="person-dialog" id="person-vitoria" aria-labelledby="person-vitoria-title" data-lenis-prevent><button class="person-dialog__close" type="button" aria-label="Fechar apresentação"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><div class="person-dialog__content"><img src="assets/novo/img/vitoria.png" alt="Retrato de Vitória" width="720" height="960" loading="eager"><div><h2 class="display" id="person-vitoria-title">Vitória</h2><p class="team__role">Design gráfico e edição digital</p><p>Sou profissional em design gráfico e edição digital, com especialização em Canva, criação de logotipos e identidade visual. Tenho experiência com Pinterest para pesquisa de tendências e referências criativas, além de conhecimentos em Adobe After Effects para edição de vídeos, animações e efeitos visuais. Meu objetivo é transformar ideias em conteúdos criativos, modernos e impactantes, fortalecendo a identidade visual de cada empresa.</p><a class="btn btn--purple person-portfolio" href="portfolio-equipe.html#vitoria">Ver portfólio digital ↗</a></div></div></dialog>
-<script src="assets/novo/js/vendor/gsap.min.js" defer></script>
-<script src="assets/novo/js/vendor/ScrollTrigger.min.js" defer></script>
-<script src="assets/novo/js/vendor/lenis.min.js" defer></script>
-<script src="assets/novo/js/main.js" defer></script>
-<script src="assets/hero-plush.js" defer></script>
-<script src="assets/novo/js/hero-editor.js" defer></script>
+<script src="assets/home/js/vendor/lenis.min.js"></script>
+<script src="assets/home/js/vendor/gsap.min.js"></script>
+<script src="assets/home/js/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/home/js/main.js"></script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>
 </html>
