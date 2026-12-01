@@ -1,4 +1,4 @@
-import { homepageFields, portfolioLayouts } from '../lib/homepage-fields.js';
+import { homepageFields, optionalHomepageFields, portfolioLayouts } from '../lib/homepage-fields.js';
 
 const titles = { projects: 'Projetos reais', path: 'Caminho 01 · O site' };
 
@@ -30,7 +30,7 @@ function editor(section, content) {
   for (const [name, [label, initialValue, maxLength, kind]] of fields) {
     const wrap = el('label', label);
     const input = el(kind === 'portfolio-layout' ? 'select' : maxLength > 250 ? 'textarea' : 'input', null, {
-      name, maxLength, required: name !== 'titleEnd', value: content?.[name] ?? initialValue
+      name, maxLength, required: !optionalHomepageFields.has(name), value: content?.[name] ?? initialValue
     });
     if (kind === 'portfolio-layout') {
       for (const [value, label] of Object.entries(portfolioLayouts)) input.append(el('option', label, { value }));

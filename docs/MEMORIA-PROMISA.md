@@ -43,6 +43,7 @@ Site e sistema de gestão da **Promisa Criação Digital** (agência de sites, i
 
 ## 4. Como funciona (arquitetura)
 - **Sem framework**: HTML, CSS e JS. `build.mjs` gera `public/` (só isso é publicado) e os pacotes JS com esbuild.
+- **Site público (página inicial)**: `index.html` + `assets/home/` (CSS, JS com GSAP/Lenis, imagens do Pê e fontes locais). Veio do repositório `xdzinjesus/Undergroud-site` (estilo cartoon anos 30). A TV de projetos lê `/api/featured`; os textos de "Projetos reais" e "Caminho 01" vêm do painel (aba Página inicial, campos em `lib/homepage-fields.js`, guardados em `promisa/v1/homepage2-*.json`). O site antigo continua em `assets/novo/` (sem uso).
 - **Painel**: `private/admin.html` + `private/panel.js` (arquivo grande; ler por trechos) + módulos em `src/` montados sob demanda. Só sai pela função autenticada (`api/access.js`).
 - **Servidor**: funções da Vercel em `api/`, lógica em `lib/`.
 - **Dados**:
@@ -91,6 +92,7 @@ Visual do painel: tema preto com LED roxo (`assets/panel-neon.css`), ícones no 
 - Cliente excluído vai para a **Lixeira**; só sai de vez com confirmação.
 - Avisos de "recarregue a página" foram trocados por carregamento automático.
 - Merge automático com testes passando (dono autorizou).
+- Página inicial trocada pelo front-end do Underground (dez/2026): visual idêntico ao original; fontes baixadas para dentro do site (a regra de segurança não deixa carregar do Google); textos editáveis do site antigo ficam guardados, mas o site novo usa os seus próprios.
 
 ## 9. Integração com o Pixel
 - Contrato completo: `docs/PIXEL.md`.
